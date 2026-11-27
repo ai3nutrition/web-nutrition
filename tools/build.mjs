@@ -6,11 +6,18 @@
 
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from "node:fs";
 import { dirname, join } from "node:path";
+import { createHash } from "node:crypto";
 import { fileURLToPath } from "node:url";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const site = JSON.parse(readFileSync(join(root, "src/site.json"), "utf8"));
 const PAGES = ["index", "privacy", "terms"];
+
+// Content hash appended to CSS/JS links, so browsers that cached an older file (GitHub Pages allows
+// 10 minutes) do not combine new HTML with an old stylesheet after a deploy.
+const version = (file) => createHash("sha1").update(readFileSync(join(root, file))).digest("hex").slice(0, 8);
+const CSS_VERSION = version("css/style.css");
+const JS_VERSION = version("js/site.js");
 
 const available = site.languages.filter((l) => existsSync(join(root, `src/i18n/${l.code}.json`)));
 const strings = Object.fromEntries(
@@ -69,7 +76,7 @@ function layout(lang, page, t, title, description, body) {
   <link rel="canonical" href="${absolute(lang, page)}" />
 ${alternates}
   <link rel="alternate" hreflang="x-default" href="${absolute(available[0], page)}" />
-  <link rel="stylesheet" href="${a}css/style.css" />
+  <link rel="stylesheet" href="${a}css/style.css?v=${CSS_VERSION}" />
 </head>
 <body data-page="${page}" data-lang="${lang.code}" data-root="${lang.dir ? "../" : ""}">
   <header class="topbar">
@@ -91,7 +98,7 @@ ${body}
     redirectAndroid: t.home.redirectAndroid,
     redirectIos: t.home.redirectIos
   })};</script>
-  <script src="${a}js/site.js"></script>
+  <script src="${a}js/site.js?v=${JS_VERSION}"></script>
 </body>
 </html>
 `;
