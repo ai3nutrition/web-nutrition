@@ -1,0 +1,29 @@
+{
+  "baseUrl": "https://ai3nutrition.github.io/web-nutrition/",
+  "controller": "Artem Afanasiev (Ukraine)",
+  "email": "ai3nutrition@gmail.com",
+  "storeLinks": {
+    "googlePlay": "#",
+    "appStore": "#"
+  },
+  "languages": [
+    { "code": "en", "dir": "", "htmlLang": "en" },
+    { "code": "uk", "dir": "uk", "htmlLang": "uk" },
+    { "code": "es", "dir": "es", "htmlLang": "es" },
+    { "code": "pt-br", "dir": "pt-br", "htmlLang": "pt-BR" },
+    { "code": "fr", "dir": "fr", "htmlLang": "fr" },
+    { "code": "de", "dir": "de", "htmlLang": "de" },
+    { "code": "it", "dir": "it", "htmlLang": "it" },
+    { "code": "pl", "dir": "pl", "htmlLang": "pl" },
+    { "code": "tr", "dir": "tr", "htmlLang": "tr" },
+    { "code": "nl", "dir": "nl", "htmlLang": "nl" },
+    { "code": "id", "dir": "id", "htmlLang": "id" },
+    { "code": "vi", "dir": "vi", "htmlLang": "vi" },
+    { "code": "ja", "dir": "ja", "htmlLang": "ja" },
+    { "code": "ko", "dir": "ko", "htmlLang": "ko" },
+    { "code": "zh", "dir": "zh", "htmlLang": "zh-Hans" },
+    { "code": "hi", "dir": "hi", "htmlLang": "hi" },
+    { "code": "ar", "dir": "ar", "htmlLang": "ar" },
+    { "code": "ru", "dir": "ru", "htmlLang": "ru" }
+  ]
+}

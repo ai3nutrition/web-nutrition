@@ -1,0 +1,222 @@
+{
+  "lang": "nl",
+  "dir": "ltr",
+  "name": "Nederlands",
+  "meta": {
+    "title": "Lasoon — maak een foto van je eten en zie wat erin zit",
+    "description": "Lasoon is een voedingsdagboek met AI-fotoanalyse: calorieën, eiwitten, vetten en koolhydraten uit een foto of een korte beschrijving, plus vriendelijk advies van de bever."
+  },
+  "nav": {
+    "home": "Home",
+    "privacy": "Privacybeleid",
+    "terms": "Gebruiksvoorwaarden",
+    "language": "Taal",
+    "back": "Terug naar home"
+  },
+  "home": {
+    "tagline": "Maak een foto van je eten — en zie wat erin zit",
+    "subtitle": "Fotografeer je maaltijd of beschrijf hem in een paar woorden. Lasoon schat de calorieën, eiwitten, vetten en koolhydraten, en de bever geeft je een idee voor je volgende maaltijd.",
+    "features": [
+      {
+        "icon": "📸",
+        "title": "Een foto is genoeg",
+        "text": "AI herkent het gerecht en schat de voedingswaarde binnen een paar seconden. Geen weegschaal, geen barcodes scannen."
+      },
+      {
+        "icon": "🍽️",
+        "title": "Je hele dag op één bord",
+        "text": "Elke maaltijd komt op het bord, en de ring eromheen laat zien hoeveel er nog over is van je dagdoel."
+      },
+      {
+        "icon": "🦫",
+        "title": "Advies, geen oordeel",
+        "text": "Korte, vriendelijke tips van de bever: wat goed ging en wat je bij je volgende maaltijd kunt toevoegen."
+      }
+    ],
+    "googlePlay": "Ontdek het op Google Play",
+    "appStore": "Download in de App Store",
+    "redirectAndroid": "Google Play wordt geopend…",
+    "redirectIos": "De App Store wordt geopend…",
+    "privacyNote": "Je dagboek blijft op je telefoon. Geen account nodig."
+  },
+  "privacy": {
+    "title": "Privacybeleid",
+    "effective": "Ingangsdatum: 27 november 2026",
+    "intro": "Dit beleid legt uit welke gegevens de app Lasoon gebruikt, waar ze naartoe gaan en welke controle u erover heeft. Lasoon werkt zonder accounts en bewaart uw voedingsdagboek op uw apparaat.",
+    "sections": [
+      {
+        "h": "1. Wie wij zijn",
+        "blocks": [
+          { "p": "Lasoon is een mobiel voedingsdagboek dat met behulp van kunstmatige intelligentie (AI) de voedingswaarde van uw maaltijden schat op basis van foto’s of korte beschrijvingen. De app wordt uitgegeven door {controller} (‘wij’, ‘ons’), die op grond van dit beleid verantwoordelijk is voor uw gegevens." },
+          { "p": "Contact: <a href=\"mailto:{email}\">{email}</a>." }
+        ]
+      },
+      {
+        "h": "2. Gegevens die op uw apparaat worden opgeslagen",
+        "blocks": [
+          { "p": "De volgende gegevens worden door u aangemaakt en uitsluitend op uw telefoon opgeslagen, in de privéopslag van de app:" },
+          { "ul": [
+            "<strong>Uw profiel:</strong> doel, geboortejaar, geslacht, lengte, gewicht en activiteitsniveau — gebruikt om uw dagelijkse doelen voor calorieën en voedingsstoffen te berekenen.",
+            "<strong>Optionele notities over uzelf</strong> die u in de instellingen schrijft (bijvoorbeeld ‘Ik kook zonder olie’).",
+            "<strong>Uw maaltijden:</strong> foto’s, beschrijvingen, de schattingen van de voedingswaarde en het advies van de AI, en de datum en tijd van elke maaltijd.",
+            "<strong>App-instellingen</strong>, zoals of getallen op het hoofdscherm worden weergegeven."
+          ] },
+          { "p": "Wij hebben geen kopie van deze gegevens. Ze worden verwijderd wanneer u een maaltijd verwijdert of de app verwijdert." }
+        ]
+      },
+      {
+        "h": "3. Gegevens die voor AI-analyse worden verzonden",
+        "blocks": [
+          { "p": "Wanneer u Lasoon vraagt een maaltijd te analyseren — en alleen dan — stuurt de app het volgende naar onze server, die het doorstuurt naar een AI-aanbieder:" },
+          { "ul": [
+            "de foto van de maaltijd en/of uw beschrijving ervan;",
+            "de hierboven genoemde profielgegevens (leeftijd, geslacht, lengte, gewicht, activiteitsniveau, doel) en uw optionele notities over uzelf, zodat het advies bij u past;",
+            "de namen en voedingswaarden van de maaltijden die u die dag al hebt vastgelegd, zodat het advies rekening houdt met de hele dag."
+          ] },
+          { "p": "De AI-aanbieder stuurt de naam van het gerecht, de schattingen van de voedingswaarde en het advies terug, die de app op uw apparaat opslaat. Vóór de eerste analyse vragen wij uw toestemming." },
+          { "p": "AI-aanbieders: Google (Gemini API) en, als reserve, OpenAI (OpenAI API). Zij verwerken de gegevens om het resultaat te produceren in overeenstemming met hun API-voorwaarden en privacybeleid, en kunnen ze tijdelijk bewaren voor het opsporen van misbruik, zoals daarin beschreven. Wij versturen niet uw naam, e-mailadres, contacten of locatie — de app verzamelt deze niet." },
+          { "p": "Onze server draait op Google Firebase (Cloud Functions). Deze bewaart uw foto’s of beschrijvingen niet nadat het verzoek is afgehandeld; hij bewaart alleen korte technische logbestanden en een teller van verzoeken per apparaat om misbruik te voorkomen." }
+        ]
+      },
+      {
+        "h": "4. Appdiagnostiek en gebruiksstatistieken",
+        "blocks": [
+          { "p": "Wij gebruiken diensten van Google Firebase om de app werkend te houden en te verbeteren:" },
+          { "ul": [
+            "<strong>Firebase Crashlytics</strong> — crashrapporten: apparaatmodel, versie van het besturingssysteem, appversie, de technische details van de crash en een willekeurige installatie-ID.",
+            "<strong>Google Analytics for Firebase</strong> — anonieme gebruiksstatistieken, zoals welke schermen worden geopend en welke functies worden gebruikt, gekoppeld aan een willekeurige ID van de app-instantie.",
+            "<strong>Firebase Remote Config</strong> — downloadt app-instellingen van onze server.",
+            "<strong>Firebase App Check</strong> — bevestigt dat verzoeken aan onze server afkomstig zijn van de echte app."
+          ] },
+          { "p": "Deze diensten ontvangen geen foto’s, beschrijvingen van maaltijden, profielgegevens of notities van u. Crashrapporten worden maximaal 90 dagen bewaard; gebruiksstatistieken niet langer dan 14 maanden." }
+        ]
+      },
+      {
+        "h": "5. Wat wij niet doen",
+        "blocks": [
+          { "ul": [
+            "Wij verkopen uw gegevens niet en delen ze niet voor advertentiedoeleinden.",
+            "Wij tonen geen advertenties.",
+            "Wij maken geen accounts aan en vragen niet om uw naam, e-mailadres of telefoonnummer.",
+            "Wij gebruiken uw locatie of contacten niet."
+          ] }
+        ]
+      },
+      {
+        "h": "6. Rechtsgrondslag",
+        "blocks": [
+          { "p": "Waar wetgeving inzake gegevensbescherming zoals de AVG (GDPR) van toepassing is, verwerken wij de gegevens die voor AI-analyse worden verzonden op basis van uw toestemming, die u vóór de eerste analyse geeft en die u op elk moment kunt intrekken door de analysefunctie niet te gebruiken. Diagnostische gegevens en gebruiksstatistieken worden verwerkt op basis van ons gerechtvaardigd belang bij een stabiele, goed werkende app." }
+        ]
+      },
+      {
+        "h": "7. Uw keuzes en rechten",
+        "blocks": [
+          { "ul": [
+            "U kunt elke maaltijd in de app verwijderen, en al uw gegevens verwijderen door de app te verwijderen.",
+            "U kunt besluiten AI-analyse helemaal niet te gebruiken.",
+            "U kunt ons vragen welke gegevens wij verwerken, of ons verzoeken diagnostische gegevens die aan uw installatie zijn gekoppeld te verwijderen, door te schrijven naar <a href=\"mailto:{email}\">{email}</a>. Wij antwoorden binnen 30 dagen."
+          ] },
+          { "p": "Als u in de EU/EER of het Verenigd Koninkrijk woont, hebt u ook het recht een klacht in te dienen bij uw lokale toezichthoudende autoriteit voor gegevensbescherming." }
+        ]
+      },
+      {
+        "h": "8. Leeftijd",
+        "blocks": [
+          { "p": "Lasoon is bedoeld voor volwassenen van 18 jaar en ouder. Wij verwerken niet bewust gegevens van personen jonger dan 18 jaar." }
+        ]
+      },
+      {
+        "h": "9. Beveiliging",
+        "blocks": [
+          { "p": "Gegevens worden verzonden via versleutelde verbindingen (HTTPS). Gegevens op uw apparaat worden beschermd door de beveiliging van uw telefoon; houd uw telefoon vergrendeld." }
+        ]
+      },
+      {
+        "h": "10. Wijzigingen in dit beleid",
+        "blocks": [
+          { "p": "Als wij wijzigen hoe de app gegevens gebruikt, werken wij deze pagina en de bovenstaande datum bij en tonen wij bij belangrijke wijzigingen een melding in de app." }
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Gebruiksvoorwaarden",
+    "effective": "Ingangsdatum: 27 november 2026",
+    "intro": "Deze voorwaarden zijn van toepassing wanneer u de app Lasoon gebruikt. Wij hebben geprobeerd ze kort en duidelijk te houden.",
+    "sections": [
+      {
+        "h": "1. Aanvaarding van deze voorwaarden",
+        "blocks": [
+          { "p": "Door Lasoon te downloaden of te gebruiken, gaat u akkoord met deze voorwaarden en met ons <a href=\"{privacyUrl}\">Privacybeleid</a>. Als u niet akkoord gaat, gebruik de app dan niet." }
+        ]
+      },
+      {
+        "h": "2. Wat Lasoon is — en wat niet",
+        "blocks": [
+          { "p": "Lasoon is een persoonlijk voedingsdagboek. De app gebruikt kunstmatige intelligentie om de calorieën, eiwitten, vetten en koolhydraten van een maaltijd te schatten op basis van een foto of een beschrijving, en geeft algemeen, niet-gepersonaliseerd advies over eten." },
+          { "p": "<strong>Lasoon is geen medisch hulpmiddel en geeft geen medisch advies.</strong> Schattingen zijn bij benadering en kunnen onjuist zijn. Het dagdoel wordt berekend met een standaardformule en is geen voorschrift. Als u een medische aandoening of een eetstoornis hebt, zwanger bent of een speciaal dieet volgt, overleg dan met een arts of een geregistreerde diëtist voordat u uw eetpatroon verandert." }
+        ]
+      },
+      {
+        "h": "3. Wie Lasoon mag gebruiken",
+        "blocks": [
+          { "p": "U moet ten minste 18 jaar oud zijn om de app te gebruiken." }
+        ]
+      },
+      {
+        "h": "4. Uw inhoud",
+        "blocks": [
+          { "p": "Uw foto’s, beschrijvingen en notities blijven van u. Ze worden op uw apparaat opgeslagen. Wanneer u om een analyse vraagt, staat u ons en onze AI-aanbieders toe ze uitsluitend te verwerken om het resultaat voor u te produceren, zoals beschreven in het Privacybeleid. Upload geen foto’s van andere personen zonder hun toestemming, en niets wat illegaal of schadelijk is." }
+        ]
+      },
+      {
+        "h": "5. Aanvaardbaar gebruik",
+        "blocks": [
+          { "p": "Maak geen misbruik van de app: probeer de app of onze server niet te kraken, te overbelasten of te reverse-engineeren, automatiseer geen verzoeken en gebruik de app niet voor illegale doeleinden. Wij kunnen het aantal analyses per dag beperken en misbruik blokkeren." }
+        ]
+      },
+      {
+        "h": "6. Prijs",
+        "blocks": [
+          { "p": "Lasoon is momenteel gratis. Als wij betaalde functies invoeren, beschrijven wij die en hun prijzen in de app en werken wij deze voorwaarden bij voordat u wordt gevraagd te betalen." }
+        ]
+      },
+      {
+        "h": "7. Intellectueel eigendom",
+        "blocks": [
+          { "p": "De naam Lasoon, het beverpersonage, het ontwerp en de code zijn ons eigendom. U mag ze niet kopiëren of verspreiden zonder onze schriftelijke toestemming." }
+        ]
+      },
+      {
+        "h": "8. Geen garantie",
+        "blocks": [
+          { "p": "De app wordt geleverd ‘zoals hij is’. Wij doen ons best om de app nauwkeurig en beschikbaar te houden, maar wij garanderen niet dat de schattingen van de voedingswaarde juist zijn of dat de app altijd zonder onderbreking werkt." }
+        ]
+      },
+      {
+        "h": "9. Beperking van aansprakelijkheid",
+        "blocks": [
+          { "p": "Voor zover wettelijk toegestaan, zijn wij niet aansprakelijk voor indirecte schade of gevolgschade, of voor beslissingen over uw voeding of gezondheid die zijn genomen op basis van de schattingen of het advies van de app. Niets in deze voorwaarden beperkt de rechten die u hebt op grond van dwingend consumentenrecht." }
+        ]
+      },
+      {
+        "h": "10. Beëindiging van het gebruik",
+        "blocks": [
+          { "p": "U kunt op elk moment stoppen met het gebruik van Lasoon en al uw gegevens verwijderen door de app te verwijderen. Wij kunnen stoppen met het aanbieden van de app of delen daarvan." }
+        ]
+      },
+      {
+        "h": "11. Wijzigingen en toepasselijk recht",
+        "blocks": [
+          { "p": "Wij kunnen deze voorwaarden bijwerken; de bovenstaande datum geeft de meest recente versie aan, en wij informeren u in de app over belangrijke wijzigingen. Op deze voorwaarden is het recht van Oekraïne van toepassing, zonder dat u daardoor de bescherming verliest van de dwingende wetgeving van het land waarin u woont." }
+        ]
+      },
+      {
+        "h": "12. Contact",
+        "blocks": [
+          { "p": "{controller} · <a href=\"mailto:{email}\">{email}</a>" }
+        ]
+      }
+    ]
+  }
+}

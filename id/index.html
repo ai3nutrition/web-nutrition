@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="id" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lasoon — foto makananmu, lihat kandungannya</title>
+  <meta name="description" content="Lasoon adalah buku harian makanan dengan analisis foto berbasis AI: kalori, protein, lemak, dan karbohidrat dari foto atau deskripsi singkat, plus saran ramah dari si berang-berang." />
+  <meta name="theme-color" content="#FAF7F2" />
+  <link rel="icon" href="../img/logo.png" />
+  <link rel="canonical" href="https://ai3nutrition.github.io/web-nutrition/id/" />
+  <link rel="alternate" hreflang="en" href="https://ai3nutrition.github.io/web-nutrition/" />
+  <link rel="alternate" hreflang="uk" href="https://ai3nutrition.github.io/web-nutrition/uk/" />
+  <link rel="alternate" hreflang="es" href="https://ai3nutrition.github.io/web-nutrition/es/" />
+  <link rel="alternate" hreflang="pt-BR" href="https://ai3nutrition.github.io/web-nutrition/pt-br/" />
+  <link rel="alternate" hreflang="fr" href="https://ai3nutrition.github.io/web-nutrition/fr/" />
+  <link rel="alternate" hreflang="de" href="https://ai3nutrition.github.io/web-nutrition/de/" />
+  <link rel="alternate" hreflang="it" href="https://ai3nutrition.github.io/web-nutrition/it/" />
+  <link rel="alternate" hreflang="pl" href="https://ai3nutrition.github.io/web-nutrition/pl/" />
+  <link rel="alternate" hreflang="tr" href="https://ai3nutrition.github.io/web-nutrition/tr/" />
+  <link rel="alternate" hreflang="nl" href="https://ai3nutrition.github.io/web-nutrition/nl/" />
+  <link rel="alternate" hreflang="id" href="https://ai3nutrition.github.io/web-nutrition/id/" />
+  <link rel="alternate" hreflang="vi" href="https://ai3nutrition.github.io/web-nutrition/vi/" />
+  <link rel="alternate" hreflang="ja" href="https://ai3nutrition.github.io/web-nutrition/ja/" />
+  <link rel="alternate" hreflang="ko" href="https://ai3nutrition.github.io/web-nutrition/ko/" />
+  <link rel="alternate" hreflang="zh-Hans" href="https://ai3nutrition.github.io/web-nutrition/zh/" />
+  <link rel="alternate" hreflang="hi" href="https://ai3nutrition.github.io/web-nutrition/hi/" />
+  <link rel="alternate" hreflang="ar" href="https://ai3nutrition.github.io/web-nutrition/ar/" />
+  <link rel="alternate" hreflang="ru" href="https://ai3nutrition.github.io/web-nutrition/ru/" />
+  <link rel="alternate" hreflang="x-default" href="https://ai3nutrition.github.io/web-nutrition/" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body data-page="index" data-lang="id" data-root="../">
+  <header class="topbar">
+    <a class="brand" href="../id/"><img src="../img/logo.png" alt="" width="32" height="32" /><span>Lasoon</span></a>
+    <label class="lang-picker"><span class="sr-only">Bahasa</span>
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Zm-9-9h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        <select id="lang-select"><option value="../" data-lang="en">English</option><option value="../uk/" data-lang="uk">Українська</option><option value="../es/" data-lang="es">Español</option><option value="../pt-br/" data-lang="pt-br">Português (Brasil)</option><option value="../fr/" data-lang="fr">Français</option><option value="../de/" data-lang="de">Deutsch</option><option value="../it/" data-lang="it">Italiano</option><option value="../pl/" data-lang="pl">Polski</option><option value="../tr/" data-lang="tr">Türkçe</option><option value="../nl/" data-lang="nl">Nederlands</option><option value="../id/" data-lang="id" selected>Bahasa Indonesia</option><option value="../vi/" data-lang="vi">Tiếng Việt</option><option value="../ja/" data-lang="ja">日本語</option><option value="../ko/" data-lang="ko">한국어</option><option value="../zh/" data-lang="zh">简体中文</option><option value="../hi/" data-lang="hi">हिन्दी</option><option value="../ar/" data-lang="ar">العربية</option><option value="../ru/" data-lang="ru">Русский</option></select></label>
+  </header>
+  <main class="home">
+    <section class="hero">
+      <img class="hero-beaver" src="../img/beaver_happy.png" alt="" width="220" height="220" />
+      <h1>Foto makananmu — lihat kandungannya</h1>
+      <p class="lead">Foto makananmu atau ceritakan dalam beberapa kata. Lasoon memperkirakan kalori, protein, lemak, dan karbohidratnya, lalu si berang-berang menyarankan apa yang sebaiknya kamu makan berikutnya.</p>
+      <div class="store-buttons">
+        <a class="store-button google-play" href="#" id="google-play-link">Temukan di Google Play</a>
+        <a class="store-button app-store" href="#" id="app-store-link">Download di App Store</a>
+      </div>
+      <p class="redirect-note" id="redirect-note" aria-live="polite"></p>
+    </section>
+    <ul class="features">
+      <li class="feature"><span class="feature-icon" aria-hidden="true">📸</span><div><h3>Cukup satu foto</h3><p>AI mengenali hidangan dan memperkirakan nilai gizinya dalam hitungan detik. Tanpa timbangan, tanpa pindai barcode.</p></div></li>
+      <li class="feature"><span class="feature-icon" aria-hidden="true">🍽️</span><div><h3>Seharian dalam satu piring</h3><p>Setiap makanan masuk ke piring, dan cincin di sekelilingnya menunjukkan berapa banyak target harianmu yang masih tersisa.</p></div></li>
+      <li class="feature"><span class="feature-icon" aria-hidden="true">🦫</span><div><h3>Saran, bukan penghakiman</h3><p>Tips singkat dan ramah dari si berang-berang: apa yang sudah bagus dan apa yang bisa ditambahkan di makan berikutnya.</p></div></li>
+    </ul>
+    <p class="privacy-note">🔒 Buku harianmu tetap tersimpan di ponselmu. Tanpa perlu akun.</p>
+  </main>
+  <footer class="footer">
+    <nav>
+      <a href="../id/">Beranda</a>
+      <a href="../id/privacy.html">Kebijakan Privasi</a>
+      <a href="../id/terms.html">Ketentuan Penggunaan</a>
+    </nav>
+    <p>© 2026 Lasoon · <a href="mailto:ai3nutrition@gmail.com">ai3nutrition@gmail.com</a></p>
+  </footer>
+  <script>window.LASOON = {"languages":[{"code":"en","dir":""},{"code":"uk","dir":"uk"},{"code":"es","dir":"es"},{"code":"pt-br","dir":"pt-br"},{"code":"fr","dir":"fr"},{"code":"de","dir":"de"},{"code":"it","dir":"it"},{"code":"pl","dir":"pl"},{"code":"tr","dir":"tr"},{"code":"nl","dir":"nl"},{"code":"id","dir":"id"},{"code":"vi","dir":"vi"},{"code":"ja","dir":"ja"},{"code":"ko","dir":"ko"},{"code":"zh","dir":"zh"},{"code":"hi","dir":"hi"},{"code":"ar","dir":"ar"},{"code":"ru","dir":"ru"}],"storeLinks":{"googlePlay":"#","appStore":"#"},"redirectAndroid":"Membuka Google Play…","redirectIos":"Membuka App Store…"};</script>
+  <script src="../js/site.js"></script>
+</body>
+</html>

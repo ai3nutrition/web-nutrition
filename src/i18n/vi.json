@@ -1,0 +1,222 @@
+{
+  "lang": "vi",
+  "dir": "ltr",
+  "name": "Tiếng Việt",
+  "meta": {
+    "title": "Lasoon — chụp món ăn, biết ngay có gì bên trong",
+    "description": "Lasoon là nhật ký ăn uống với tính năng phân tích ảnh bằng AI: calo, protein, chất béo và carb từ một bức ảnh hoặc vài dòng mô tả, cùng lời khuyên thân thiện từ chú hải ly."
+  },
+  "nav": {
+    "home": "Trang chủ",
+    "privacy": "Chính sách quyền riêng tư",
+    "terms": "Điều khoản sử dụng",
+    "language": "Ngôn ngữ",
+    "back": "Quay lại trang chủ"
+  },
+  "home": {
+    "tagline": "Chụp món ăn — biết ngay có gì bên trong",
+    "subtitle": "Chụp ảnh bữa ăn hoặc mô tả bằng vài từ. Lasoon ước tính calo, protein, chất béo và carb, còn chú hải ly sẽ gợi ý bạn nên ăn gì tiếp theo.",
+    "features": [
+      {
+        "icon": "📸",
+        "title": "Chỉ cần một bức ảnh",
+        "text": "AI nhận diện món ăn và ước tính giá trị dinh dưỡng chỉ trong vài giây. Không cần cân, không cần quét mã vạch."
+      },
+      {
+        "icon": "🍽️",
+        "title": "Cả ngày trên một chiếc đĩa",
+        "text": "Mỗi bữa ăn đều được đặt lên đĩa, và vòng tròn bao quanh cho bạn thấy mục tiêu trong ngày còn lại bao nhiêu."
+      },
+      {
+        "icon": "🦫",
+        "title": "Lời khuyên, không phán xét",
+        "text": "Những mẹo ngắn gọn, thân thiện từ chú hải ly: điều gì bạn đã làm tốt và nên thêm gì vào bữa tiếp theo."
+      }
+    ],
+    "googlePlay": "Tải nội dung trên Google Play",
+    "appStore": "Tải về trên App Store",
+    "redirectAndroid": "Đang mở Google Play…",
+    "redirectIos": "Đang mở App Store…",
+    "privacyNote": "Nhật ký của bạn luôn nằm trên điện thoại của bạn. Không cần tài khoản."
+  },
+  "privacy": {
+    "title": "Chính sách quyền riêng tư",
+    "effective": "Ngày có hiệu lực: 27 tháng 11 năm 2026",
+    "intro": "Chính sách này giải thích ứng dụng Lasoon sử dụng những dữ liệu nào, dữ liệu đó được gửi đến đâu và quý vị có những quyền kiểm soát gì. Lasoon không sử dụng tài khoản và lưu nhật ký ăn uống của quý vị trên thiết bị của quý vị.",
+    "sections": [
+      {
+        "h": "1. Chúng tôi là ai",
+        "blocks": [
+          { "p": "Lasoon là ứng dụng nhật ký ăn uống trên thiết bị di động, sử dụng trí tuệ nhân tạo (AI) để ước tính giá trị dinh dưỡng của các bữa ăn từ ảnh chụp hoặc mô tả ngắn. Ứng dụng được phát hành bởi {controller} (\"chúng tôi\"), là bên chịu trách nhiệm đối với dữ liệu của quý vị theo chính sách này." },
+          { "p": "Liên hệ: <a href=\"mailto:{email}\">{email}</a>." }
+        ]
+      },
+      {
+        "h": "2. Dữ liệu được lưu trên thiết bị của quý vị",
+        "blocks": [
+          { "p": "Những dữ liệu sau do quý vị tạo ra và chỉ được lưu trên điện thoại của quý vị, trong vùng lưu trữ riêng của ứng dụng:" },
+          { "ul": [
+            "<strong>Hồ sơ của quý vị:</strong> mục tiêu, năm sinh, giới tính, chiều cao, cân nặng và mức độ vận động — được dùng để tính mục tiêu calo và chất dinh dưỡng hằng ngày của quý vị.",
+            "<strong>Ghi chú tùy chọn về bản thân</strong> mà quý vị viết trong phần cài đặt (ví dụ: \"Tôi nấu ăn không dùng dầu\").",
+            "<strong>Các bữa ăn của quý vị:</strong> ảnh, mô tả, ước tính dinh dưỡng và lời khuyên của AI, cùng ngày giờ của từng bữa ăn.",
+            "<strong>Cài đặt ứng dụng</strong>, chẳng hạn như có hiển thị các con số trên màn hình chính hay không."
+          ] },
+          { "p": "Chúng tôi không có bản sao của dữ liệu này. Dữ liệu sẽ bị xóa khi quý vị xóa một bữa ăn hoặc gỡ cài đặt ứng dụng." }
+        ]
+      },
+      {
+        "h": "3. Dữ liệu được gửi để phân tích bằng AI",
+        "blocks": [
+          { "p": "Khi quý vị yêu cầu Lasoon phân tích một bữa ăn — và chỉ khi đó — ứng dụng sẽ gửi những thông tin sau đến máy chủ của chúng tôi, máy chủ này sẽ chuyển tiếp chúng đến một nhà cung cấp AI:" },
+          { "ul": [
+            "ảnh chụp bữa ăn và/hoặc mô tả của quý vị về bữa ăn đó;",
+            "các thông tin hồ sơ nêu trên (tuổi, giới tính, chiều cao, cân nặng, mức độ vận động, mục tiêu) và ghi chú tùy chọn về bản thân, để lời khuyên phù hợp với quý vị;",
+            "tên và giá trị dinh dưỡng của các bữa ăn quý vị đã ghi lại trong ngày hôm đó, để lời khuyên xét đến toàn bộ ngày."
+          ] },
+          { "p": "Nhà cung cấp AI trả về tên món ăn, ước tính dinh dưỡng và lời khuyên, và ứng dụng sẽ lưu chúng trên thiết bị của quý vị. Chúng tôi xin sự đồng ý của quý vị trước lần phân tích đầu tiên." },
+          { "p": "Các nhà cung cấp AI: Google (Gemini API) và, làm phương án dự phòng, OpenAI (OpenAI API). Các nhà cung cấp này xử lý dữ liệu để tạo ra kết quả theo điều khoản API và chính sách quyền riêng tư của họ, và có thể lưu giữ dữ liệu tạm thời nhằm giám sát hành vi lạm dụng như được mô tả trong các tài liệu đó. Chúng tôi không gửi tên, email, danh bạ hoặc vị trí của quý vị — ứng dụng không thu thập những thông tin này." },
+          { "p": "Máy chủ của chúng tôi chạy trên Google Firebase (Cloud Functions). Máy chủ không lưu ảnh hoặc mô tả của quý vị sau khi yêu cầu hoàn tất; máy chủ chỉ lưu nhật ký kỹ thuật ngắn và một bộ đếm yêu cầu theo từng thiết bị để ngăn chặn hành vi lạm dụng." }
+        ]
+      },
+      {
+        "h": "4. Dữ liệu chẩn đoán ứng dụng và thống kê sử dụng",
+        "blocks": [
+          { "p": "Chúng tôi sử dụng các dịch vụ Google Firebase để duy trì hoạt động của ứng dụng và cải thiện ứng dụng:" },
+          { "ul": [
+            "<strong>Firebase Crashlytics</strong> — báo cáo sự cố: mẫu thiết bị, phiên bản hệ điều hành, phiên bản ứng dụng, chi tiết kỹ thuật của sự cố và một mã định danh cài đặt ngẫu nhiên.",
+            "<strong>Google Analytics for Firebase</strong> — thống kê sử dụng ẩn danh, chẳng hạn như những màn hình nào được mở và những tính năng nào được sử dụng, gắn với một mã định danh phiên bản ứng dụng ngẫu nhiên.",
+            "<strong>Firebase Remote Config</strong> — tải cài đặt ứng dụng từ máy chủ của chúng tôi.",
+            "<strong>Firebase App Check</strong> — xác nhận rằng các yêu cầu gửi đến máy chủ của chúng tôi đến từ ứng dụng chính thống."
+          ] },
+          { "p": "Các dịch vụ này không nhận ảnh, mô tả bữa ăn, thông tin hồ sơ hoặc ghi chú của quý vị. Báo cáo sự cố được lưu giữ tối đa 90 ngày; thống kê sử dụng được lưu giữ không quá 14 tháng." }
+        ]
+      },
+      {
+        "h": "5. Những điều chúng tôi không làm",
+        "blocks": [
+          { "ul": [
+            "Chúng tôi không bán dữ liệu của quý vị hoặc chia sẻ dữ liệu đó cho mục đích quảng cáo.",
+            "Chúng tôi không hiển thị quảng cáo.",
+            "Chúng tôi không tạo tài khoản hoặc yêu cầu tên, email hay số điện thoại của quý vị.",
+            "Chúng tôi không sử dụng vị trí hoặc danh bạ của quý vị."
+          ] }
+        ]
+      },
+      {
+        "h": "6. Cơ sở pháp lý",
+        "blocks": [
+          { "p": "Trong trường hợp áp dụng các luật bảo vệ dữ liệu như GDPR, chúng tôi xử lý dữ liệu được gửi để phân tích bằng AI dựa trên sự đồng ý của quý vị, mà quý vị đưa ra trước lần phân tích đầu tiên và có thể rút lại bất kỳ lúc nào bằng cách không sử dụng tính năng phân tích. Dữ liệu chẩn đoán và thống kê sử dụng được xử lý dựa trên lợi ích hợp pháp của chúng tôi trong việc duy trì một ứng dụng ổn định, hoạt động tốt." }
+        ]
+      },
+      {
+        "h": "7. Lựa chọn và quyền của quý vị",
+        "blocks": [
+          { "ul": [
+            "Quý vị có thể xóa bất kỳ bữa ăn nào trong ứng dụng và xóa toàn bộ dữ liệu của mình bằng cách gỡ cài đặt ứng dụng.",
+            "Quý vị có thể quyết định hoàn toàn không sử dụng tính năng phân tích bằng AI.",
+            "Quý vị có thể hỏi chúng tôi về dữ liệu mà chúng tôi xử lý, hoặc yêu cầu chúng tôi xóa dữ liệu chẩn đoán gắn với bản cài đặt của quý vị, bằng cách gửi thư đến <a href=\"mailto:{email}\">{email}</a>. Chúng tôi sẽ phản hồi trong vòng 30 ngày."
+          ] },
+          { "p": "Nếu quý vị sống tại EU/EEA hoặc Vương quốc Anh, quý vị cũng có quyền khiếu nại với cơ quan bảo vệ dữ liệu tại địa phương." }
+        ]
+      },
+      {
+        "h": "8. Độ tuổi",
+        "blocks": [
+          { "p": "Lasoon dành cho người trưởng thành từ 18 tuổi trở lên. Chúng tôi không cố ý xử lý dữ liệu của bất kỳ ai dưới 18 tuổi." }
+        ]
+      },
+      {
+        "h": "9. Bảo mật",
+        "blocks": [
+          { "p": "Dữ liệu được gửi qua các kết nối được mã hóa (HTTPS). Dữ liệu trên thiết bị của quý vị được bảo vệ bởi cơ chế bảo mật của điện thoại; vui lòng luôn khóa điện thoại của quý vị." }
+        ]
+      },
+      {
+        "h": "10. Thay đổi đối với chính sách này",
+        "blocks": [
+          { "p": "Nếu chúng tôi thay đổi cách ứng dụng sử dụng dữ liệu, chúng tôi sẽ cập nhật trang này và ngày nêu trên, đồng thời hiển thị thông báo trong ứng dụng đối với những thay đổi quan trọng." }
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Điều khoản sử dụng",
+    "effective": "Ngày có hiệu lực: 27 tháng 11 năm 2026",
+    "intro": "Các điều khoản này áp dụng khi quý vị sử dụng ứng dụng Lasoon. Chúng tôi đã cố gắng trình bày ngắn gọn và rõ ràng.",
+    "sections": [
+      {
+        "h": "1. Chấp nhận các điều khoản này",
+        "blocks": [
+          { "p": "Bằng việc tải xuống hoặc sử dụng Lasoon, quý vị đồng ý với các điều khoản này và <a href=\"{privacyUrl}\">Chính sách quyền riêng tư</a> của chúng tôi. Nếu quý vị không đồng ý, vui lòng không sử dụng ứng dụng." }
+        ]
+      },
+      {
+        "h": "2. Lasoon là gì — và không phải là gì",
+        "blocks": [
+          { "p": "Lasoon là nhật ký ăn uống cá nhân. Ứng dụng sử dụng trí tuệ nhân tạo để ước tính lượng calo, protein, chất béo và carbohydrate của một bữa ăn từ ảnh chụp hoặc mô tả, đồng thời đưa ra lời khuyên chung, không mang tính cá nhân hóa về việc ăn uống." },
+          { "p": "<strong>Lasoon không phải là thiết bị y tế và không đưa ra lời khuyên y tế.</strong> Các ước tính chỉ mang tính tương đối và có thể không chính xác. Mục tiêu hằng ngày được tính theo một công thức tiêu chuẩn và không phải là chỉ định y khoa. Nếu quý vị có bệnh lý, rối loạn ăn uống, đang mang thai hoặc đang theo một chế độ ăn đặc biệt, hãy trao đổi với bác sĩ hoặc chuyên gia dinh dưỡng có chứng chỉ trước khi thay đổi cách ăn uống." }
+        ]
+      },
+      {
+        "h": "3. Ai có thể sử dụng Lasoon",
+        "blocks": [
+          { "p": "Quý vị phải từ đủ 18 tuổi trở lên để sử dụng ứng dụng." }
+        ]
+      },
+      {
+        "h": "4. Nội dung của quý vị",
+        "blocks": [
+          { "p": "Ảnh, mô tả và ghi chú của quý vị vẫn thuộc về quý vị. Chúng được lưu trên thiết bị của quý vị. Khi quý vị yêu cầu phân tích, quý vị cho phép chúng tôi và các nhà cung cấp AI của chúng tôi xử lý chúng chỉ nhằm mục đích tạo ra kết quả cho quý vị, như được mô tả trong Chính sách quyền riêng tư. Không tải lên ảnh của người khác khi chưa được họ cho phép, hoặc bất kỳ nội dung nào bất hợp pháp hay có hại." }
+        ]
+      },
+      {
+        "h": "5. Sử dụng được chấp nhận",
+        "blocks": [
+          { "p": "Không lạm dụng ứng dụng: không tìm cách phá hoại, gây quá tải hoặc dịch ngược ứng dụng hay máy chủ của chúng tôi, không tự động hóa các yêu cầu và không sử dụng ứng dụng cho bất kỳ mục đích bất hợp pháp nào. Chúng tôi có thể giới hạn số lần phân tích mỗi ngày và chặn việc sử dụng mang tính lạm dụng." }
+        ]
+      },
+      {
+        "h": "6. Giá",
+        "blocks": [
+          { "p": "Lasoon hiện được cung cấp miễn phí. Nếu chúng tôi giới thiệu các tính năng trả phí, chúng tôi sẽ mô tả các tính năng đó cùng giá của chúng trong ứng dụng và cập nhật các điều khoản này trước khi quý vị được yêu cầu thanh toán." }
+        ]
+      },
+      {
+        "h": "7. Sở hữu trí tuệ",
+        "blocks": [
+          { "p": "Tên Lasoon, nhân vật hải ly, thiết kế và mã nguồn thuộc về chúng tôi. Quý vị không được sao chép hoặc phân phối chúng khi chưa có sự cho phép bằng văn bản của chúng tôi." }
+        ]
+      },
+      {
+        "h": "8. Không bảo đảm",
+        "blocks": [
+          { "p": "Ứng dụng được cung cấp \"nguyên trạng\". Chúng tôi nỗ lực hết sức để ứng dụng chính xác và luôn sẵn sàng, nhưng chúng tôi không bảo đảm rằng các ước tính dinh dưỡng là chính xác hoặc ứng dụng sẽ luôn hoạt động không gián đoạn." }
+        ]
+      },
+      {
+        "h": "9. Giới hạn trách nhiệm",
+        "blocks": [
+          { "p": "Trong phạm vi pháp luật cho phép, chúng tôi không chịu trách nhiệm đối với các thiệt hại gián tiếp hoặc thiệt hại do hậu quả, hoặc đối với các quyết định về chế độ ăn uống hay sức khỏe của quý vị được đưa ra dựa trên các ước tính hoặc lời khuyên của ứng dụng. Không có nội dung nào trong các điều khoản này hạn chế các quyền của quý vị theo luật bảo vệ người tiêu dùng có tính bắt buộc." }
+        ]
+      },
+      {
+        "h": "10. Chấm dứt sử dụng",
+        "blocks": [
+          { "p": "Quý vị có thể ngừng sử dụng Lasoon bất kỳ lúc nào và xóa toàn bộ dữ liệu của mình bằng cách gỡ cài đặt ứng dụng. Chúng tôi có thể ngừng cung cấp ứng dụng hoặc một phần của ứng dụng." }
+        ]
+      },
+      {
+        "h": "11. Thay đổi và luật điều chỉnh",
+        "blocks": [
+          { "p": "Chúng tôi có thể cập nhật các điều khoản này; ngày nêu trên cho biết phiên bản mới nhất, và chúng tôi sẽ thông báo cho quý vị trong ứng dụng về những thay đổi quan trọng. Các điều khoản này được điều chỉnh bởi pháp luật Ukraina, nhưng không tước đi của quý vị sự bảo vệ theo các luật bắt buộc của quốc gia nơi quý vị sinh sống." }
+        ]
+      },
+      {
+        "h": "12. Liên hệ",
+        "blocks": [
+          { "p": "{controller} · <a href=\"mailto:{email}\">{email}</a>" }
+        ]
+      }
+    ]
+  }
+}

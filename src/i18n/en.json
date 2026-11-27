@@ -1,0 +1,222 @@
+{
+  "lang": "en",
+  "dir": "ltr",
+  "name": "English",
+  "meta": {
+    "title": "Lasoon — snap your food, see what's in it",
+    "description": "Lasoon is a food diary with AI photo analysis: calories, protein, fat and carbs from a photo or a short description, and friendly advice from the beaver."
+  },
+  "nav": {
+    "home": "Home",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Use",
+    "language": "Language",
+    "back": "Back to home"
+  },
+  "home": {
+    "tagline": "Snap your food — see what's in it",
+    "subtitle": "Take a photo of your meal or describe it in a few words. Lasoon estimates calories, protein, fat and carbs, and the beaver suggests what to eat next.",
+    "features": [
+      {
+        "icon": "📸",
+        "title": "A photo is enough",
+        "text": "AI recognises the dish and estimates its nutrition in seconds. No scales, no barcode scanning."
+      },
+      {
+        "icon": "🍽️",
+        "title": "Your day on one plate",
+        "text": "Every meal lands on the plate, and the ring around it shows how much of your daily target is left."
+      },
+      {
+        "icon": "🦫",
+        "title": "Advice, not judgement",
+        "text": "Short, friendly tips from the beaver: what went well and what to add to your next meal."
+      }
+    ],
+    "googlePlay": "Get it on Google Play",
+    "appStore": "Download on the App Store",
+    "redirectAndroid": "Opening Google Play…",
+    "redirectIos": "Opening the App Store…",
+    "privacyNote": "Your diary stays on your phone. No account needed."
+  },
+  "privacy": {
+    "title": "Privacy Policy",
+    "effective": "Effective date: 27 November 2026",
+    "intro": "This policy explains what data the Lasoon app uses, where it goes and what control you have. Lasoon has no accounts and keeps your food diary on your device.",
+    "sections": [
+      {
+        "h": "1. Who we are",
+        "blocks": [
+          { "p": "Lasoon is a mobile food diary that estimates the nutrition of your meals from photos or short descriptions using artificial intelligence (AI). The app is published by {controller} (\"we\", \"us\"), who is responsible for your data under this policy." },
+          { "p": "Contact: <a href=\"mailto:{email}\">{email}</a>." }
+        ]
+      },
+      {
+        "h": "2. Data stored on your device",
+        "blocks": [
+          { "p": "The following data is created by you and stored only on your phone, in the app's private storage:" },
+          { "ul": [
+            "<strong>Your profile:</strong> goal, year of birth, sex, height, weight and activity level — used to calculate your daily calorie and nutrient targets.",
+            "<strong>Optional notes about yourself</strong> that you write in settings (for example, \"I cook without oil\").",
+            "<strong>Your meals:</strong> photos, descriptions, the AI's nutrition estimates and advice, and the date and time of each meal.",
+            "<strong>App settings</strong>, such as whether numbers are shown on the main screen."
+          ] },
+          { "p": "We do not have a copy of this data. It is deleted when you delete a meal or uninstall the app." }
+        ]
+      },
+      {
+        "h": "3. Data sent for AI analysis",
+        "blocks": [
+          { "p": "When you ask Lasoon to analyse a meal — and only then — the app sends the following to our server, which forwards it to an AI provider:" },
+          { "ul": [
+            "the photo of the meal and/or your description of it;",
+            "the profile details listed above (age, sex, height, weight, activity level, goal) and your optional notes about yourself, so the advice fits you;",
+            "the names and nutrition values of meals you have already logged that day, so the advice considers the whole day."
+          ] },
+          { "p": "The AI provider returns the dish name, nutrition estimates and advice, which the app stores on your device. We ask for your consent before the first analysis." },
+          { "p": "AI providers: Google (Gemini API) and, as a backup, OpenAI (OpenAI API). They process the data to produce the result under their API terms and privacy policies and may keep it temporarily for abuse monitoring as described there. We do not send your name, email, contacts or location — the app does not collect them." },
+          { "p": "Our server runs on Google Firebase (Cloud Functions). It does not store your photos or descriptions after the request is complete; it only keeps short technical logs and a per-device request counter to prevent abuse." }
+        ]
+      },
+      {
+        "h": "4. App diagnostics and usage statistics",
+        "blocks": [
+          { "p": "We use Google Firebase services to keep the app working and to improve it:" },
+          { "ul": [
+            "<strong>Firebase Crashlytics</strong> — crash reports: device model, operating system version, app version, the technical details of the crash and a random installation identifier.",
+            "<strong>Google Analytics for Firebase</strong> — anonymous usage statistics, such as which screens are opened and which features are used, linked to a random app instance identifier.",
+            "<strong>Firebase Remote Config</strong> — downloads app settings from our server.",
+            "<strong>Firebase App Check</strong> — confirms that requests to our server come from the genuine app."
+          ] },
+          { "p": "These services do not receive your photos, meal descriptions, profile details or notes. Crash reports are kept for up to 90 days; usage statistics for no longer than 14 months." }
+        ]
+      },
+      {
+        "h": "5. What we do not do",
+        "blocks": [
+          { "ul": [
+            "We do not sell your data or share it for advertising.",
+            "We do not show ads.",
+            "We do not create accounts or ask for your name, email or phone number.",
+            "We do not use your location or contacts."
+          ] }
+        ]
+      },
+      {
+        "h": "6. Legal basis",
+        "blocks": [
+          { "p": "Where data protection laws such as the GDPR apply, we process the data sent for AI analysis on the basis of your consent, which you give before the first analysis and can withdraw at any time by not using the analysis feature. Diagnostics and usage statistics are processed on the basis of our legitimate interest in a stable, working app." }
+        ]
+      },
+      {
+        "h": "7. Your choices and rights",
+        "blocks": [
+          { "ul": [
+            "You can delete any meal in the app, and delete all of your data by uninstalling the app.",
+            "You can decide not to use AI analysis at all.",
+            "You can ask us about the data we process, or ask us to delete diagnostics linked to your installation, by writing to <a href=\"mailto:{email}\">{email}</a>. We reply within 30 days."
+          ] },
+          { "p": "If you live in the EU/EEA or the UK, you also have the right to lodge a complaint with your local data protection authority." }
+        ]
+      },
+      {
+        "h": "8. Age",
+        "blocks": [
+          { "p": "Lasoon is intended for adults aged 18 and over. We do not knowingly process data of anyone under 18." }
+        ]
+      },
+      {
+        "h": "9. Security",
+        "blocks": [
+          { "p": "Data is sent over encrypted connections (HTTPS). Data on your device is protected by your phone's security; keep your phone locked." }
+        ]
+      },
+      {
+        "h": "10. Changes to this policy",
+        "blocks": [
+          { "p": "If we change how the app uses data, we will update this page and the date above, and show a notice in the app for significant changes." }
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Terms of Use",
+    "effective": "Effective date: 27 November 2026",
+    "intro": "These terms apply when you use the Lasoon app. We have tried to keep them short and clear.",
+    "sections": [
+      {
+        "h": "1. Accepting these terms",
+        "blocks": [
+          { "p": "By downloading or using Lasoon you agree to these terms and to our <a href=\"{privacyUrl}\">Privacy Policy</a>. If you do not agree, please do not use the app." }
+        ]
+      },
+      {
+        "h": "2. What Lasoon is — and what it is not",
+        "blocks": [
+          { "p": "Lasoon is a personal food diary. It uses artificial intelligence to estimate the calories, protein, fat and carbohydrates of a meal from a photo or a description, and gives general, non-personalised advice about eating." },
+          { "p": "<strong>Lasoon is not a medical device and does not give medical advice.</strong> Estimates are approximate and can be wrong. The daily target is calculated with a standard formula and is not a prescription. If you have a medical condition, an eating disorder, are pregnant or follow a special diet, talk to a doctor or a registered dietitian before changing how you eat." }
+        ]
+      },
+      {
+        "h": "3. Who can use Lasoon",
+        "blocks": [
+          { "p": "You must be at least 18 years old to use the app." }
+        ]
+      },
+      {
+        "h": "4. Your content",
+        "blocks": [
+          { "p": "Your photos, descriptions and notes stay yours. They are stored on your device. When you ask for an analysis, you allow us and our AI providers to process them only to produce the result for you, as described in the Privacy Policy. Do not upload photos of other people without their permission, or anything illegal or harmful." }
+        ]
+      },
+      {
+        "h": "5. Acceptable use",
+        "blocks": [
+          { "p": "Do not misuse the app: do not try to break, overload or reverse-engineer it or our server, do not automate requests, and do not use it for anything illegal. We may limit the number of analyses per day and block abusive use." }
+        ]
+      },
+      {
+        "h": "6. Price",
+        "blocks": [
+          { "p": "Lasoon is currently free. If we introduce paid features, we will describe them and their prices in the app and update these terms before you are asked to pay." }
+        ]
+      },
+      {
+        "h": "7. Intellectual property",
+        "blocks": [
+          { "p": "The Lasoon name, the beaver character, the design and the code belong to us. You may not copy or distribute them without our written permission." }
+        ]
+      },
+      {
+        "h": "8. No warranty",
+        "blocks": [
+          { "p": "The app is provided \"as is\". We do our best to keep it accurate and available, but we do not guarantee that nutrition estimates are correct or that the app will always work without interruption." }
+        ]
+      },
+      {
+        "h": "9. Limitation of liability",
+        "blocks": [
+          { "p": "To the extent permitted by law, we are not liable for indirect or consequential damages, or for decisions about your diet or health made on the basis of the app's estimates or advice. Nothing in these terms limits rights you have under mandatory consumer protection law." }
+        ]
+      },
+      {
+        "h": "10. Ending use",
+        "blocks": [
+          { "p": "You can stop using Lasoon at any time and delete all of your data by uninstalling the app. We may stop providing the app or parts of it." }
+        ]
+      },
+      {
+        "h": "11. Changes and governing law",
+        "blocks": [
+          { "p": "We may update these terms; the date above shows the latest version, and we will notify you in the app about significant changes. These terms are governed by the laws of Ukraine, without depriving you of the protection of mandatory laws of the country where you live." }
+        ]
+      },
+      {
+        "h": "12. Contact",
+        "blocks": [
+          { "p": "{controller} · <a href=\"mailto:{email}\">{email}</a>" }
+        ]
+      }
+    ]
+  }
+}

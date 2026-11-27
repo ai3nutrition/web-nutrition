@@ -1,0 +1,222 @@
+{
+  "lang": "de",
+  "dir": "ltr",
+  "name": "Deutsch",
+  "meta": {
+    "title": "Lasoon — Essen fotografieren, Inhalt sehen",
+    "description": "Lasoon ist ein Ernährungstagebuch mit KI-Fotoanalyse: Kalorien, Eiweiß, Fett und Kohlenhydrate aus einem Foto oder einer kurzen Beschreibung – dazu freundliche Tipps vom Biber."
+  },
+  "nav": {
+    "home": "Startseite",
+    "privacy": "Datenschutzerklärung",
+    "terms": "Nutzungsbedingungen",
+    "language": "Sprache",
+    "back": "Zurück zur Startseite"
+  },
+  "home": {
+    "tagline": "Essen fotografieren – sehen, was drinsteckt",
+    "subtitle": "Mach ein Foto von deiner Mahlzeit oder beschreib sie in ein paar Worten. Lasoon schätzt Kalorien, Eiweiß, Fett und Kohlenhydrate, und der Biber verrät dir, was du als Nächstes essen könntest.",
+    "features": [
+      {
+        "icon": "📸",
+        "title": "Ein Foto genügt",
+        "text": "Die KI erkennt das Gericht und schätzt seine Nährwerte in Sekunden. Keine Waage, kein Barcode-Scannen."
+      },
+      {
+        "icon": "🍽️",
+        "title": "Dein Tag auf einem Teller",
+        "text": "Jede Mahlzeit landet auf dem Teller, und der Ring drumherum zeigt, wie viel von deinem Tagesziel noch übrig ist."
+      },
+      {
+        "icon": "🦫",
+        "title": "Tipps statt Tadel",
+        "text": "Kurze, freundliche Tipps vom Biber: was gut lief und was bei der nächsten Mahlzeit noch fehlt."
+      }
+    ],
+    "googlePlay": "Jetzt bei Google Play",
+    "appStore": "Laden im App Store",
+    "redirectAndroid": "Google Play wird geöffnet…",
+    "redirectIos": "App Store wird geöffnet…",
+    "privacyNote": "Dein Tagebuch bleibt auf deinem Handy. Kein Konto nötig."
+  },
+  "privacy": {
+    "title": "Datenschutzerklärung",
+    "effective": "Gültig ab: 27. November 2026",
+    "intro": "Diese Erklärung beschreibt, welche Daten die App Lasoon verwendet, wohin sie übermittelt werden und welche Kontrolle Sie darüber haben. Lasoon verwendet keine Konten und speichert Ihr Ernährungstagebuch auf Ihrem Gerät.",
+    "sections": [
+      {
+        "h": "1. Wer wir sind",
+        "blocks": [
+          { "p": "Lasoon ist ein mobiles Ernährungstagebuch, das die Nährwerte Ihrer Mahlzeiten anhand von Fotos oder kurzen Beschreibungen mithilfe künstlicher Intelligenz (KI) schätzt. Herausgeber der App ist {controller} („wir“, „uns“), der im Sinne dieser Erklärung für Ihre Daten verantwortlich ist." },
+          { "p": "Kontakt: <a href=\"mailto:{email}\">{email}</a>." }
+        ]
+      },
+      {
+        "h": "2. Auf Ihrem Gerät gespeicherte Daten",
+        "blocks": [
+          { "p": "Die folgenden Daten werden von Ihnen erstellt und ausschließlich auf Ihrem Telefon im privaten Speicher der App gespeichert:" },
+          { "ul": [
+            "<strong>Ihr Profil:</strong> Ziel, Geburtsjahr, Geschlecht, Körpergröße, Gewicht und Aktivitätsniveau – zur Berechnung Ihrer täglichen Kalorien- und Nährstoffziele.",
+            "<strong>Optionale Angaben zu Ihrer Person</strong>, die Sie in den Einstellungen eintragen (zum Beispiel „Ich koche ohne Öl“).",
+            "<strong>Ihre Mahlzeiten:</strong> Fotos, Beschreibungen, die Nährwertschätzungen und Tipps der KI sowie Datum und Uhrzeit jeder Mahlzeit.",
+            "<strong>App-Einstellungen</strong>, zum Beispiel ob Zahlenwerte auf dem Hauptbildschirm angezeigt werden."
+          ] },
+          { "p": "Wir besitzen keine Kopie dieser Daten. Sie werden gelöscht, wenn Sie eine Mahlzeit löschen oder die App deinstallieren." }
+        ]
+      },
+      {
+        "h": "3. Für die KI-Analyse übermittelte Daten",
+        "blocks": [
+          { "p": "Wenn Sie Lasoon bitten, eine Mahlzeit zu analysieren – und nur dann –, sendet die App Folgendes an unseren Server, der es an einen KI-Anbieter weiterleitet:" },
+          { "ul": [
+            "das Foto der Mahlzeit und/oder Ihre Beschreibung davon;",
+            "die oben aufgeführten Profilangaben (Alter, Geschlecht, Körpergröße, Gewicht, Aktivitätsniveau, Ziel) und Ihre optionalen Angaben zu Ihrer Person, damit die Tipps zu Ihnen passen;",
+            "die Namen und Nährwerte der Mahlzeiten, die Sie an diesem Tag bereits erfasst haben, damit die Tipps den gesamten Tag berücksichtigen."
+          ] },
+          { "p": "Der KI-Anbieter liefert den Namen des Gerichts, Nährwertschätzungen und Tipps zurück, die die App auf Ihrem Gerät speichert. Vor der ersten Analyse bitten wir Sie um Ihre Einwilligung." },
+          { "p": "KI-Anbieter: Google (Gemini API) und als Ausweichlösung OpenAI (OpenAI API). Sie verarbeiten die Daten zur Erstellung des Ergebnisses gemäß ihren API-Bedingungen und Datenschutzerklärungen und können sie, wie dort beschrieben, vorübergehend zur Missbrauchsüberwachung speichern. Wir übermitteln weder Ihren Namen noch Ihre E-Mail-Adresse, Ihre Kontakte oder Ihren Standort – die App erhebt diese Daten nicht." },
+          { "p": "Unser Server läuft auf Google Firebase (Cloud Functions). Er speichert Ihre Fotos oder Beschreibungen nach Abschluss der Anfrage nicht; er bewahrt lediglich kurze technische Protokolle und einen Anfragezähler pro Gerät auf, um Missbrauch zu verhindern." }
+        ]
+      },
+      {
+        "h": "4. App-Diagnose und Nutzungsstatistiken",
+        "blocks": [
+          { "p": "Wir verwenden Dienste von Google Firebase, um die Funktionsfähigkeit der App sicherzustellen und sie zu verbessern:" },
+          { "ul": [
+            "<strong>Firebase Crashlytics</strong> – Absturzberichte: Gerätemodell, Version des Betriebssystems, App-Version, technische Details des Absturzes und eine zufällige Installationskennung.",
+            "<strong>Google Analytics for Firebase</strong> – anonyme Nutzungsstatistiken, etwa welche Bildschirme geöffnet und welche Funktionen genutzt werden, verknüpft mit einer zufälligen Kennung der App-Instanz.",
+            "<strong>Firebase Remote Config</strong> – lädt App-Einstellungen von unserem Server herunter.",
+            "<strong>Firebase App Check</strong> – bestätigt, dass Anfragen an unseren Server von der echten App stammen."
+          ] },
+          { "p": "Diese Dienste erhalten weder Ihre Fotos noch Beschreibungen Ihrer Mahlzeiten, Profilangaben oder Notizen. Absturzberichte werden bis zu 90 Tage aufbewahrt, Nutzungsstatistiken höchstens 14 Monate." }
+        ]
+      },
+      {
+        "h": "5. Was wir nicht tun",
+        "blocks": [
+          { "ul": [
+            "Wir verkaufen Ihre Daten nicht und geben sie nicht zu Werbezwecken weiter.",
+            "Wir zeigen keine Werbung an.",
+            "Wir legen keine Konten an und fragen nicht nach Ihrem Namen, Ihrer E-Mail-Adresse oder Telefonnummer.",
+            "Wir verwenden weder Ihren Standort noch Ihre Kontakte."
+          ] }
+        ]
+      },
+      {
+        "h": "6. Rechtsgrundlage",
+        "blocks": [
+          { "p": "Soweit Datenschutzgesetze wie die DSGVO (GDPR) anwendbar sind, verarbeiten wir die für die KI-Analyse übermittelten Daten auf Grundlage Ihrer Einwilligung, die Sie vor der ersten Analyse erteilen und jederzeit widerrufen können, indem Sie die Analysefunktion nicht nutzen. Diagnosedaten und Nutzungsstatistiken werden auf Grundlage unseres berechtigten Interesses an einer stabilen, funktionierenden App verarbeitet." }
+        ]
+      },
+      {
+        "h": "7. Ihre Wahlmöglichkeiten und Rechte",
+        "blocks": [
+          { "ul": [
+            "Sie können jede Mahlzeit in der App löschen und alle Ihre Daten löschen, indem Sie die App deinstallieren.",
+            "Sie können sich entscheiden, die KI-Analyse überhaupt nicht zu nutzen.",
+            "Sie können uns nach den von uns verarbeiteten Daten fragen oder uns bitten, mit Ihrer Installation verknüpfte Diagnosedaten zu löschen, indem Sie an <a href=\"mailto:{email}\">{email}</a> schreiben. Wir antworten innerhalb von 30 Tagen."
+          ] },
+          { "p": "Wenn Sie in der EU/im EWR oder im Vereinigten Königreich leben, haben Sie außerdem das Recht, Beschwerde bei Ihrer örtlichen Datenschutzaufsichtsbehörde einzulegen." }
+        ]
+      },
+      {
+        "h": "8. Alter",
+        "blocks": [
+          { "p": "Lasoon richtet sich an Erwachsene ab 18 Jahren. Wir verarbeiten nicht wissentlich Daten von Personen unter 18 Jahren." }
+        ]
+      },
+      {
+        "h": "9. Sicherheit",
+        "blocks": [
+          { "p": "Daten werden über verschlüsselte Verbindungen (HTTPS) übertragen. Daten auf Ihrem Gerät sind durch die Sicherheitsfunktionen Ihres Telefons geschützt; halten Sie Ihr Telefon gesperrt." }
+        ]
+      },
+      {
+        "h": "10. Änderungen dieser Erklärung",
+        "blocks": [
+          { "p": "Wenn wir ändern, wie die App Daten verwendet, aktualisieren wir diese Seite und das obige Datum und zeigen bei wesentlichen Änderungen einen Hinweis in der App an." }
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Nutzungsbedingungen",
+    "effective": "Gültig ab: 27. November 2026",
+    "intro": "Diese Bedingungen gelten, wenn Sie die App Lasoon nutzen. Wir haben uns bemüht, sie kurz und verständlich zu halten.",
+    "sections": [
+      {
+        "h": "1. Annahme dieser Bedingungen",
+        "blocks": [
+          { "p": "Indem Sie Lasoon herunterladen oder nutzen, stimmen Sie diesen Bedingungen und unserer <a href=\"{privacyUrl}\">Datenschutzerklärung</a> zu. Wenn Sie nicht einverstanden sind, nutzen Sie die App bitte nicht." }
+        ]
+      },
+      {
+        "h": "2. Was Lasoon ist – und was nicht",
+        "blocks": [
+          { "p": "Lasoon ist ein persönliches Ernährungstagebuch. Die App nutzt künstliche Intelligenz, um Kalorien, Eiweiß, Fett und Kohlenhydrate einer Mahlzeit anhand eines Fotos oder einer Beschreibung zu schätzen, und gibt allgemeine, nicht personalisierte Ernährungstipps." },
+          { "p": "<strong>Lasoon ist kein Medizinprodukt und erteilt keine medizinische Beratung.</strong> Schätzungen sind Näherungswerte und können falsch sein. Das Tagesziel wird mit einer Standardformel berechnet und ist keine Verordnung. Wenn Sie eine Erkrankung oder eine Essstörung haben, schwanger sind oder eine spezielle Diät einhalten, sprechen Sie mit einem Arzt oder einer qualifizierten Ernährungsfachkraft, bevor Sie Ihre Ernährung umstellen." }
+        ]
+      },
+      {
+        "h": "3. Wer Lasoon nutzen darf",
+        "blocks": [
+          { "p": "Sie müssen mindestens 18 Jahre alt sein, um die App zu nutzen." }
+        ]
+      },
+      {
+        "h": "4. Ihre Inhalte",
+        "blocks": [
+          { "p": "Ihre Fotos, Beschreibungen und Notizen bleiben Ihr Eigentum. Sie werden auf Ihrem Gerät gespeichert. Wenn Sie eine Analyse anfordern, erlauben Sie uns und unseren KI-Anbietern, diese ausschließlich zur Erstellung des Ergebnisses für Sie zu verarbeiten, wie in der Datenschutzerklärung beschrieben. Laden Sie keine Fotos anderer Personen ohne deren Erlaubnis und keine rechtswidrigen oder schädlichen Inhalte hoch." }
+        ]
+      },
+      {
+        "h": "5. Zulässige Nutzung",
+        "blocks": [
+          { "p": "Missbrauchen Sie die App nicht: Versuchen Sie nicht, die App oder unseren Server zu beschädigen, zu überlasten oder per Reverse Engineering zu analysieren, automatisieren Sie keine Anfragen und nutzen Sie die App nicht für rechtswidrige Zwecke. Wir können die Anzahl der Analysen pro Tag begrenzen und missbräuchliche Nutzung sperren." }
+        ]
+      },
+      {
+        "h": "6. Preis",
+        "blocks": [
+          { "p": "Lasoon ist derzeit kostenlos. Sollten wir kostenpflichtige Funktionen einführen, werden wir diese und ihre Preise in der App beschreiben und diese Bedingungen aktualisieren, bevor Sie zur Zahlung aufgefordert werden." }
+        ]
+      },
+      {
+        "h": "7. Geistiges Eigentum",
+        "blocks": [
+          { "p": "Der Name Lasoon, die Biber-Figur, das Design und der Code gehören uns. Sie dürfen sie ohne unsere schriftliche Genehmigung weder kopieren noch verbreiten." }
+        ]
+      },
+      {
+        "h": "8. Keine Gewährleistung",
+        "blocks": [
+          { "p": "Die App wird „wie besehen“ bereitgestellt. Wir tun unser Bestes, damit sie genau und verfügbar ist, garantieren jedoch nicht, dass die Nährwertschätzungen korrekt sind oder dass die App stets ohne Unterbrechung funktioniert." }
+        ]
+      },
+      {
+        "h": "9. Haftungsbeschränkung",
+        "blocks": [
+          { "p": "Soweit gesetzlich zulässig, haften wir nicht für indirekte Schäden oder Folgeschäden oder für Entscheidungen über Ihre Ernährung oder Gesundheit, die auf Grundlage der Schätzungen oder Tipps der App getroffen werden. Keine Bestimmung dieser Bedingungen schränkt Rechte ein, die Ihnen nach zwingendem Verbraucherschutzrecht zustehen." }
+        ]
+      },
+      {
+        "h": "10. Beendigung der Nutzung",
+        "blocks": [
+          { "p": "Sie können die Nutzung von Lasoon jederzeit beenden und alle Ihre Daten löschen, indem Sie die App deinstallieren. Wir können die Bereitstellung der App oder von Teilen davon einstellen." }
+        ]
+      },
+      {
+        "h": "11. Änderungen und anwendbares Recht",
+        "blocks": [
+          { "p": "Wir können diese Bedingungen aktualisieren; das obige Datum zeigt die aktuelle Fassung an, und über wesentliche Änderungen informieren wir Sie in der App. Diese Bedingungen unterliegen dem Recht der Ukraine, ohne dass Ihnen dadurch der Schutz der zwingenden Rechtsvorschriften des Landes entzogen wird, in dem Sie leben." }
+        ]
+      },
+      {
+        "h": "12. Kontakt",
+        "blocks": [
+          { "p": "{controller} · <a href=\"mailto:{email}\">{email}</a>" }
+        ]
+      }
+    ]
+  }
+}

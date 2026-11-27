@@ -1,0 +1,222 @@
+{
+  "lang": "tr",
+  "dir": "ltr",
+  "name": "Türkçe",
+  "meta": {
+    "title": "Lasoon — yemeğinin fotoğrafını çek, içinde ne olduğunu gör",
+    "description": "Lasoon, yapay zekâ destekli fotoğraf analizi sunan bir yemek günlüğüdür: bir fotoğraftan ya da kısa bir açıklamadan kalori, protein, yağ ve karbonhidrat değerleri ve kunduzdan samimi tavsiyeler."
+  },
+  "nav": {
+    "home": "Ana sayfa",
+    "privacy": "Gizlilik Politikası",
+    "terms": "Kullanım Koşulları",
+    "language": "Dil",
+    "back": "Ana sayfaya dön"
+  },
+  "home": {
+    "tagline": "Fotoğrafını çek — içinde ne olduğunu gör",
+    "subtitle": "Yemeğinin fotoğrafını çek ya da birkaç kelimeyle anlat. Lasoon kaloriyi, proteini, yağı ve karbonhidratı tahmin etsin; kunduz da sana sırada ne yiyebileceğini önersin.",
+    "features": [
+      {
+        "icon": "📸",
+        "title": "Bir fotoğraf yeterli",
+        "text": "Yapay zekâ yemeği tanır ve besin değerlerini saniyeler içinde tahmin eder. Tartıya da barkod okutmaya da gerek yok."
+      },
+      {
+        "icon": "🍽️",
+        "title": "Tüm günün tek tabakta",
+        "text": "Her öğün tabağa eklenir; etrafındaki halka da günlük hedefine ne kadar kaldığını gösterir."
+      },
+      {
+        "icon": "🦫",
+        "title": "Yargı değil, tavsiye",
+        "text": "Kunduzdan kısa ve samimi ipuçları: neler iyi gitti, bir sonraki öğününe ne ekleyebilirsin."
+      }
+    ],
+    "googlePlay": "Google Play'den alın",
+    "appStore": "App Store'dan indirin",
+    "redirectAndroid": "Google Play açılıyor…",
+    "redirectIos": "App Store açılıyor…",
+    "privacyNote": "Günlüğün telefonunda kalır. Hesap açmana gerek yok."
+  },
+  "privacy": {
+    "title": "Gizlilik Politikası",
+    "effective": "Yürürlük tarihi: 27 Kasım 2026",
+    "intro": "Bu politika, Lasoon uygulamasının hangi verileri kullandığını, bu verilerin nereye gittiğini ve sizin ne gibi bir kontrole sahip olduğunuzu açıklamaktadır. Lasoon'da hesap bulunmaz ve yemek günlüğünüz cihazınızda saklanır.",
+    "sections": [
+      {
+        "h": "1. Biz kimiz",
+        "blocks": [
+          { "p": "Lasoon, öğünlerinizin besin değerlerini fotoğraflardan veya kısa açıklamalardan yapay zekâ (YZ) kullanarak tahmin eden bir mobil yemek günlüğüdür. Uygulama, bu politika kapsamında verilerinizden sorumlu olan {controller} (\"biz\") tarafından yayımlanmaktadır." },
+          { "p": "İletişim: <a href=\"mailto:{email}\">{email}</a>." }
+        ]
+      },
+      {
+        "h": "2. Cihazınızda saklanan veriler",
+        "blocks": [
+          { "p": "Aşağıdaki veriler sizin tarafınızdan oluşturulur ve yalnızca telefonunuzda, uygulamanın özel depolama alanında saklanır:" },
+          { "ul": [
+            "<strong>Profiliniz:</strong> hedef, doğum yılı, cinsiyet, boy, kilo ve aktivite düzeyi — günlük kalori ve besin öğesi hedeflerinizi hesaplamak için kullanılır.",
+            "Ayarlarda yazdığınız <strong>kendinizle ilgili isteğe bağlı notlar</strong> (örneğin, \"Yağsız yemek pişiriyorum\").",
+            "<strong>Öğünleriniz:</strong> fotoğraflar, açıklamalar, YZ'nin besin değeri tahminleri ve tavsiyeleri ile her öğünün tarihi ve saati.",
+            "Ana ekranda sayıların gösterilip gösterilmeyeceği gibi <strong>uygulama ayarları</strong>."
+          ] },
+          { "p": "Bu verilerin bir kopyası bizde bulunmaz. Bir öğünü sildiğinizde veya uygulamayı kaldırdığınızda bu veriler silinir." }
+        ]
+      },
+      {
+        "h": "3. YZ analizi için gönderilen veriler",
+        "blocks": [
+          { "p": "Lasoon'dan bir öğünü analiz etmesini istediğinizde — ve yalnızca bu durumda — uygulama aşağıdakileri sunucumuza gönderir; sunucumuz da bunları bir YZ sağlayıcısına iletir:" },
+          { "ul": [
+            "öğünün fotoğrafı ve/veya öğüne ilişkin açıklamanız;",
+            "tavsiyelerin size uygun olması için yukarıda sayılan profil bilgileri (yaş, cinsiyet, boy, kilo, aktivite düzeyi, hedef) ve kendinizle ilgili isteğe bağlı notlarınız;",
+            "tavsiyelerin tüm günü dikkate alması için o gün daha önce kaydettiğiniz öğünlerin adları ve besin değerleri."
+          ] },
+          { "p": "YZ sağlayıcısı yemeğin adını, besin değeri tahminlerini ve tavsiyeleri döndürür; uygulama bunları cihazınızda saklar. İlk analizden önce onayınızı isteriz." },
+          { "p": "YZ sağlayıcıları: Google (Gemini API) ve yedek olarak OpenAI (OpenAI API). Bu sağlayıcılar, verileri sonucu üretmek amacıyla kendi API koşulları ve gizlilik politikaları çerçevesinde işler ve bu belgelerde açıklandığı şekilde kötüye kullanımın izlenmesi amacıyla geçici olarak saklayabilir. Adınızı, e-posta adresinizi, kişilerinizi veya konumunuzu göndermeyiz — uygulama bunları toplamaz." },
+          { "p": "Sunucumuz Google Firebase (Cloud Functions) üzerinde çalışır. İstek tamamlandıktan sonra fotoğraflarınızı veya açıklamalarınızı saklamaz; kötüye kullanımı önlemek amacıyla yalnızca kısa teknik kayıtlar ve cihaz başına bir istek sayacı tutar." }
+        ]
+      },
+      {
+        "h": "4. Uygulama tanılama verileri ve kullanım istatistikleri",
+        "blocks": [
+          { "p": "Uygulamanın çalışmaya devam etmesi ve geliştirilmesi için Google Firebase hizmetlerini kullanırız:" },
+          { "ul": [
+            "<strong>Firebase Crashlytics</strong> — çökme raporları: cihaz modeli, işletim sistemi sürümü, uygulama sürümü, çökmenin teknik ayrıntıları ve rastgele bir kurulum tanımlayıcısı.",
+            "<strong>Google Analytics for Firebase</strong> — hangi ekranların açıldığı ve hangi özelliklerin kullanıldığı gibi, rastgele bir uygulama örneği tanımlayıcısına bağlı anonim kullanım istatistikleri.",
+            "<strong>Firebase Remote Config</strong> — uygulama ayarlarını sunucumuzdan indirir.",
+            "<strong>Firebase App Check</strong> — sunucumuza gelen isteklerin orijinal uygulamadan geldiğini doğrular."
+          ] },
+          { "p": "Bu hizmetler fotoğraflarınızı, öğün açıklamalarınızı, profil bilgilerinizi veya notlarınızı almaz. Çökme raporları en fazla 90 gün, kullanım istatistikleri ise en fazla 14 ay saklanır." }
+        ]
+      },
+      {
+        "h": "5. Yapmadıklarımız",
+        "blocks": [
+          { "ul": [
+            "Verilerinizi satmayız veya reklam amacıyla paylaşmayız.",
+            "Reklam göstermeyiz.",
+            "Hesap oluşturmayız; adınızı, e-posta adresinizi veya telefon numaranızı istemeyiz.",
+            "Konumunuzu veya kişilerinizi kullanmayız."
+          ] }
+        ]
+      },
+      {
+        "h": "6. Hukuki dayanak",
+        "blocks": [
+          { "p": "GDPR gibi veri koruma mevzuatının uygulandığı durumlarda, YZ analizi için gönderilen verileri, ilk analizden önce verdiğiniz ve analiz özelliğini kullanmayarak dilediğiniz zaman geri çekebileceğiniz onayınıza dayanarak işleriz. Tanılama verileri ve kullanım istatistikleri, istikrarlı ve çalışır durumda bir uygulamaya ilişkin meşru menfaatimize dayanılarak işlenir." }
+        ]
+      },
+      {
+        "h": "7. Seçenekleriniz ve haklarınız",
+        "blocks": [
+          { "ul": [
+            "Uygulamadaki herhangi bir öğünü silebilir, uygulamayı kaldırarak tüm verilerinizi silebilirsiniz.",
+            "YZ analizini hiç kullanmamaya karar verebilirsiniz.",
+            "<a href=\"mailto:{email}\">{email}</a> adresine yazarak işlediğimiz veriler hakkında bilgi isteyebilir veya kurulumunuzla ilişkili tanılama verilerinin silinmesini talep edebilirsiniz. 30 gün içinde yanıt veririz."
+          ] },
+          { "p": "AB/AEA'da veya Birleşik Krallık'ta yaşıyorsanız, bulunduğunuz yerdeki veri koruma otoritesine şikâyette bulunma hakkınız da vardır." }
+        ]
+      },
+      {
+        "h": "8. Yaş",
+        "blocks": [
+          { "p": "Lasoon, 18 yaş ve üzeri yetişkinlere yöneliktir. 18 yaşından küçük kişilerin verilerini bilerek işlemeyiz." }
+        ]
+      },
+      {
+        "h": "9. Güvenlik",
+        "blocks": [
+          { "p": "Veriler şifreli bağlantılar (HTTPS) üzerinden gönderilir. Cihazınızdaki veriler telefonunuzun güvenlik önlemleriyle korunur; telefonunuzu kilitli tutun." }
+        ]
+      },
+      {
+        "h": "10. Bu politikadaki değişiklikler",
+        "blocks": [
+          { "p": "Uygulamanın verileri kullanma şeklini değiştirirsek bu sayfayı ve yukarıdaki tarihi güncelleriz; önemli değişiklikler için uygulamada bir bildirim gösteririz." }
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Kullanım Koşulları",
+    "effective": "Yürürlük tarihi: 27 Kasım 2026",
+    "intro": "Bu koşullar, Lasoon uygulamasını kullandığınızda geçerlidir. Koşulları kısa ve anlaşılır tutmaya çalıştık.",
+    "sections": [
+      {
+        "h": "1. Bu koşulların kabulü",
+        "blocks": [
+          { "p": "Lasoon'u indirerek veya kullanarak bu koşulları ve <a href=\"{privacyUrl}\">Gizlilik Politikamızı</a> kabul etmiş olursunuz. Kabul etmiyorsanız lütfen uygulamayı kullanmayın." }
+        ]
+      },
+      {
+        "h": "2. Lasoon nedir — ve ne değildir",
+        "blocks": [
+          { "p": "Lasoon kişisel bir yemek günlüğüdür. Bir öğünün kalori, protein, yağ ve karbonhidrat değerlerini bir fotoğraftan veya açıklamadan tahmin etmek için yapay zekâ kullanır ve beslenme hakkında genel, kişiye özel olmayan tavsiyeler verir." },
+          { "p": "<strong>Lasoon bir tıbbi cihaz değildir ve tıbbi tavsiye vermez.</strong> Tahminler yaklaşıktır ve hatalı olabilir. Günlük hedef standart bir formülle hesaplanır ve bir reçete değildir. Bir sağlık sorununuz veya yeme bozukluğunuz varsa, hamileyseniz ya da özel bir diyet uyguluyorsanız, beslenme şeklinizi değiştirmeden önce bir doktora veya kayıtlı bir diyetisyene danışın." }
+        ]
+      },
+      {
+        "h": "3. Lasoon'u kimler kullanabilir",
+        "blocks": [
+          { "p": "Uygulamayı kullanmak için en az 18 yaşında olmanız gerekir." }
+        ]
+      },
+      {
+        "h": "4. İçeriğiniz",
+        "blocks": [
+          { "p": "Fotoğraflarınız, açıklamalarınız ve notlarınız size ait olmaya devam eder. Bunlar cihazınızda saklanır. Bir analiz istediğinizde, bize ve YZ sağlayıcılarımıza bunları Gizlilik Politikası'nda açıklandığı şekilde yalnızca sizin için sonucu üretmek amacıyla işleme izni vermiş olursunuz. Başka kişilerin fotoğraflarını onların izni olmadan veya yasa dışı ya da zararlı herhangi bir içeriği yüklemeyin." }
+        ]
+      },
+      {
+        "h": "5. Kabul edilebilir kullanım",
+        "blocks": [
+          { "p": "Uygulamayı kötüye kullanmayın: uygulamayı veya sunucumuzu bozmaya, aşırı yüklemeye ya da tersine mühendislik uygulamaya çalışmayın, istekleri otomatikleştirmeyin ve uygulamayı yasa dışı herhangi bir amaçla kullanmayın. Günlük analiz sayısını sınırlayabilir ve kötüye kullanımı engelleyebiliriz." }
+        ]
+      },
+      {
+        "h": "6. Ücret",
+        "blocks": [
+          { "p": "Lasoon şu anda ücretsizdir. Ücretli özellikler sunmamız halinde, sizden ödeme yapmanız istenmeden önce bu özellikleri ve fiyatlarını uygulamada açıklar ve bu koşulları güncelleriz." }
+        ]
+      },
+      {
+        "h": "7. Fikri mülkiyet",
+        "blocks": [
+          { "p": "Lasoon adı, kunduz karakteri, tasarım ve kod bize aittir. Yazılı iznimiz olmadan bunları kopyalayamaz veya dağıtamazsınız." }
+        ]
+      },
+      {
+        "h": "8. Garanti verilmemesi",
+        "blocks": [
+          { "p": "Uygulama \"olduğu gibi\" sunulmaktadır. Uygulamanın doğru ve erişilebilir olması için elimizden geleni yaparız; ancak besin değeri tahminlerinin doğru olduğunu veya uygulamanın her zaman kesintisiz çalışacağını garanti etmeyiz." }
+        ]
+      },
+      {
+        "h": "9. Sorumluluğun sınırlandırılması",
+        "blocks": [
+          { "p": "Yasaların izin verdiği ölçüde, dolaylı veya sonuç olarak ortaya çıkan zararlardan ya da uygulamanın tahminlerine veya tavsiyelerine dayanarak beslenmeniz veya sağlığınızla ilgili aldığınız kararlardan sorumlu değiliz. Bu koşullardaki hiçbir hüküm, emredici tüketiciyi koruma mevzuatı kapsamındaki haklarınızı sınırlamaz." }
+        ]
+      },
+      {
+        "h": "10. Kullanımın sona ermesi",
+        "blocks": [
+          { "p": "Lasoon'u dilediğiniz zaman kullanmayı bırakabilir ve uygulamayı kaldırarak tüm verilerinizi silebilirsiniz. Uygulamanın veya bazı bölümlerinin sunulmasını durdurabiliriz." }
+        ]
+      },
+      {
+        "h": "11. Değişiklikler ve uygulanacak hukuk",
+        "blocks": [
+          { "p": "Bu koşulları güncelleyebiliriz; yukarıdaki tarih en son sürümü gösterir ve önemli değişiklikleri size uygulama içinde bildiririz. Bu koşullar, yaşadığınız ülkenin emredici yasalarının sağladığı korumadan sizi yoksun bırakmaksızın Ukrayna yasalarına tabidir." }
+        ]
+      },
+      {
+        "h": "12. İletişim",
+        "blocks": [
+          { "p": "{controller} · <a href=\"mailto:{email}\">{email}</a>" }
+        ]
+      }
+    ]
+  }
+}

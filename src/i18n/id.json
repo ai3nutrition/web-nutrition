@@ -1,0 +1,222 @@
+{
+  "lang": "id",
+  "dir": "ltr",
+  "name": "Bahasa Indonesia",
+  "meta": {
+    "title": "Lasoon — foto makananmu, lihat kandungannya",
+    "description": "Lasoon adalah buku harian makanan dengan analisis foto berbasis AI: kalori, protein, lemak, dan karbohidrat dari foto atau deskripsi singkat, plus saran ramah dari si berang-berang."
+  },
+  "nav": {
+    "home": "Beranda",
+    "privacy": "Kebijakan Privasi",
+    "terms": "Ketentuan Penggunaan",
+    "language": "Bahasa",
+    "back": "Kembali ke beranda"
+  },
+  "home": {
+    "tagline": "Foto makananmu — lihat kandungannya",
+    "subtitle": "Foto makananmu atau ceritakan dalam beberapa kata. Lasoon memperkirakan kalori, protein, lemak, dan karbohidratnya, lalu si berang-berang menyarankan apa yang sebaiknya kamu makan berikutnya.",
+    "features": [
+      {
+        "icon": "📸",
+        "title": "Cukup satu foto",
+        "text": "AI mengenali hidangan dan memperkirakan nilai gizinya dalam hitungan detik. Tanpa timbangan, tanpa pindai barcode."
+      },
+      {
+        "icon": "🍽️",
+        "title": "Seharian dalam satu piring",
+        "text": "Setiap makanan masuk ke piring, dan cincin di sekelilingnya menunjukkan berapa banyak target harianmu yang masih tersisa."
+      },
+      {
+        "icon": "🦫",
+        "title": "Saran, bukan penghakiman",
+        "text": "Tips singkat dan ramah dari si berang-berang: apa yang sudah bagus dan apa yang bisa ditambahkan di makan berikutnya."
+      }
+    ],
+    "googlePlay": "Temukan di Google Play",
+    "appStore": "Download di App Store",
+    "redirectAndroid": "Membuka Google Play…",
+    "redirectIos": "Membuka App Store…",
+    "privacyNote": "Buku harianmu tetap tersimpan di ponselmu. Tanpa perlu akun."
+  },
+  "privacy": {
+    "title": "Kebijakan Privasi",
+    "effective": "Tanggal berlaku: 27 November 2026",
+    "intro": "Kebijakan ini menjelaskan data apa yang digunakan oleh aplikasi Lasoon, ke mana data tersebut dikirim, dan kendali apa yang Anda miliki. Lasoon tidak menggunakan akun dan menyimpan buku harian makanan Anda di perangkat Anda.",
+    "sections": [
+      {
+        "h": "1. Siapa kami",
+        "blocks": [
+          { "p": "Lasoon adalah buku harian makanan seluler yang memperkirakan nilai gizi makanan Anda dari foto atau deskripsi singkat menggunakan kecerdasan buatan (AI). Aplikasi ini diterbitkan oleh {controller} (\"kami\"), yang bertanggung jawab atas data Anda berdasarkan kebijakan ini." },
+          { "p": "Kontak: <a href=\"mailto:{email}\">{email}</a>." }
+        ]
+      },
+      {
+        "h": "2. Data yang disimpan di perangkat Anda",
+        "blocks": [
+          { "p": "Data berikut dibuat oleh Anda dan hanya disimpan di ponsel Anda, dalam penyimpanan pribadi aplikasi:" },
+          { "ul": [
+            "<strong>Profil Anda:</strong> tujuan, tahun lahir, jenis kelamin, tinggi badan, berat badan, dan tingkat aktivitas — digunakan untuk menghitung target kalori dan zat gizi harian Anda.",
+            "<strong>Catatan opsional tentang diri Anda</strong> yang Anda tulis di pengaturan (misalnya, \"Saya memasak tanpa minyak\").",
+            "<strong>Makanan Anda:</strong> foto, deskripsi, perkiraan nilai gizi dan saran dari AI, serta tanggal dan waktu setiap makan.",
+            "<strong>Pengaturan aplikasi</strong>, seperti apakah angka ditampilkan di layar utama."
+          ] },
+          { "p": "Kami tidak memiliki salinan data ini. Data ini dihapus ketika Anda menghapus suatu makanan atau mencopot pemasangan aplikasi." }
+        ]
+      },
+      {
+        "h": "3. Data yang dikirim untuk analisis AI",
+        "blocks": [
+          { "p": "Ketika Anda meminta Lasoon menganalisis suatu makanan — dan hanya pada saat itu — aplikasi mengirimkan hal-hal berikut ke server kami, yang kemudian meneruskannya ke penyedia AI:" },
+          { "ul": [
+            "foto makanan dan/atau deskripsi Anda tentang makanan tersebut;",
+            "rincian profil yang disebutkan di atas (usia, jenis kelamin, tinggi badan, berat badan, tingkat aktivitas, tujuan) serta catatan opsional tentang diri Anda, agar saran sesuai dengan Anda;",
+            "nama dan nilai gizi makanan yang telah Anda catat pada hari itu, agar saran mempertimbangkan keseluruhan hari."
+          ] },
+          { "p": "Penyedia AI mengembalikan nama hidangan, perkiraan nilai gizi, dan saran, yang kemudian disimpan oleh aplikasi di perangkat Anda. Kami meminta persetujuan Anda sebelum analisis pertama." },
+          { "p": "Penyedia AI: Google (Gemini API) dan, sebagai cadangan, OpenAI (OpenAI API). Mereka memproses data untuk menghasilkan hasil analisis berdasarkan ketentuan API dan kebijakan privasi mereka, dan dapat menyimpannya untuk sementara guna memantau penyalahgunaan sebagaimana dijelaskan di sana. Kami tidak mengirimkan nama, email, kontak, atau lokasi Anda — aplikasi tidak mengumpulkannya." },
+          { "p": "Server kami berjalan di Google Firebase (Cloud Functions). Server tidak menyimpan foto atau deskripsi Anda setelah permintaan selesai; server hanya menyimpan log teknis singkat dan penghitung permintaan per perangkat untuk mencegah penyalahgunaan." }
+        ]
+      },
+      {
+        "h": "4. Diagnostik aplikasi dan statistik penggunaan",
+        "blocks": [
+          { "p": "Kami menggunakan layanan Google Firebase untuk menjaga aplikasi tetap berfungsi dan untuk menyempurnakannya:" },
+          { "ul": [
+            "<strong>Firebase Crashlytics</strong> — laporan kerusakan (crash): model perangkat, versi sistem operasi, versi aplikasi, rincian teknis kerusakan, dan pengenal instalasi acak.",
+            "<strong>Google Analytics for Firebase</strong> — statistik penggunaan anonim, seperti layar mana yang dibuka dan fitur mana yang digunakan, yang ditautkan ke pengenal instans aplikasi acak.",
+            "<strong>Firebase Remote Config</strong> — mengunduh pengaturan aplikasi dari server kami.",
+            "<strong>Firebase App Check</strong> — memastikan bahwa permintaan ke server kami berasal dari aplikasi asli."
+          ] },
+          { "p": "Layanan ini tidak menerima foto, deskripsi makanan, rincian profil, atau catatan Anda. Laporan kerusakan disimpan paling lama 90 hari; statistik penggunaan tidak lebih dari 14 bulan." }
+        ]
+      },
+      {
+        "h": "5. Hal yang tidak kami lakukan",
+        "blocks": [
+          { "ul": [
+            "Kami tidak menjual data Anda atau membagikannya untuk keperluan iklan.",
+            "Kami tidak menampilkan iklan.",
+            "Kami tidak membuat akun atau meminta nama, email, atau nomor telepon Anda.",
+            "Kami tidak menggunakan lokasi atau kontak Anda."
+          ] }
+        ]
+      },
+      {
+        "h": "6. Dasar hukum",
+        "blocks": [
+          { "p": "Apabila berlaku undang-undang pelindungan data seperti GDPR, kami memproses data yang dikirim untuk analisis AI berdasarkan persetujuan Anda, yang Anda berikan sebelum analisis pertama dan dapat Anda tarik kapan saja dengan tidak menggunakan fitur analisis. Data diagnostik dan statistik penggunaan diproses berdasarkan kepentingan sah kami untuk menyediakan aplikasi yang stabil dan berfungsi dengan baik." }
+        ]
+      },
+      {
+        "h": "7. Pilihan dan hak Anda",
+        "blocks": [
+          { "ul": [
+            "Anda dapat menghapus makanan apa pun di aplikasi, dan menghapus seluruh data Anda dengan mencopot pemasangan aplikasi.",
+            "Anda dapat memutuskan untuk sama sekali tidak menggunakan analisis AI.",
+            "Anda dapat menanyakan kepada kami tentang data yang kami proses, atau meminta kami menghapus data diagnostik yang terkait dengan instalasi Anda, dengan menulis ke <a href=\"mailto:{email}\">{email}</a>. Kami akan membalas dalam 30 hari."
+          ] },
+          { "p": "Jika Anda tinggal di UE/EEA atau Inggris Raya, Anda juga berhak mengajukan pengaduan kepada otoritas pelindungan data setempat." }
+        ]
+      },
+      {
+        "h": "8. Usia",
+        "blocks": [
+          { "p": "Lasoon ditujukan untuk orang dewasa berusia 18 tahun ke atas. Kami tidak dengan sengaja memproses data siapa pun yang berusia di bawah 18 tahun." }
+        ]
+      },
+      {
+        "h": "9. Keamanan",
+        "blocks": [
+          { "p": "Data dikirim melalui koneksi terenkripsi (HTTPS). Data di perangkat Anda dilindungi oleh keamanan ponsel Anda; pastikan ponsel Anda selalu terkunci." }
+        ]
+      },
+      {
+        "h": "10. Perubahan pada kebijakan ini",
+        "blocks": [
+          { "p": "Jika kami mengubah cara aplikasi menggunakan data, kami akan memperbarui halaman ini dan tanggal di atas, serta menampilkan pemberitahuan di aplikasi untuk perubahan yang signifikan." }
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Ketentuan Penggunaan",
+    "effective": "Tanggal berlaku: 27 November 2026",
+    "intro": "Ketentuan ini berlaku ketika Anda menggunakan aplikasi Lasoon. Kami berusaha membuatnya singkat dan jelas.",
+    "sections": [
+      {
+        "h": "1. Penerimaan ketentuan ini",
+        "blocks": [
+          { "p": "Dengan mengunduh atau menggunakan Lasoon, Anda menyetujui ketentuan ini dan <a href=\"{privacyUrl}\">Kebijakan Privasi</a> kami. Jika Anda tidak setuju, mohon jangan gunakan aplikasi ini." }
+        ]
+      },
+      {
+        "h": "2. Apa itu Lasoon — dan apa yang bukan",
+        "blocks": [
+          { "p": "Lasoon adalah buku harian makanan pribadi. Aplikasi ini menggunakan kecerdasan buatan untuk memperkirakan kalori, protein, lemak, dan karbohidrat suatu makanan dari foto atau deskripsi, serta memberikan saran umum yang tidak dipersonalisasi tentang pola makan." },
+          { "p": "<strong>Lasoon bukan perangkat medis dan tidak memberikan nasihat medis.</strong> Perkiraan bersifat perkiraan kasar dan dapat keliru. Target harian dihitung dengan rumus standar dan bukan merupakan resep atau anjuran medis. Jika Anda memiliki kondisi medis, gangguan makan, sedang hamil, atau menjalani diet khusus, konsultasikan dengan dokter atau ahli gizi terdaftar sebelum mengubah pola makan Anda." }
+        ]
+      },
+      {
+        "h": "3. Siapa yang dapat menggunakan Lasoon",
+        "blocks": [
+          { "p": "Anda harus berusia minimal 18 tahun untuk menggunakan aplikasi ini." }
+        ]
+      },
+      {
+        "h": "4. Konten Anda",
+        "blocks": [
+          { "p": "Foto, deskripsi, dan catatan Anda tetap menjadi milik Anda. Semuanya disimpan di perangkat Anda. Ketika Anda meminta analisis, Anda mengizinkan kami dan penyedia AI kami untuk memprosesnya semata-mata untuk menghasilkan hasil bagi Anda, sebagaimana dijelaskan dalam Kebijakan Privasi. Jangan mengunggah foto orang lain tanpa izin mereka, atau apa pun yang ilegal atau berbahaya." }
+        ]
+      },
+      {
+        "h": "5. Penggunaan yang dapat diterima",
+        "blocks": [
+          { "p": "Jangan menyalahgunakan aplikasi: jangan mencoba merusak, membebani secara berlebihan, atau merekayasa balik aplikasi maupun server kami, jangan mengotomatiskan permintaan, dan jangan menggunakannya untuk hal apa pun yang ilegal. Kami dapat membatasi jumlah analisis per hari dan memblokir penggunaan yang bersifat penyalahgunaan." }
+        ]
+      },
+      {
+        "h": "6. Harga",
+        "blocks": [
+          { "p": "Lasoon saat ini gratis. Jika kami memperkenalkan fitur berbayar, kami akan menjelaskan fitur tersebut beserta harganya di aplikasi dan memperbarui ketentuan ini sebelum Anda diminta untuk membayar." }
+        ]
+      },
+      {
+        "h": "7. Kekayaan intelektual",
+        "blocks": [
+          { "p": "Nama Lasoon, karakter berang-berang, desain, dan kode adalah milik kami. Anda tidak boleh menyalin atau mendistribusikannya tanpa izin tertulis dari kami." }
+        ]
+      },
+      {
+        "h": "8. Tanpa jaminan",
+        "blocks": [
+          { "p": "Aplikasi ini disediakan \"sebagaimana adanya\". Kami berupaya sebaik mungkin menjaga keakuratan dan ketersediaannya, tetapi kami tidak menjamin bahwa perkiraan nilai gizi selalu benar atau bahwa aplikasi akan selalu berfungsi tanpa gangguan." }
+        ]
+      },
+      {
+        "h": "9. Batasan tanggung jawab",
+        "blocks": [
+          { "p": "Sejauh diizinkan oleh hukum, kami tidak bertanggung jawab atas kerugian tidak langsung atau kerugian konsekuensial, ataupun atas keputusan mengenai pola makan atau kesehatan Anda yang diambil berdasarkan perkiraan atau saran dari aplikasi. Tidak ada satu pun ketentuan ini yang membatasi hak-hak Anda berdasarkan undang-undang perlindungan konsumen yang bersifat wajib." }
+        ]
+      },
+      {
+        "h": "10. Mengakhiri penggunaan",
+        "blocks": [
+          { "p": "Anda dapat berhenti menggunakan Lasoon kapan saja dan menghapus seluruh data Anda dengan mencopot pemasangan aplikasi. Kami dapat menghentikan penyediaan aplikasi atau sebagian darinya." }
+        ]
+      },
+      {
+        "h": "11. Perubahan dan hukum yang berlaku",
+        "blocks": [
+          { "p": "Kami dapat memperbarui ketentuan ini; tanggal di atas menunjukkan versi terbaru, dan kami akan memberi tahu Anda di aplikasi mengenai perubahan yang signifikan. Ketentuan ini diatur oleh hukum Ukraina, tanpa menghilangkan perlindungan yang diberikan kepada Anda oleh hukum wajib di negara tempat Anda tinggal." }
+        ]
+      },
+      {
+        "h": "12. Kontak",
+        "blocks": [
+          { "p": "{controller} · <a href=\"mailto:{email}\">{email}</a>" }
+        ]
+      }
+    ]
+  }
+}

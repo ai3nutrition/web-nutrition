@@ -1,0 +1,222 @@
+{
+  "lang": "es",
+  "dir": "ltr",
+  "name": "Español",
+  "meta": {
+    "title": "Lasoon — haz una foto a tu comida y descubre qué lleva",
+    "description": "Lasoon es un diario de comidas con análisis de fotos por IA: calorías, proteínas, grasas y carbohidratos a partir de una foto o una breve descripción, y consejos amables del castor."
+  },
+  "nav": {
+    "home": "Inicio",
+    "privacy": "Política de privacidad",
+    "terms": "Condiciones de uso",
+    "language": "Idioma",
+    "back": "Volver al inicio"
+  },
+  "home": {
+    "tagline": "Haz una foto a tu comida y descubre qué lleva",
+    "subtitle": "Fotografía tu plato o descríbelo en pocas palabras. Lasoon calcula las calorías, proteínas, grasas y carbohidratos, y el castor te sugiere qué comer después.",
+    "features": [
+      {
+        "icon": "📸",
+        "title": "Con una foto basta",
+        "text": "La IA reconoce el plato y estima sus valores nutricionales en segundos. Sin básculas ni códigos de barras."
+      },
+      {
+        "icon": "🍽️",
+        "title": "Todo tu día en un plato",
+        "text": "Cada comida va al plato, y el anillo que lo rodea te muestra cuánto te queda de tu objetivo diario."
+      },
+      {
+        "icon": "🦫",
+        "title": "Consejos, no juicios",
+        "text": "Consejos breves y amables del castor: qué has hecho bien y qué añadir en tu próxima comida."
+      }
+    ],
+    "googlePlay": "Disponible en Google Play",
+    "appStore": "Descárgalo en el App Store",
+    "redirectAndroid": "Abriendo Google Play…",
+    "redirectIos": "Abriendo el App Store…",
+    "privacyNote": "Tu diario se queda en tu móvil. Sin necesidad de crear una cuenta."
+  },
+  "privacy": {
+    "title": "Política de privacidad",
+    "effective": "Fecha de entrada en vigor: 27 de noviembre de 2026",
+    "intro": "Esta política explica qué datos utiliza la aplicación Lasoon, adónde se envían y qué control tiene usted sobre ellos. Lasoon no utiliza cuentas y guarda su diario de comidas en su dispositivo.",
+    "sections": [
+      {
+        "h": "1. Quiénes somos",
+        "blocks": [
+          { "p": "Lasoon es un diario de comidas móvil que estima el valor nutricional de sus comidas a partir de fotos o breves descripciones mediante inteligencia artificial (IA). La aplicación es publicada por {controller} (\"nosotros\"), que es el responsable de sus datos conforme a esta política." },
+          { "p": "Contacto: <a href=\"mailto:{email}\">{email}</a>." }
+        ]
+      },
+      {
+        "h": "2. Datos almacenados en su dispositivo",
+        "blocks": [
+          { "p": "Los siguientes datos los crea usted y se almacenan únicamente en su teléfono, en el almacenamiento privado de la aplicación:" },
+          { "ul": [
+            "<strong>Su perfil:</strong> objetivo, año de nacimiento, sexo, altura, peso y nivel de actividad, que se utilizan para calcular sus objetivos diarios de calorías y nutrientes.",
+            "<strong>Notas opcionales sobre usted</strong> que escribe en los ajustes (por ejemplo, \"cocino sin aceite\").",
+            "<strong>Sus comidas:</strong> fotos, descripciones, las estimaciones nutricionales y los consejos de la IA, y la fecha y hora de cada comida.",
+            "<strong>Ajustes de la aplicación</strong>, como si se muestran las cifras en la pantalla principal."
+          ] },
+          { "p": "No disponemos de una copia de estos datos. Se eliminan cuando usted borra una comida o desinstala la aplicación." }
+        ]
+      },
+      {
+        "h": "3. Datos enviados para el análisis por IA",
+        "blocks": [
+          { "p": "Cuando usted pide a Lasoon que analice una comida, y solo entonces, la aplicación envía lo siguiente a nuestro servidor, que lo reenvía a un proveedor de IA:" },
+          { "ul": [
+            "la foto de la comida y/o su descripción de la misma;",
+            "los datos del perfil indicados anteriormente (edad, sexo, altura, peso, nivel de actividad, objetivo) y sus notas opcionales sobre usted, para que los consejos se adapten a usted;",
+            "los nombres y valores nutricionales de las comidas que ya ha registrado ese día, para que los consejos tengan en cuenta el día completo."
+          ] },
+          { "p": "El proveedor de IA devuelve el nombre del plato, las estimaciones nutricionales y los consejos, que la aplicación almacena en su dispositivo. Le pedimos su consentimiento antes del primer análisis." },
+          { "p": "Proveedores de IA: Google (Gemini API) y, como alternativa de respaldo, OpenAI (OpenAI API). Tratan los datos para generar el resultado conforme a sus condiciones de API y políticas de privacidad, y pueden conservarlos temporalmente para la supervisión de abusos según se describe en ellas. No enviamos su nombre, correo electrónico, contactos ni ubicación: la aplicación no los recopila." },
+          { "p": "Nuestro servidor funciona en Google Firebase (Cloud Functions). No almacena sus fotos ni descripciones una vez completada la solicitud; solo conserva breves registros técnicos y un contador de solicitudes por dispositivo para prevenir abusos." }
+        ]
+      },
+      {
+        "h": "4. Diagnóstico de la aplicación y estadísticas de uso",
+        "blocks": [
+          { "p": "Utilizamos servicios de Google Firebase para mantener la aplicación en funcionamiento y mejorarla:" },
+          { "ul": [
+            "<strong>Firebase Crashlytics</strong>: informes de fallos con el modelo del dispositivo, la versión del sistema operativo, la versión de la aplicación, los detalles técnicos del fallo y un identificador de instalación aleatorio.",
+            "<strong>Google Analytics for Firebase</strong>: estadísticas de uso anónimas, como qué pantallas se abren y qué funciones se utilizan, vinculadas a un identificador aleatorio de instancia de la aplicación.",
+            "<strong>Firebase Remote Config</strong>: descarga los ajustes de la aplicación desde nuestro servidor.",
+            "<strong>Firebase App Check</strong>: confirma que las solicitudes a nuestro servidor proceden de la aplicación auténtica."
+          ] },
+          { "p": "Estos servicios no reciben sus fotos, descripciones de comidas, datos del perfil ni notas. Los informes de fallos se conservan durante un máximo de 90 días; las estadísticas de uso, durante no más de 14 meses." }
+        ]
+      },
+      {
+        "h": "5. Lo que no hacemos",
+        "blocks": [
+          { "ul": [
+            "No vendemos sus datos ni los compartimos con fines publicitarios.",
+            "No mostramos anuncios.",
+            "No creamos cuentas ni le pedimos su nombre, correo electrónico o número de teléfono.",
+            "No utilizamos su ubicación ni sus contactos."
+          ] }
+        ]
+      },
+      {
+        "h": "6. Base jurídica",
+        "blocks": [
+          { "p": "Cuando sea aplicable la normativa de protección de datos, como el GDPR (RGPD), tratamos los datos enviados para el análisis por IA sobre la base de su consentimiento, que usted otorga antes del primer análisis y puede retirar en cualquier momento dejando de utilizar la función de análisis. Los datos de diagnóstico y las estadísticas de uso se tratan sobre la base de nuestro interés legítimo en que la aplicación sea estable y funcione correctamente." }
+        ]
+      },
+      {
+        "h": "7. Sus opciones y derechos",
+        "blocks": [
+          { "ul": [
+            "Puede eliminar cualquier comida en la aplicación y eliminar todos sus datos desinstalando la aplicación.",
+            "Puede decidir no utilizar en absoluto el análisis por IA.",
+            "Puede consultarnos sobre los datos que tratamos o solicitarnos que eliminemos los datos de diagnóstico vinculados a su instalación escribiendo a <a href=\"mailto:{email}\">{email}</a>. Respondemos en un plazo de 30 días."
+          ] },
+          { "p": "Si reside en la UE/EEE o en el Reino Unido, también tiene derecho a presentar una reclamación ante su autoridad local de protección de datos." }
+        ]
+      },
+      {
+        "h": "8. Edad",
+        "blocks": [
+          { "p": "Lasoon está destinada a adultos de 18 años o más. No tratamos a sabiendas datos de menores de 18 años." }
+        ]
+      },
+      {
+        "h": "9. Seguridad",
+        "blocks": [
+          { "p": "Los datos se envían a través de conexiones cifradas (HTTPS). Los datos de su dispositivo están protegidos por la seguridad de su teléfono; mantenga su teléfono bloqueado." }
+        ]
+      },
+      {
+        "h": "10. Cambios en esta política",
+        "blocks": [
+          { "p": "Si cambiamos la forma en que la aplicación utiliza los datos, actualizaremos esta página y la fecha indicada arriba, y mostraremos un aviso en la aplicación en caso de cambios significativos." }
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Condiciones de uso",
+    "effective": "Fecha de entrada en vigor: 27 de noviembre de 2026",
+    "intro": "Estas condiciones se aplican cuando usted utiliza la aplicación Lasoon. Hemos intentado que sean breves y claras.",
+    "sections": [
+      {
+        "h": "1. Aceptación de estas condiciones",
+        "blocks": [
+          { "p": "Al descargar o utilizar Lasoon, usted acepta estas condiciones y nuestra <a href=\"{privacyUrl}\">Política de privacidad</a>. Si no está de acuerdo, le rogamos que no utilice la aplicación." }
+        ]
+      },
+      {
+        "h": "2. Qué es Lasoon y qué no es",
+        "blocks": [
+          { "p": "Lasoon es un diario de comidas personal. Utiliza inteligencia artificial para estimar las calorías, proteínas, grasas y carbohidratos de una comida a partir de una foto o una descripción, y ofrece consejos generales, no personalizados, sobre alimentación." },
+          { "p": "<strong>Lasoon no es un producto sanitario y no ofrece asesoramiento médico.</strong> Las estimaciones son aproximadas y pueden ser erróneas. El objetivo diario se calcula con una fórmula estándar y no constituye una prescripción. Si padece alguna enfermedad o un trastorno de la conducta alimentaria, está embarazada o sigue una dieta especial, consulte a un médico o a un dietista-nutricionista titulado antes de cambiar su alimentación." }
+        ]
+      },
+      {
+        "h": "3. Quién puede utilizar Lasoon",
+        "blocks": [
+          { "p": "Debe tener al menos 18 años para utilizar la aplicación." }
+        ]
+      },
+      {
+        "h": "4. Su contenido",
+        "blocks": [
+          { "p": "Sus fotos, descripciones y notas siguen siendo suyas. Se almacenan en su dispositivo. Cuando solicita un análisis, nos autoriza a nosotros y a nuestros proveedores de IA a tratarlos únicamente para generar el resultado para usted, tal como se describe en la Política de privacidad. No suba fotos de otras personas sin su permiso, ni ningún contenido ilegal o dañino." }
+        ]
+      },
+      {
+        "h": "5. Uso aceptable",
+        "blocks": [
+          { "p": "No haga un uso indebido de la aplicación: no intente dañarla, sobrecargarla ni aplicar ingeniería inversa a ella o a nuestro servidor, no automatice solicitudes y no la utilice con fines ilegales. Podemos limitar el número de análisis diarios y bloquear el uso abusivo." }
+        ]
+      },
+      {
+        "h": "6. Precio",
+        "blocks": [
+          { "p": "Actualmente Lasoon es gratuita. Si introducimos funciones de pago, las describiremos junto con sus precios en la aplicación y actualizaremos estas condiciones antes de que se le pida realizar ningún pago." }
+        ]
+      },
+      {
+        "h": "7. Propiedad intelectual",
+        "blocks": [
+          { "p": "El nombre Lasoon, el personaje del castor, el diseño y el código nos pertenecen. No puede copiarlos ni distribuirlos sin nuestro permiso por escrito." }
+        ]
+      },
+      {
+        "h": "8. Ausencia de garantía",
+        "blocks": [
+          { "p": "La aplicación se proporciona \"tal cual\". Hacemos todo lo posible para que sea precisa y esté disponible, pero no garantizamos que las estimaciones nutricionales sean correctas ni que la aplicación funcione siempre sin interrupciones." }
+        ]
+      },
+      {
+        "h": "9. Limitación de responsabilidad",
+        "blocks": [
+          { "p": "En la medida en que lo permita la ley, no somos responsables de daños indirectos o consecuentes, ni de las decisiones sobre su alimentación o su salud tomadas sobre la base de las estimaciones o los consejos de la aplicación. Nada de lo dispuesto en estas condiciones limita los derechos que le corresponden en virtud de la legislación imperativa de protección de los consumidores." }
+        ]
+      },
+      {
+        "h": "10. Fin del uso",
+        "blocks": [
+          { "p": "Puede dejar de utilizar Lasoon en cualquier momento y eliminar todos sus datos desinstalando la aplicación. Podemos dejar de ofrecer la aplicación o partes de ella." }
+        ]
+      },
+      {
+        "h": "11. Cambios y legislación aplicable",
+        "blocks": [
+          { "p": "Podemos actualizar estas condiciones; la fecha indicada arriba muestra la versión más reciente, y le notificaremos en la aplicación los cambios significativos. Estas condiciones se rigen por la legislación de Ucrania, sin que ello le prive de la protección de las leyes imperativas del país en el que reside." }
+        ]
+      },
+      {
+        "h": "12. Contacto",
+        "blocks": [
+          { "p": "{controller} · <a href=\"mailto:{email}\">{email}</a>" }
+        ]
+      }
+    ]
+  }
+}
