@@ -1,4 +1,4 @@
-/* Lasoon site — the same palette and type as the app: warm neutrals, violet accent, Fixel. */
+/* Lasoon site — the same palette and type as the app: warm neutrals, olive accent from the beaver's hoodie, Fixel. */
 
 @font-face {
   font-family: "Fixel";
@@ -26,9 +26,9 @@
   --text: #131214;
   --text-secondary: #6E7375;
   --border: #ECE6DD;
-  --accent: #7257FF;
-  --accent-strong: #5336E2;
-  --accent-subtle: #F0EDFF;
+  --accent: #59692A;
+  --accent-strong: #45521F;
+  --accent-subtle: #EFF1E2;
   --radius: 20px;
 }
 
@@ -40,8 +40,8 @@
     --text: #F4F3F6;
     --text-secondary: #A9A6AE;
     --border: #2E2B33;
-    --accent-strong: #B3A6FF;
-    --accent-subtle: #2A2440;
+    --accent-strong: #BCCB82;
+    --accent-subtle: #262A18;
   }
 }
 
@@ -169,7 +169,7 @@ h1 {
 
 .store-button:hover { transform: translateY(-1px); }
 .store-button:active { opacity: 0.85; }
-.store-button.google-play { background: var(--accent); box-shadow: 0 8px 24px rgba(114, 87, 255, 0.3); }
+.store-button.google-play { background: var(--accent); box-shadow: 0 8px 24px rgba(89, 105, 42, 0.3); }
 .store-button.app-store { background: #131214; }
 
 @media (prefers-color-scheme: dark) {
