@@ -41,7 +41,7 @@
   },
   "privacy": {
     "title": "Chính sách quyền riêng tư",
-    "effective": "Ngày có hiệu lực: 27 tháng 11 năm 2026",
+    "effective": "Ngày có hiệu lực: 30 tháng 11 năm 2026",
     "intro": "Chính sách này giải thích ứng dụng Lasoon sử dụng những dữ liệu nào, dữ liệu đó được gửi đến đâu và quý vị có những quyền kiểm soát gì. Lasoon không sử dụng tài khoản và lưu nhật ký ăn uống của quý vị trên thiết bị của quý vị.",
     "sections": [
       {
@@ -56,7 +56,7 @@
         "blocks": [
           { "p": "Những dữ liệu sau do quý vị tạo ra và chỉ được lưu trên điện thoại của quý vị, trong vùng lưu trữ riêng của ứng dụng:" },
           { "ul": [
-            "<strong>Hồ sơ của quý vị:</strong> mục tiêu, năm sinh, giới tính, chiều cao, cân nặng và mức độ vận động — được dùng để tính mục tiêu calo và chất dinh dưỡng hằng ngày của quý vị.",
+            "<strong>Hồ sơ của quý vị:</strong> mục tiêu, ngày sinh, giới tính, chiều cao, cân nặng và mức độ vận động — được dùng để tính mục tiêu calo và chất dinh dưỡng hằng ngày của quý vị.",
             "<strong>Ghi chú tùy chọn về bản thân</strong> mà quý vị viết trong phần cài đặt (ví dụ: \"Tôi nấu ăn không dùng dầu\").",
             "<strong>Các bữa ăn của quý vị:</strong> ảnh, mô tả, ước tính dinh dưỡng và lời khuyên của AI, cùng ngày giờ của từng bữa ăn.",
             "<strong>Cài đặt ứng dụng</strong>, chẳng hạn như có hiển thị các con số trên màn hình chính hay không."
@@ -73,6 +73,7 @@
             "các thông tin hồ sơ nêu trên (tuổi, giới tính, chiều cao, cân nặng, mức độ vận động, mục tiêu) và ghi chú tùy chọn về bản thân, để lời khuyên phù hợp với quý vị;",
             "tên và giá trị dinh dưỡng của các bữa ăn quý vị đã ghi lại trong ngày hôm đó, để lời khuyên xét đến toàn bộ ngày."
           ] },
+          { "p": "Mỗi ngày một lần, nếu quý vị đã ghi lại bữa ăn vào ngày hôm trước, ứng dụng cũng gửi các bữa ăn của ngày đó cùng với các thông tin hồ sơ nêu trên để chuẩn bị bản tóm tắt ngắn về ngày đó và lời khuyên cho hôm nay." },
           { "p": "Nhà cung cấp AI trả về tên món ăn, ước tính dinh dưỡng và lời khuyên, và ứng dụng sẽ lưu chúng trên thiết bị của quý vị. Chúng tôi xin sự đồng ý của quý vị trước lần phân tích đầu tiên." },
           { "p": "Các nhà cung cấp AI: Google (Gemini API) và, làm phương án dự phòng, OpenAI (OpenAI API). Các nhà cung cấp này xử lý dữ liệu để tạo ra kết quả theo điều khoản API và chính sách quyền riêng tư của họ, và có thể lưu giữ dữ liệu tạm thời nhằm giám sát hành vi lạm dụng như được mô tả trong các tài liệu đó. Chúng tôi không gửi tên, email, danh bạ hoặc vị trí của quý vị — ứng dụng không thu thập những thông tin này." },
           { "p": "Máy chủ của chúng tôi chạy trên Google Firebase (Cloud Functions). Máy chủ không lưu ảnh hoặc mô tả của quý vị sau khi yêu cầu hoàn tất; máy chủ chỉ lưu nhật ký kỹ thuật ngắn và một bộ đếm yêu cầu theo từng thiết bị để ngăn chặn hành vi lạm dụng." }
@@ -114,6 +115,7 @@
           { "ul": [
             "Quý vị có thể xóa bất kỳ bữa ăn nào trong ứng dụng và xóa toàn bộ dữ liệu của mình bằng cách gỡ cài đặt ứng dụng.",
             "Quý vị có thể quyết định hoàn toàn không sử dụng tính năng phân tích bằng AI.",
+            "Nếu quý vị gửi góp ý cho chúng tôi qua biểu mẫu được liên kết trong phần cài đặt của ứng dụng, góp ý đó sẽ do Google Forms thu thập và chỉ chứa những gì quý vị nhập vào đó. Chúng tôi chỉ dùng góp ý này để cải thiện Lasoon.",
             "Quý vị có thể hỏi chúng tôi về dữ liệu mà chúng tôi xử lý, hoặc yêu cầu chúng tôi xóa dữ liệu chẩn đoán gắn với bản cài đặt của quý vị, bằng cách gửi thư đến <a href=\"mailto:{email}\">{email}</a>. Chúng tôi sẽ phản hồi trong vòng 30 ngày."
           ] },
           { "p": "Nếu quý vị sống tại EU/EEA hoặc Vương quốc Anh, quý vị cũng có quyền khiếu nại với cơ quan bảo vệ dữ liệu tại địa phương." }

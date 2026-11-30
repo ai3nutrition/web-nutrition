@@ -41,7 +41,7 @@
   },
   "privacy": {
     "title": "Kebijakan Privasi",
-    "effective": "Tanggal berlaku: 27 November 2026",
+    "effective": "Tanggal berlaku: 30 November 2026",
     "intro": "Kebijakan ini menjelaskan data apa yang digunakan oleh aplikasi Lasoon, ke mana data tersebut dikirim, dan kendali apa yang Anda miliki. Lasoon tidak menggunakan akun dan menyimpan buku harian makanan Anda di perangkat Anda.",
     "sections": [
       {
@@ -56,7 +56,7 @@
         "blocks": [
           { "p": "Data berikut dibuat oleh Anda dan hanya disimpan di ponsel Anda, dalam penyimpanan pribadi aplikasi:" },
           { "ul": [
-            "<strong>Profil Anda:</strong> tujuan, tahun lahir, jenis kelamin, tinggi badan, berat badan, dan tingkat aktivitas — digunakan untuk menghitung target kalori dan zat gizi harian Anda.",
+            "<strong>Profil Anda:</strong> tujuan, tanggal lahir, jenis kelamin, tinggi badan, berat badan, dan tingkat aktivitas — digunakan untuk menghitung target kalori dan zat gizi harian Anda.",
             "<strong>Catatan opsional tentang diri Anda</strong> yang Anda tulis di pengaturan (misalnya, \"Saya memasak tanpa minyak\").",
             "<strong>Makanan Anda:</strong> foto, deskripsi, perkiraan nilai gizi dan saran dari AI, serta tanggal dan waktu setiap makan.",
             "<strong>Pengaturan aplikasi</strong>, seperti apakah angka ditampilkan di layar utama."
@@ -73,6 +73,7 @@
             "rincian profil yang disebutkan di atas (usia, jenis kelamin, tinggi badan, berat badan, tingkat aktivitas, tujuan) serta catatan opsional tentang diri Anda, agar saran sesuai dengan Anda;",
             "nama dan nilai gizi makanan yang telah Anda catat pada hari itu, agar saran mempertimbangkan keseluruhan hari."
           ] },
+          { "p": "Sekali sehari, jika Anda mencatat makanan pada hari sebelumnya, aplikasi juga mengirim makanan hari itu beserta detail profil yang sama, untuk menyiapkan ringkasan singkat hari tersebut dan saran untuk hari ini." },
           { "p": "Penyedia AI mengembalikan nama hidangan, perkiraan nilai gizi, dan saran, yang kemudian disimpan oleh aplikasi di perangkat Anda. Kami meminta persetujuan Anda sebelum analisis pertama." },
           { "p": "Penyedia AI: Google (Gemini API) dan, sebagai cadangan, OpenAI (OpenAI API). Mereka memproses data untuk menghasilkan hasil analisis berdasarkan ketentuan API dan kebijakan privasi mereka, dan dapat menyimpannya untuk sementara guna memantau penyalahgunaan sebagaimana dijelaskan di sana. Kami tidak mengirimkan nama, email, kontak, atau lokasi Anda — aplikasi tidak mengumpulkannya." },
           { "p": "Server kami berjalan di Google Firebase (Cloud Functions). Server tidak menyimpan foto atau deskripsi Anda setelah permintaan selesai; server hanya menyimpan log teknis singkat dan penghitung permintaan per perangkat untuk mencegah penyalahgunaan." }
@@ -114,6 +115,7 @@
           { "ul": [
             "Anda dapat menghapus makanan apa pun di aplikasi, dan menghapus seluruh data Anda dengan mencopot pemasangan aplikasi.",
             "Anda dapat memutuskan untuk sama sekali tidak menggunakan analisis AI.",
+            "Jika Anda mengirim masukan melalui formulir yang tautannya ada di pengaturan aplikasi, masukan itu dikumpulkan oleh Google Forms dan hanya berisi apa yang Anda tulis di sana. Kami menggunakannya hanya untuk meningkatkan Lasoon.",
             "Anda dapat menanyakan kepada kami tentang data yang kami proses, atau meminta kami menghapus data diagnostik yang terkait dengan instalasi Anda, dengan menulis ke <a href=\"mailto:{email}\">{email}</a>. Kami akan membalas dalam 30 hari."
           ] },
           { "p": "Jika Anda tinggal di UE/EEA atau Inggris Raya, Anda juga berhak mengajukan pengaduan kepada otoritas pelindungan data setempat." }

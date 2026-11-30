@@ -41,7 +41,7 @@
   },
   "privacy": {
     "title": "Datenschutzerklärung",
-    "effective": "Gültig ab: 27. November 2026",
+    "effective": "Gültig ab: 30. November 2026",
     "intro": "Diese Erklärung beschreibt, welche Daten die App Lasoon verwendet, wohin sie übermittelt werden und welche Kontrolle Sie darüber haben. Lasoon verwendet keine Konten und speichert Ihr Ernährungstagebuch auf Ihrem Gerät.",
     "sections": [
       {
@@ -56,7 +56,7 @@
         "blocks": [
           { "p": "Die folgenden Daten werden von Ihnen erstellt und ausschließlich auf Ihrem Telefon im privaten Speicher der App gespeichert:" },
           { "ul": [
-            "<strong>Ihr Profil:</strong> Ziel, Geburtsjahr, Geschlecht, Körpergröße, Gewicht und Aktivitätsniveau – zur Berechnung Ihrer täglichen Kalorien- und Nährstoffziele.",
+            "<strong>Ihr Profil:</strong> Ziel, Geburtsdatum, Geschlecht, Körpergröße, Gewicht und Aktivitätsniveau – zur Berechnung Ihrer täglichen Kalorien- und Nährstoffziele.",
             "<strong>Optionale Angaben zu Ihrer Person</strong>, die Sie in den Einstellungen eintragen (zum Beispiel „Ich koche ohne Öl“).",
             "<strong>Ihre Mahlzeiten:</strong> Fotos, Beschreibungen, die Nährwertschätzungen und Tipps der KI sowie Datum und Uhrzeit jeder Mahlzeit.",
             "<strong>App-Einstellungen</strong>, zum Beispiel ob Zahlenwerte auf dem Hauptbildschirm angezeigt werden."
@@ -73,6 +73,7 @@
             "die oben aufgeführten Profilangaben (Alter, Geschlecht, Körpergröße, Gewicht, Aktivitätsniveau, Ziel) und Ihre optionalen Angaben zu Ihrer Person, damit die Tipps zu Ihnen passen;",
             "die Namen und Nährwerte der Mahlzeiten, die Sie an diesem Tag bereits erfasst haben, damit die Tipps den gesamten Tag berücksichtigen."
           ] },
+          { "p": "Einmal am Tag sendet die App außerdem, sofern Sie am Vortag Mahlzeiten erfasst haben, die Mahlzeiten dieses Tages zusammen mit denselben Profilangaben, um eine kurze Zusammenfassung des Tages und einen Rat für heute zu erstellen." },
           { "p": "Der KI-Anbieter liefert den Namen des Gerichts, Nährwertschätzungen und Tipps zurück, die die App auf Ihrem Gerät speichert. Vor der ersten Analyse bitten wir Sie um Ihre Einwilligung." },
           { "p": "KI-Anbieter: Google (Gemini API) und als Ausweichlösung OpenAI (OpenAI API). Sie verarbeiten die Daten zur Erstellung des Ergebnisses gemäß ihren API-Bedingungen und Datenschutzerklärungen und können sie, wie dort beschrieben, vorübergehend zur Missbrauchsüberwachung speichern. Wir übermitteln weder Ihren Namen noch Ihre E-Mail-Adresse, Ihre Kontakte oder Ihren Standort – die App erhebt diese Daten nicht." },
           { "p": "Unser Server läuft auf Google Firebase (Cloud Functions). Er speichert Ihre Fotos oder Beschreibungen nach Abschluss der Anfrage nicht; er bewahrt lediglich kurze technische Protokolle und einen Anfragezähler pro Gerät auf, um Missbrauch zu verhindern." }
@@ -114,6 +115,7 @@
           { "ul": [
             "Sie können jede Mahlzeit in der App löschen und alle Ihre Daten löschen, indem Sie die App deinstallieren.",
             "Sie können sich entscheiden, die KI-Analyse überhaupt nicht zu nutzen.",
+            "Wenn Sie uns über das in den App-Einstellungen verlinkte Formular Feedback senden, wird es von Google Forms erfasst und enthält nur, was Sie dort eingeben. Wir verwenden es ausschließlich, um Lasoon zu verbessern.",
             "Sie können uns nach den von uns verarbeiteten Daten fragen oder uns bitten, mit Ihrer Installation verknüpfte Diagnosedaten zu löschen, indem Sie an <a href=\"mailto:{email}\">{email}</a> schreiben. Wir antworten innerhalb von 30 Tagen."
           ] },
           { "p": "Wenn Sie in der EU/im EWR oder im Vereinigten Königreich leben, haben Sie außerdem das Recht, Beschwerde bei Ihrer örtlichen Datenschutzaufsichtsbehörde einzulegen." }

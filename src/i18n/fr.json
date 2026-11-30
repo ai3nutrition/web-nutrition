@@ -41,7 +41,7 @@
   },
   "privacy": {
     "title": "Politique de confidentialité",
-    "effective": "Date d’entrée en vigueur : 27 novembre 2026",
+    "effective": "Date d’entrée en vigueur : 30 novembre 2026",
     "intro": "La présente politique explique quelles données l’application Lasoon utilise, où elles sont transmises et de quel contrôle vous disposez. Lasoon ne comporte pas de comptes et conserve votre journal alimentaire sur votre appareil.",
     "sections": [
       {
@@ -56,7 +56,7 @@
         "blocks": [
           { "p": "Les données suivantes sont créées par vous et stockées uniquement sur votre téléphone, dans l’espace de stockage privé de l’application :" },
           { "ul": [
-            "<strong>Votre profil :</strong> objectif, année de naissance, sexe, taille, poids et niveau d’activité — utilisés pour calculer vos objectifs quotidiens en calories et en nutriments.",
+            "<strong>Votre profil :</strong> objectif, date de naissance, sexe, taille, poids et niveau d’activité — utilisés pour calculer vos objectifs quotidiens en calories et en nutriments.",
             "<strong>Des notes facultatives vous concernant</strong> que vous rédigez dans les paramètres (par exemple, « Je cuisine sans huile »).",
             "<strong>Vos repas :</strong> photos, descriptions, estimations nutritionnelles et conseils de l’IA, ainsi que la date et l’heure de chaque repas.",
             "<strong>Les paramètres de l’application</strong>, par exemple l’affichage ou non des valeurs chiffrées sur l’écran principal."
@@ -73,6 +73,7 @@
             "les informations de profil énumérées ci-dessus (âge, sexe, taille, poids, niveau d’activité, objectif) et vos notes facultatives vous concernant, afin que les conseils vous soient adaptés ;",
             "le nom et les valeurs nutritionnelles des repas que vous avez déjà enregistrés ce jour-là, afin que les conseils tiennent compte de l’ensemble de la journée."
           ] },
+          { "p": "Une fois par jour, si vous avez enregistré des repas la veille, l’application envoie également les repas de ce jour avec les mêmes informations de profil, afin de préparer un court bilan de la journée et un conseil pour aujourd’hui." },
           { "p": "Le fournisseur d’IA renvoie le nom du plat, les estimations nutritionnelles et les conseils, que l’application enregistre sur votre appareil. Nous vous demandons votre consentement avant la première analyse." },
           { "p": "Fournisseurs d’IA : Google (Gemini API) et, en secours, OpenAI (OpenAI API). Ils traitent les données pour produire le résultat conformément à leurs conditions d’utilisation de l’API et à leurs politiques de confidentialité, et peuvent les conserver temporairement à des fins de détection des abus, comme décrit dans ces documents. Nous n’envoyons pas votre nom, votre adresse e-mail, vos contacts ni votre localisation — l’application ne les collecte pas." },
           { "p": "Notre serveur fonctionne sur Google Firebase (Cloud Functions). Il ne conserve pas vos photos ni vos descriptions une fois la requête terminée ; il ne garde que de brefs journaux techniques et un compteur de requêtes par appareil afin de prévenir les abus." }
@@ -114,6 +115,7 @@
           { "ul": [
             "Vous pouvez supprimer n’importe quel repas dans l’application, et supprimer l’ensemble de vos données en désinstallant l’application.",
             "Vous pouvez décider de ne pas utiliser du tout l’analyse par IA.",
+            "Si vous nous envoyez un avis via le formulaire accessible depuis les réglages de l’application, il est recueilli par Google Forms et ne contient que ce que vous y écrivez. Nous l’utilisons uniquement pour améliorer Lasoon.",
             "Vous pouvez nous interroger sur les données que nous traitons, ou nous demander de supprimer les diagnostics liés à votre installation, en écrivant à <a href=\"mailto:{email}\">{email}</a>. Nous répondons dans un délai de 30 jours."
           ] },
           { "p": "Si vous résidez dans l’UE/EEE ou au Royaume-Uni, vous avez également le droit d’introduire une réclamation auprès de votre autorité locale de protection des données." }

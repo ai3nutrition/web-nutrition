@@ -41,7 +41,7 @@
   },
   "privacy": {
     "title": "Privacy Policy",
-    "effective": "Effective date: 27 November 2026",
+    "effective": "Effective date: 30 November 2026",
     "intro": "This policy explains what data the Lasoon app uses, where it goes and what control you have. Lasoon has no accounts and keeps your food diary on your device.",
     "sections": [
       {
@@ -56,7 +56,7 @@
         "blocks": [
           { "p": "The following data is created by you and stored only on your phone, in the app's private storage:" },
           { "ul": [
-            "<strong>Your profile:</strong> goal, year of birth, sex, height, weight and activity level — used to calculate your daily calorie and nutrient targets.",
+            "<strong>Your profile:</strong> goal, date of birth, sex, height, weight and activity level — used to calculate your daily calorie and nutrient targets.",
             "<strong>Optional notes about yourself</strong> that you write in settings (for example, \"I cook without oil\").",
             "<strong>Your meals:</strong> photos, descriptions, the AI's nutrition estimates and advice, and the date and time of each meal.",
             "<strong>App settings</strong>, such as whether numbers are shown on the main screen."
@@ -73,6 +73,7 @@
             "the profile details listed above (age, sex, height, weight, activity level, goal) and your optional notes about yourself, so the advice fits you;",
             "the names and nutrition values of meals you have already logged that day, so the advice considers the whole day."
           ] },
+          { "p": "Once a day, if you logged meals the day before, the app also sends that day's meals together with the same profile details, to prepare a short summary of the day and advice for today." },
           { "p": "The AI provider returns the dish name, nutrition estimates and advice, which the app stores on your device. We ask for your consent before the first analysis." },
           { "p": "AI providers: Google (Gemini API) and, as a backup, OpenAI (OpenAI API). They process the data to produce the result under their API terms and privacy policies and may keep it temporarily for abuse monitoring as described there. We do not send your name, email, contacts or location — the app does not collect them." },
           { "p": "Our server runs on Google Firebase (Cloud Functions). It does not store your photos or descriptions after the request is complete; it only keeps short technical logs and a per-device request counter to prevent abuse." }
@@ -114,6 +115,7 @@
           { "ul": [
             "You can delete any meal in the app, and delete all of your data by uninstalling the app.",
             "You can decide not to use AI analysis at all.",
+            "If you send us feedback through the form linked in the app's settings, it is collected by Google Forms and contains only what you type there. We use it only to improve Lasoon.",
             "You can ask us about the data we process, or ask us to delete diagnostics linked to your installation, by writing to <a href=\"mailto:{email}\">{email}</a>. We reply within 30 days."
           ] },
           { "p": "If you live in the EU/EEA or the UK, you also have the right to lodge a complaint with your local data protection authority." }

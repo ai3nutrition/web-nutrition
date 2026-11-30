@@ -41,7 +41,7 @@
   },
   "privacy": {
     "title": "Informativa sulla privacy",
-    "effective": "Data di entrata in vigore: 27 novembre 2026",
+    "effective": "Data di entrata in vigore: 30 novembre 2026",
     "intro": "La presente informativa spiega quali dati utilizza l'app Lasoon, dove vengono inviati e quale controllo hai su di essi. Lasoon non prevede account e conserva il tuo diario alimentare sul tuo dispositivo.",
     "sections": [
       {
@@ -56,7 +56,7 @@
         "blocks": [
           { "p": "I seguenti dati sono creati da te e memorizzati esclusivamente sul tuo telefono, nella memoria privata dell'app:" },
           { "ul": [
-            "<strong>Il tuo profilo:</strong> obiettivo, anno di nascita, sesso, altezza, peso e livello di attività, utilizzati per calcolare i tuoi obiettivi giornalieri di calorie e nutrienti.",
+            "<strong>Il tuo profilo:</strong> obiettivo, data di nascita, sesso, altezza, peso e livello di attività, utilizzati per calcolare i tuoi obiettivi giornalieri di calorie e nutrienti.",
             "<strong>Note facoltative su di te</strong> che scrivi nelle impostazioni (ad esempio, \"cucino senza olio\").",
             "<strong>I tuoi pasti:</strong> foto, descrizioni, le stime nutrizionali e i consigli dell'IA, e la data e l'ora di ciascun pasto.",
             "<strong>Impostazioni dell'app</strong>, ad esempio se mostrare i numeri nella schermata principale."
@@ -73,6 +73,7 @@
             "i dati del profilo sopra indicati (età, sesso, altezza, peso, livello di attività, obiettivo) e le tue note facoltative su di te, affinché i consigli siano adatti a te;",
             "i nomi e i valori nutrizionali dei pasti che hai già registrato quel giorno, affinché i consigli tengano conto dell'intera giornata."
           ] },
+          { "p": "Una volta al giorno, se hai registrato pasti il giorno prima, l’app invia anche i pasti di quel giorno insieme agli stessi dati del profilo, per preparare un breve riepilogo della giornata e un consiglio per oggi." },
           { "p": "Il fornitore di IA restituisce il nome del piatto, le stime nutrizionali e i consigli, che l'app memorizza sul tuo dispositivo. Ti chiediamo il consenso prima della prima analisi." },
           { "p": "Fornitori di IA: Google (Gemini API) e, come alternativa di riserva, OpenAI (OpenAI API). Trattano i dati per produrre il risultato in conformità ai rispettivi termini delle API e informative sulla privacy e possono conservarli temporaneamente per il monitoraggio degli abusi, come ivi descritto. Non inviamo il tuo nome, indirizzo email, contatti o posizione: l'app non li raccoglie." },
           { "p": "Il nostro server funziona su Google Firebase (Cloud Functions). Non conserva le tue foto o descrizioni una volta completata la richiesta; mantiene soltanto brevi log tecnici e un contatore di richieste per dispositivo al fine di prevenire abusi." }
@@ -114,6 +115,7 @@
           { "ul": [
             "Puoi eliminare qualsiasi pasto nell'app ed eliminare tutti i tuoi dati disinstallando l'app.",
             "Puoi decidere di non utilizzare affatto l'analisi tramite IA.",
+            "Se ci invii un feedback tramite il modulo collegato nelle impostazioni dell’app, viene raccolto da Google Forms e contiene solo ciò che scrivi lì. Lo usiamo esclusivamente per migliorare Lasoon.",
             "Puoi chiederci informazioni sui dati che trattiamo o chiederci di eliminare i dati diagnostici collegati alla tua installazione scrivendo a <a href=\"mailto:{email}\">{email}</a>. Rispondiamo entro 30 giorni."
           ] },
           { "p": "Se risiedi nell'UE/SEE o nel Regno Unito, hai inoltre il diritto di proporre reclamo all'autorità di protezione dei dati del tuo paese." }

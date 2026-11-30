@@ -41,7 +41,7 @@
   },
   "privacy": {
     "title": "Gizlilik Politikası",
-    "effective": "Yürürlük tarihi: 27 Kasım 2026",
+    "effective": "Yürürlük tarihi: 30 Kasım 2026",
     "intro": "Bu politika, Lasoon uygulamasının hangi verileri kullandığını, bu verilerin nereye gittiğini ve sizin ne gibi bir kontrole sahip olduğunuzu açıklamaktadır. Lasoon'da hesap bulunmaz ve yemek günlüğünüz cihazınızda saklanır.",
     "sections": [
       {
@@ -56,7 +56,7 @@
         "blocks": [
           { "p": "Aşağıdaki veriler sizin tarafınızdan oluşturulur ve yalnızca telefonunuzda, uygulamanın özel depolama alanında saklanır:" },
           { "ul": [
-            "<strong>Profiliniz:</strong> hedef, doğum yılı, cinsiyet, boy, kilo ve aktivite düzeyi — günlük kalori ve besin öğesi hedeflerinizi hesaplamak için kullanılır.",
+            "<strong>Profiliniz:</strong> hedef, doğum tarihi, cinsiyet, boy, kilo ve aktivite düzeyi — günlük kalori ve besin öğesi hedeflerinizi hesaplamak için kullanılır.",
             "Ayarlarda yazdığınız <strong>kendinizle ilgili isteğe bağlı notlar</strong> (örneğin, \"Yağsız yemek pişiriyorum\").",
             "<strong>Öğünleriniz:</strong> fotoğraflar, açıklamalar, YZ'nin besin değeri tahminleri ve tavsiyeleri ile her öğünün tarihi ve saati.",
             "Ana ekranda sayıların gösterilip gösterilmeyeceği gibi <strong>uygulama ayarları</strong>."
@@ -73,6 +73,7 @@
             "tavsiyelerin size uygun olması için yukarıda sayılan profil bilgileri (yaş, cinsiyet, boy, kilo, aktivite düzeyi, hedef) ve kendinizle ilgili isteğe bağlı notlarınız;",
             "tavsiyelerin tüm günü dikkate alması için o gün daha önce kaydettiğiniz öğünlerin adları ve besin değerleri."
           ] },
+          { "p": "Önceki gün öğün kaydettiyseniz uygulama günde bir kez o günün öğünlerini de aynı profil bilgileriyle birlikte gönderir; böylece günün kısa bir özeti ve bugün için bir öneri hazırlanır." },
           { "p": "YZ sağlayıcısı yemeğin adını, besin değeri tahminlerini ve tavsiyeleri döndürür; uygulama bunları cihazınızda saklar. İlk analizden önce onayınızı isteriz." },
           { "p": "YZ sağlayıcıları: Google (Gemini API) ve yedek olarak OpenAI (OpenAI API). Bu sağlayıcılar, verileri sonucu üretmek amacıyla kendi API koşulları ve gizlilik politikaları çerçevesinde işler ve bu belgelerde açıklandığı şekilde kötüye kullanımın izlenmesi amacıyla geçici olarak saklayabilir. Adınızı, e-posta adresinizi, kişilerinizi veya konumunuzu göndermeyiz — uygulama bunları toplamaz." },
           { "p": "Sunucumuz Google Firebase (Cloud Functions) üzerinde çalışır. İstek tamamlandıktan sonra fotoğraflarınızı veya açıklamalarınızı saklamaz; kötüye kullanımı önlemek amacıyla yalnızca kısa teknik kayıtlar ve cihaz başına bir istek sayacı tutar." }
@@ -114,6 +115,7 @@
           { "ul": [
             "Uygulamadaki herhangi bir öğünü silebilir, uygulamayı kaldırarak tüm verilerinizi silebilirsiniz.",
             "YZ analizini hiç kullanmamaya karar verebilirsiniz.",
+            "Uygulama ayarlarında bağlantısı bulunan form aracılığıyla bize geri bildirim gönderirseniz, bu bildirim Google Forms tarafından toplanır ve yalnızca oraya yazdıklarınızı içerir. Bunu yalnızca Lasoon’u geliştirmek için kullanırız.",
             "<a href=\"mailto:{email}\">{email}</a> adresine yazarak işlediğimiz veriler hakkında bilgi isteyebilir veya kurulumunuzla ilişkili tanılama verilerinin silinmesini talep edebilirsiniz. 30 gün içinde yanıt veririz."
           ] },
           { "p": "AB/AEA'da veya Birleşik Krallık'ta yaşıyorsanız, bulunduğunuz yerdeki veri koruma otoritesine şikâyette bulunma hakkınız da vardır." }
