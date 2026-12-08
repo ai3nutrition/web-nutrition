@@ -41,7 +41,7 @@
   },
   "privacy": {
     "title": "Chính sách quyền riêng tư",
-    "effective": "Ngày có hiệu lực: 30 tháng 11 năm 2026",
+    "effective": "Ngày có hiệu lực: 8 tháng 12 năm 2026",
     "intro": "Chính sách này giải thích ứng dụng Lasoon sử dụng những dữ liệu nào, dữ liệu đó được gửi đến đâu và quý vị có những quyền kiểm soát gì. Lasoon không sử dụng tài khoản và lưu nhật ký ăn uống của quý vị trên thiết bị của quý vị.",
     "sections": [
       {
@@ -56,10 +56,10 @@
         "blocks": [
           { "p": "Những dữ liệu sau do quý vị tạo ra và chỉ được lưu trên điện thoại của quý vị, trong vùng lưu trữ riêng của ứng dụng:" },
           { "ul": [
-            "<strong>Hồ sơ của quý vị:</strong> mục tiêu, ngày sinh, giới tính, chiều cao, cân nặng và mức độ vận động — được dùng để tính mục tiêu calo và chất dinh dưỡng hằng ngày của quý vị.",
+            "<strong>Hồ sơ của quý vị:</strong> mục tiêu, năm sinh, giới tính, chiều cao, cân nặng và mức độ vận động — được dùng để tính mục tiêu calo và chất dinh dưỡng hằng ngày của quý vị.",
             "<strong>Ghi chú tùy chọn về bản thân</strong> mà quý vị viết trong phần cài đặt (ví dụ: \"Tôi nấu ăn không dùng dầu\").",
-            "<strong>Các bữa ăn của quý vị:</strong> ảnh, mô tả, ước tính dinh dưỡng và lời khuyên của AI, cùng ngày giờ của từng bữa ăn.",
-            "<strong>Cài đặt ứng dụng</strong>, chẳng hạn như có hiển thị các con số trên màn hình chính hay không."
+            "<strong>Các bữa ăn của quý vị:</strong> ảnh, mô tả, ước tính dinh dưỡng, nguyên liệu ước tính và lời khuyên của AI, khẩu phần quý vị chọn, cùng ngày giờ của từng bữa ăn.",
+            "<strong>Cài đặt ứng dụng</strong>, chẳng hạn như có hiển thị các con số trên màn hình chính hay không. Lời nhắc, nếu quý vị bật: có bật hay không và thời gian của chúng. Điện thoại tự lên lịch lời nhắc; không có máy chủ nào gửi chúng."
           ] },
           { "p": "Chúng tôi không có bản sao của dữ liệu này. Dữ liệu sẽ bị xóa khi quý vị xóa một bữa ăn hoặc gỡ cài đặt ứng dụng." }
         ]
@@ -143,7 +143,7 @@
   },
   "terms": {
     "title": "Điều khoản sử dụng",
-    "effective": "Ngày có hiệu lực: 27 tháng 11 năm 2026",
+    "effective": "Ngày có hiệu lực: 8 tháng 12 năm 2026",
     "intro": "Các điều khoản này áp dụng khi quý vị sử dụng ứng dụng Lasoon. Chúng tôi đã cố gắng trình bày ngắn gọn và rõ ràng.",
     "sections": [
       {
@@ -155,7 +155,7 @@
       {
         "h": "2. Lasoon là gì — và không phải là gì",
         "blocks": [
-          { "p": "Lasoon là nhật ký ăn uống cá nhân. Ứng dụng sử dụng trí tuệ nhân tạo để ước tính lượng calo, protein, chất béo và carbohydrate của một bữa ăn từ ảnh chụp hoặc mô tả, đồng thời đưa ra lời khuyên chung, không mang tính cá nhân hóa về việc ăn uống." },
+          { "p": "Lasoon là nhật ký ăn uống cá nhân. Ứng dụng sử dụng trí tuệ nhân tạo để ước tính lượng calo, protein, chất béo và carbohydrate của một bữa ăn từ ảnh chụp hoặc mô tả, đồng thời đưa ra lời khuyên chung về việc ăn uống có tính đến hồ sơ của quý vị; đây không phải là lời khuyên y tế hay tư vấn dinh dưỡng cá nhân." },
           { "p": "<strong>Lasoon không phải là thiết bị y tế và không đưa ra lời khuyên y tế.</strong> Các ước tính chỉ mang tính tương đối và có thể không chính xác. Mục tiêu hằng ngày được tính theo một công thức tiêu chuẩn và không phải là chỉ định y khoa. Nếu quý vị có bệnh lý, rối loạn ăn uống, đang mang thai hoặc đang theo một chế độ ăn đặc biệt, hãy trao đổi với bác sĩ hoặc chuyên gia dinh dưỡng có chứng chỉ trước khi thay đổi cách ăn uống." }
         ]
       },

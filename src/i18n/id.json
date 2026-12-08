@@ -41,7 +41,7 @@
   },
   "privacy": {
     "title": "Kebijakan Privasi",
-    "effective": "Tanggal berlaku: 30 November 2026",
+    "effective": "Tanggal berlaku: 8 Desember 2026",
     "intro": "Kebijakan ini menjelaskan data apa yang digunakan oleh aplikasi Lasoon, ke mana data tersebut dikirim, dan kendali apa yang Anda miliki. Lasoon tidak menggunakan akun dan menyimpan buku harian makanan Anda di perangkat Anda.",
     "sections": [
       {
@@ -56,10 +56,10 @@
         "blocks": [
           { "p": "Data berikut dibuat oleh Anda dan hanya disimpan di ponsel Anda, dalam penyimpanan pribadi aplikasi:" },
           { "ul": [
-            "<strong>Profil Anda:</strong> tujuan, tanggal lahir, jenis kelamin, tinggi badan, berat badan, dan tingkat aktivitas — digunakan untuk menghitung target kalori dan zat gizi harian Anda.",
+            "<strong>Profil Anda:</strong> tujuan, tahun lahir, jenis kelamin, tinggi badan, berat badan, dan tingkat aktivitas — digunakan untuk menghitung target kalori dan zat gizi harian Anda.",
             "<strong>Catatan opsional tentang diri Anda</strong> yang Anda tulis di pengaturan (misalnya, \"Saya memasak tanpa minyak\").",
-            "<strong>Makanan Anda:</strong> foto, deskripsi, perkiraan nilai gizi dan saran dari AI, serta tanggal dan waktu setiap makan.",
-            "<strong>Pengaturan aplikasi</strong>, seperti apakah angka ditampilkan di layar utama."
+            "<strong>Makanan Anda:</strong> foto, deskripsi, perkiraan nilai gizi, perkiraan bahan, dan saran dari AI, porsi yang Anda pilih, serta tanggal dan waktu setiap makan.",
+            "<strong>Pengaturan aplikasi</strong>, seperti apakah angka ditampilkan di layar utama. Pengingat, jika Anda mengaktifkannya: aktif atau tidak dan waktunya. Ponsel Anda sendiri yang menjadwalkannya; tidak ada server yang mengirimkannya."
           ] },
           { "p": "Kami tidak memiliki salinan data ini. Data ini dihapus ketika Anda menghapus suatu makanan atau mencopot pemasangan aplikasi." }
         ]
@@ -143,7 +143,7 @@
   },
   "terms": {
     "title": "Ketentuan Penggunaan",
-    "effective": "Tanggal berlaku: 27 November 2026",
+    "effective": "Tanggal berlaku: 8 Desember 2026",
     "intro": "Ketentuan ini berlaku ketika Anda menggunakan aplikasi Lasoon. Kami berusaha membuatnya singkat dan jelas.",
     "sections": [
       {
@@ -155,7 +155,7 @@
       {
         "h": "2. Apa itu Lasoon — dan apa yang bukan",
         "blocks": [
-          { "p": "Lasoon adalah buku harian makanan pribadi. Aplikasi ini menggunakan kecerdasan buatan untuk memperkirakan kalori, protein, lemak, dan karbohidrat suatu makanan dari foto atau deskripsi, serta memberikan saran umum yang tidak dipersonalisasi tentang pola makan." },
+          { "p": "Lasoon adalah buku harian makanan pribadi. Aplikasi ini menggunakan kecerdasan buatan untuk memperkirakan kalori, protein, lemak, dan karbohidrat suatu makanan dari foto atau deskripsi, serta memberikan saran umum tentang pola makan yang mempertimbangkan profil Anda; ini bukan saran medis atau saran diet individual." },
           { "p": "<strong>Lasoon bukan perangkat medis dan tidak memberikan nasihat medis.</strong> Perkiraan bersifat perkiraan kasar dan dapat keliru. Target harian dihitung dengan rumus standar dan bukan merupakan resep atau anjuran medis. Jika Anda memiliki kondisi medis, gangguan makan, sedang hamil, atau menjalani diet khusus, konsultasikan dengan dokter atau ahli gizi terdaftar sebelum mengubah pola makan Anda." }
         ]
       },

@@ -41,7 +41,7 @@
   },
   "privacy": {
     "title": "Privacybeleid",
-    "effective": "Ingangsdatum: 30 november 2026",
+    "effective": "Ingangsdatum: 8 december 2026",
     "intro": "Dit beleid legt uit welke gegevens de app Lasoon gebruikt, waar ze naartoe gaan en welke controle u erover heeft. Lasoon werkt zonder accounts en bewaart uw voedingsdagboek op uw apparaat.",
     "sections": [
       {
@@ -56,10 +56,10 @@
         "blocks": [
           { "p": "De volgende gegevens worden door u aangemaakt en uitsluitend op uw telefoon opgeslagen, in de privéopslag van de app:" },
           { "ul": [
-            "<strong>Uw profiel:</strong> doel, geboortedatum, geslacht, lengte, gewicht en activiteitsniveau — gebruikt om uw dagelijkse doelen voor calorieën en voedingsstoffen te berekenen.",
+            "<strong>Uw profiel:</strong> doel, geboortejaar, geslacht, lengte, gewicht en activiteitsniveau — gebruikt om uw dagelijkse doelen voor calorieën en voedingsstoffen te berekenen.",
             "<strong>Optionele notities over uzelf</strong> die u in de instellingen schrijft (bijvoorbeeld ‘Ik kook zonder olie’).",
-            "<strong>Uw maaltijden:</strong> foto’s, beschrijvingen, de schattingen van de voedingswaarde en het advies van de AI, en de datum en tijd van elke maaltijd.",
-            "<strong>App-instellingen</strong>, zoals of getallen op het hoofdscherm worden weergegeven."
+            "<strong>Uw maaltijden:</strong> foto’s, beschrijvingen, de schattingen van de voedingswaarde, de geschatte ingrediënten en het advies van de AI, de portie die u kiest, en de datum en tijd van elke maaltijd.",
+            "<strong>App-instellingen</strong>, zoals of getallen op het hoofdscherm worden weergegeven. Herinneringen, als u ze inschakelt: of ze aan staan en hun tijden. Uw telefoon plant ze zelf; geen enkele server verstuurt ze."
           ] },
           { "p": "Wij hebben geen kopie van deze gegevens. Ze worden verwijderd wanneer u een maaltijd verwijdert of de app verwijdert." }
         ]
@@ -143,7 +143,7 @@
   },
   "terms": {
     "title": "Gebruiksvoorwaarden",
-    "effective": "Ingangsdatum: 27 november 2026",
+    "effective": "Ingangsdatum: 8 december 2026",
     "intro": "Deze voorwaarden zijn van toepassing wanneer u de app Lasoon gebruikt. Wij hebben geprobeerd ze kort en duidelijk te houden.",
     "sections": [
       {
@@ -155,7 +155,7 @@
       {
         "h": "2. Wat Lasoon is — en wat niet",
         "blocks": [
-          { "p": "Lasoon is een persoonlijk voedingsdagboek. De app gebruikt kunstmatige intelligentie om de calorieën, eiwitten, vetten en koolhydraten van een maaltijd te schatten op basis van een foto of een beschrijving, en geeft algemeen, niet-gepersonaliseerd advies over eten." },
+          { "p": "Lasoon is een persoonlijk voedingsdagboek. De app gebruikt kunstmatige intelligentie om de calorieën, eiwitten, vetten en koolhydraten van een maaltijd te schatten op basis van een foto of een beschrijving, en geeft algemeen advies over eten dat rekening houdt met uw profiel; dit is geen medisch of individueel voedingsadvies." },
           { "p": "<strong>Lasoon is geen medisch hulpmiddel en geeft geen medisch advies.</strong> Schattingen zijn bij benadering en kunnen onjuist zijn. Het dagdoel wordt berekend met een standaardformule en is geen voorschrift. Als u een medische aandoening of een eetstoornis hebt, zwanger bent of een speciaal dieet volgt, overleg dan met een arts of een geregistreerde diëtist voordat u uw eetpatroon verandert." }
         ]
       },

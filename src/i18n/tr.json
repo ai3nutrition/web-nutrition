@@ -41,7 +41,7 @@
   },
   "privacy": {
     "title": "Gizlilik Politikası",
-    "effective": "Yürürlük tarihi: 30 Kasım 2026",
+    "effective": "Yürürlük tarihi: 8 Aralık 2026",
     "intro": "Bu politika, Lasoon uygulamasının hangi verileri kullandığını, bu verilerin nereye gittiğini ve sizin ne gibi bir kontrole sahip olduğunuzu açıklamaktadır. Lasoon'da hesap bulunmaz ve yemek günlüğünüz cihazınızda saklanır.",
     "sections": [
       {
@@ -56,10 +56,10 @@
         "blocks": [
           { "p": "Aşağıdaki veriler sizin tarafınızdan oluşturulur ve yalnızca telefonunuzda, uygulamanın özel depolama alanında saklanır:" },
           { "ul": [
-            "<strong>Profiliniz:</strong> hedef, doğum tarihi, cinsiyet, boy, kilo ve aktivite düzeyi — günlük kalori ve besin öğesi hedeflerinizi hesaplamak için kullanılır.",
+            "<strong>Profiliniz:</strong> hedef, doğum yılı, cinsiyet, boy, kilo ve aktivite düzeyi — günlük kalori ve besin öğesi hedeflerinizi hesaplamak için kullanılır.",
             "Ayarlarda yazdığınız <strong>kendinizle ilgili isteğe bağlı notlar</strong> (örneğin, \"Yağsız yemek pişiriyorum\").",
-            "<strong>Öğünleriniz:</strong> fotoğraflar, açıklamalar, YZ'nin besin değeri tahminleri ve tavsiyeleri ile her öğünün tarihi ve saati.",
-            "Ana ekranda sayıların gösterilip gösterilmeyeceği gibi <strong>uygulama ayarları</strong>."
+            "<strong>Öğünleriniz:</strong> fotoğraflar, açıklamalar, YZ'nin besin değeri tahminleri, tahmini malzemeler ve tavsiyeleri, seçtiğiniz porsiyon ile her öğünün tarihi ve saati.",
+            "Ana ekranda sayıların gösterilip gösterilmeyeceği gibi <strong>uygulama ayarları</strong>. Hatırlatıcılar, açarsanız: açık olup olmadıkları ve saatleri. Bunları telefonunuz kendisi planlar; hiçbir sunucu göndermez."
           ] },
           { "p": "Bu verilerin bir kopyası bizde bulunmaz. Bir öğünü sildiğinizde veya uygulamayı kaldırdığınızda bu veriler silinir." }
         ]
@@ -143,7 +143,7 @@
   },
   "terms": {
     "title": "Kullanım Koşulları",
-    "effective": "Yürürlük tarihi: 27 Kasım 2026",
+    "effective": "Yürürlük tarihi: 8 Aralık 2026",
     "intro": "Bu koşullar, Lasoon uygulamasını kullandığınızda geçerlidir. Koşulları kısa ve anlaşılır tutmaya çalıştık.",
     "sections": [
       {
@@ -155,7 +155,7 @@
       {
         "h": "2. Lasoon nedir — ve ne değildir",
         "blocks": [
-          { "p": "Lasoon kişisel bir yemek günlüğüdür. Bir öğünün kalori, protein, yağ ve karbonhidrat değerlerini bir fotoğraftan veya açıklamadan tahmin etmek için yapay zekâ kullanır ve beslenme hakkında genel, kişiye özel olmayan tavsiyeler verir." },
+          { "p": "Lasoon kişisel bir yemek günlüğüdür. Bir öğünün kalori, protein, yağ ve karbonhidrat değerlerini bir fotoğraftan veya açıklamadan tahmin etmek için yapay zekâ kullanır ve beslenme hakkında profilinizi dikkate alan genel tavsiyeler verir; bunlar tıbbi ya da kişisel diyet tavsiyesi değildir." },
           { "p": "<strong>Lasoon bir tıbbi cihaz değildir ve tıbbi tavsiye vermez.</strong> Tahminler yaklaşıktır ve hatalı olabilir. Günlük hedef standart bir formülle hesaplanır ve bir reçete değildir. Bir sağlık sorununuz veya yeme bozukluğunuz varsa, hamileyseniz ya da özel bir diyet uyguluyorsanız, beslenme şeklinizi değiştirmeden önce bir doktora veya kayıtlı bir diyetisyene danışın." }
         ]
       },

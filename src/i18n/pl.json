@@ -41,7 +41,7 @@
   },
   "privacy": {
     "title": "Polityka prywatności",
-    "effective": "Data wejścia w życie: 30 listopada 2026 r.",
+    "effective": "Data wejścia w życie: 8 grudnia 2026 r.",
     "intro": "Niniejsza polityka wyjaśnia, jakie dane wykorzystuje aplikacja Lasoon, dokąd są przekazywane i jaką kontrolę nad nimi masz. Lasoon nie ma kont użytkowników i przechowuje Twój dziennik żywieniowy na Twoim urządzeniu.",
     "sections": [
       {
@@ -56,10 +56,10 @@
         "blocks": [
           { "p": "Poniższe dane tworzysz Ty i są one przechowywane wyłącznie w Twoim telefonie, w prywatnej pamięci aplikacji:" },
           { "ul": [
-            "<strong>Twój profil:</strong> cel, data urodzenia, płeć, wzrost, waga i poziom aktywności — wykorzystywane do obliczenia Twojego dziennego zapotrzebowania na kalorie i składniki odżywcze.",
+            "<strong>Twój profil:</strong> cel, rok urodzenia, płeć, wzrost, waga i poziom aktywności — wykorzystywane do obliczenia Twojego dziennego zapotrzebowania na kalorie i składniki odżywcze.",
             "<strong>Opcjonalne notatki o sobie</strong>, które wpisujesz w ustawieniach (na przykład „Gotuję bez oleju”).",
-            "<strong>Twoje posiłki:</strong> zdjęcia, opisy, oszacowania wartości odżywczych i rady od AI oraz data i godzina każdego posiłku.",
-            "<strong>Ustawienia aplikacji</strong>, na przykład to, czy na ekranie głównym wyświetlane są liczby."
+            "<strong>Twoje posiłki:</strong> zdjęcia, opisy, oszacowania wartości odżywczych, szacunkowe składniki i rady od AI, wybrana przez Ciebie porcja oraz data i godzina każdego posiłku.",
+            "<strong>Ustawienia aplikacji</strong>, na przykład to, czy na ekranie głównym wyświetlane są liczby. Przypomnienia, jeśli je włączysz: czy są włączone i ich godziny. Planuje je sam telefon; żaden serwer ich nie wysyła."
           ] },
           { "p": "Nie posiadamy kopii tych danych. Są one usuwane, gdy usuniesz posiłek lub odinstalujesz aplikację." }
         ]
@@ -143,7 +143,7 @@
   },
   "terms": {
     "title": "Warunki korzystania",
-    "effective": "Data wejścia w życie: 27 listopada 2026 r.",
+    "effective": "Data wejścia w życie: 8 grudnia 2026 r.",
     "intro": "Niniejsze warunki obowiązują, gdy korzystasz z aplikacji Lasoon. Staraliśmy się, aby były krótkie i jasne.",
     "sections": [
       {
@@ -155,7 +155,7 @@
       {
         "h": "2. Czym jest Lasoon — a czym nie jest",
         "blocks": [
-          { "p": "Lasoon to osobisty dziennik żywieniowy. Wykorzystuje sztuczną inteligencję do szacowania kalorii, białka, tłuszczów i węglowodanów w posiłku na podstawie zdjęcia lub opisu oraz udziela ogólnych, niespersonalizowanych rad dotyczących odżywiania." },
+          { "p": "Lasoon to osobisty dziennik żywieniowy. Wykorzystuje sztuczną inteligencję do szacowania kalorii, białka, tłuszczów i węglowodanów w posiłku na podstawie zdjęcia lub opisu oraz udziela ogólnych rad dotyczących odżywiania z uwzględnieniem Twojego profilu; nie są to porady medyczne ani indywidualne porady dietetyczne." },
           { "p": "<strong>Lasoon nie jest wyrobem medycznym i nie udziela porad medycznych.</strong> Oszacowania są przybliżone i mogą być błędne. Dzienny cel jest obliczany według standardowego wzoru i nie stanowi zalecenia lekarskiego. Jeśli masz schorzenie, zaburzenia odżywiania, jesteś w ciąży lub stosujesz specjalną dietę, przed zmianą sposobu odżywiania skonsultuj się z lekarzem lub dyplomowanym dietetykiem." }
         ]
       },

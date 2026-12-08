@@ -41,7 +41,7 @@
   },
   "privacy": {
     "title": "Política de privacidad",
-    "effective": "Fecha de entrada en vigor: 30 de noviembre de 2026",
+    "effective": "Fecha de entrada en vigor: 8 de diciembre de 2026",
     "intro": "Esta política explica qué datos utiliza la aplicación Lasoon, adónde se envían y qué control tiene usted sobre ellos. Lasoon no utiliza cuentas y guarda su diario de comidas en su dispositivo.",
     "sections": [
       {
@@ -56,10 +56,10 @@
         "blocks": [
           { "p": "Los siguientes datos los crea usted y se almacenan únicamente en su teléfono, en el almacenamiento privado de la aplicación:" },
           { "ul": [
-            "<strong>Su perfil:</strong> objetivo, fecha de nacimiento, sexo, altura, peso y nivel de actividad, que se utilizan para calcular sus objetivos diarios de calorías y nutrientes.",
+            "<strong>Su perfil:</strong> objetivo, año de nacimiento, sexo, altura, peso y nivel de actividad, que se utilizan para calcular sus objetivos diarios de calorías y nutrientes.",
             "<strong>Notas opcionales sobre usted</strong> que escribe en los ajustes (por ejemplo, \"cocino sin aceite\").",
-            "<strong>Sus comidas:</strong> fotos, descripciones, las estimaciones nutricionales y los consejos de la IA, y la fecha y hora de cada comida.",
-            "<strong>Ajustes de la aplicación</strong>, como si se muestran las cifras en la pantalla principal."
+            "<strong>Sus comidas:</strong> fotos, descripciones, las estimaciones nutricionales, los ingredientes estimados y los consejos de la IA, la porción que elija, y la fecha y hora de cada comida.",
+            "<strong>Ajustes de la aplicación</strong>, como si se muestran las cifras en la pantalla principal. Recordatorios, si los activa: si están activados y sus horas. Su teléfono los programa por sí mismo; ningún servidor los envía."
           ] },
           { "p": "No disponemos de una copia de estos datos. Se eliminan cuando usted borra una comida o desinstala la aplicación." }
         ]
@@ -143,7 +143,7 @@
   },
   "terms": {
     "title": "Condiciones de uso",
-    "effective": "Fecha de entrada en vigor: 27 de noviembre de 2026",
+    "effective": "Fecha de entrada en vigor: 8 de diciembre de 2026",
     "intro": "Estas condiciones se aplican cuando usted utiliza la aplicación Lasoon. Hemos intentado que sean breves y claras.",
     "sections": [
       {
@@ -155,7 +155,7 @@
       {
         "h": "2. Qué es Lasoon y qué no es",
         "blocks": [
-          { "p": "Lasoon es un diario de comidas personal. Utiliza inteligencia artificial para estimar las calorías, proteínas, grasas y carbohidratos de una comida a partir de una foto o una descripción, y ofrece consejos generales, no personalizados, sobre alimentación." },
+          { "p": "Lasoon es un diario de comidas personal. Utiliza inteligencia artificial para estimar las calorías, proteínas, grasas y carbohidratos de una comida a partir de una foto o una descripción, y ofrece consejos generales sobre alimentación que tienen en cuenta su perfil; no son consejos médicos ni dietéticos individuales." },
           { "p": "<strong>Lasoon no es un producto sanitario y no ofrece asesoramiento médico.</strong> Las estimaciones son aproximadas y pueden ser erróneas. El objetivo diario se calcula con una fórmula estándar y no constituye una prescripción. Si padece alguna enfermedad o un trastorno de la conducta alimentaria, está embarazada o sigue una dieta especial, consulte a un médico o a un dietista-nutricionista titulado antes de cambiar su alimentación." }
         ]
       },

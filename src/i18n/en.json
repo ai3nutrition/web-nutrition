@@ -41,7 +41,7 @@
   },
   "privacy": {
     "title": "Privacy Policy",
-    "effective": "Effective date: 30 November 2026",
+    "effective": "Effective date: 8 December 2026",
     "intro": "This policy explains what data the Lasoon app uses, where it goes and what control you have. Lasoon has no accounts and keeps your food diary on your device.",
     "sections": [
       {
@@ -56,10 +56,10 @@
         "blocks": [
           { "p": "The following data is created by you and stored only on your phone, in the app's private storage:" },
           { "ul": [
-            "<strong>Your profile:</strong> goal, date of birth, sex, height, weight and activity level — used to calculate your daily calorie and nutrient targets.",
+            "<strong>Your profile:</strong> goal, year of birth, sex, height, weight and activity level — used to calculate your daily calorie and nutrient targets.",
             "<strong>Optional notes about yourself</strong> that you write in settings (for example, \"I cook without oil\").",
-            "<strong>Your meals:</strong> photos, descriptions, the AI's nutrition estimates and advice, and the date and time of each meal.",
-            "<strong>App settings</strong>, such as whether numbers are shown on the main screen."
+            "<strong>Your meals:</strong> photos, descriptions, the AI's nutrition estimates, estimated ingredients and advice, the portion you chose, and the date and time of each meal.",
+            "<strong>App settings</strong>, such as whether numbers are shown on the main screen. Reminders, if you turn them on: whether they are on and their times. Your phone schedules them itself; no server sends them."
           ] },
           { "p": "We do not have a copy of this data. It is deleted when you delete a meal or uninstall the app." }
         ]
@@ -143,7 +143,7 @@
   },
   "terms": {
     "title": "Terms of Use",
-    "effective": "Effective date: 27 November 2026",
+    "effective": "Effective date: 8 December 2026",
     "intro": "These terms apply when you use the Lasoon app. We have tried to keep them short and clear.",
     "sections": [
       {
@@ -155,7 +155,7 @@
       {
         "h": "2. What Lasoon is — and what it is not",
         "blocks": [
-          { "p": "Lasoon is a personal food diary. It uses artificial intelligence to estimate the calories, protein, fat and carbohydrates of a meal from a photo or a description, and gives general, non-personalised advice about eating." },
+          { "p": "Lasoon is a personal food diary. It uses artificial intelligence to estimate the calories, protein, fat and carbohydrates of a meal from a photo or a description, and gives general advice about eating that takes your profile into account; it is not medical or individual dietary advice." },
           { "p": "<strong>Lasoon is not a medical device and does not give medical advice.</strong> Estimates are approximate and can be wrong. The daily target is calculated with a standard formula and is not a prescription. If you have a medical condition, an eating disorder, are pregnant or follow a special diet, talk to a doctor or a registered dietitian before changing how you eat." }
         ]
       },
