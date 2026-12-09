@@ -104,6 +104,12 @@ ${body}
 `;
 }
 
+// A store button appears only once the app is live there ("#" in site.json means not yet).
+function storeButton(url, kind, label) {
+  if (!url || url === "#") return "";
+  return `        <a class="store-button ${kind}" href="${url}" id="${kind}-link">${esc(label)}</a>\n`;
+}
+
 function homeBody(lang, t) {
   const a = lang.dir ? "../" : "";
   const features = t.home.features
@@ -115,9 +121,7 @@ function homeBody(lang, t) {
       <h1>${esc(t.home.tagline)}</h1>
       <p class="lead">${esc(t.home.subtitle)}</p>
       <div class="store-buttons">
-        <a class="store-button google-play" href="${site.storeLinks.googlePlay}" id="google-play-link">${esc(t.home.googlePlay)}</a>
-        <a class="store-button app-store" href="${site.storeLinks.appStore}" id="app-store-link">${esc(t.home.appStore)}</a>
-      </div>
+${storeButton(site.storeLinks.googlePlay, "google-play", t.home.googlePlay)}${storeButton(site.storeLinks.appStore, "app-store", t.home.appStore)}      </div>
       <p class="redirect-note" id="redirect-note" aria-live="polite"></p>
     </section>
     <ul class="features">
