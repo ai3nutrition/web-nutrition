@@ -39,7 +39,7 @@
   <main class="legal">
     <a class="back-link" href="./">← Back to home</a>
     <h1>Privacy Policy</h1>
-    <p class="effective">Effective date: 8 December 2026</p>
+    <p class="effective">Effective date: 29 December 2026</p>
     <p class="intro">This policy explains what data the Lasoon app uses, where it goes and what control you have. Lasoon has no accounts and keeps your food diary on your device.</p>
       <section>
         <h2>1. Who we are</h2>
@@ -49,15 +49,16 @@
       <section>
         <h2>2. Data stored on your device</h2>
         <p>The following data is created by you and stored only on your phone, in the app's private storage:</p>
-        <ul><li><strong>Your profile:</strong> goal, year of birth, sex, height, weight and activity level — used to calculate your daily calorie and nutrient targets.</li><li><strong>Optional notes about yourself</strong> that you write in settings (for example, "I cook without oil").</li><li><strong>Your meals:</strong> photos, descriptions, the AI's nutrition estimates, estimated ingredients and advice, the portion you chose, and the date and time of each meal.</li><li><strong>App settings</strong>, such as whether numbers are shown on the main screen. Reminders, if you turn them on: whether they are on and their times. Your phone schedules them itself; no server sends them.</li></ul>
-        <p>We do not have a copy of this data. It is deleted when you delete a meal or uninstall the app.</p>
+        <ul><li><strong>Your profile:</strong> goal, year of birth, sex, height, weight and activity level — used to calculate your daily calorie and nutrient targets.</li><li><strong>Optional notes about yourself</strong> that you write in settings (for example, "I cook without oil").</li><li><strong>What you don't eat</strong>, if you mark it: allergies, diet (for example, vegetarian, gluten-free or halal) and foods you don't like. With each meal the app also keeps the restrictions its advice was based on and which of your allergens the AI noticed in the dish.</li><li><strong>Your meals:</strong> photos, descriptions, the AI's nutrition estimates, estimated ingredients and advice, the portion you chose, and the date and time of each meal.</li><li><strong>App settings</strong>, such as whether numbers are shown on the main screen. Reminders, if you turn them on: whether they are on and their times. Your phone schedules them itself; no server sends them.</li></ul>
+        <p>We do not have a copy of this data. It is deleted when you delete a meal or uninstall the app. If backup is turned on in your phone's settings, the system may include the app's data in your own Google or Apple backup; we have no access to it.</p>
       </section>
       <section>
         <h2>3. Data sent for AI analysis</h2>
         <p>When you ask Lasoon to analyse a meal — and only then — the app sends the following to our server, which forwards it to an AI provider:</p>
-        <ul><li>the photo of the meal and/or your description of it;</li><li>the profile details listed above (age, sex, height, weight, activity level, goal) and your optional notes about yourself, so the advice fits you;</li><li>the names and nutrition values of meals you have already logged that day, so the advice considers the whole day.</li></ul>
+        <ul><li>the photo of the meal and/or your description of it;</li><li>the profile details listed above (age, sex, height, weight, activity level, goal) and your optional notes about yourself, so the advice fits you;</li><li>your allergies, diet and disliked foods, if you marked any, so the advice leaves them out and the app can point out your allergens in the meal;</li><li>the current date and time, the times of that day's other meals and the advice already given that day, so the advice suits your next meal and does not repeat itself;</li><li>the names and nutrition values of meals you have already logged that day, so the advice considers the whole day.</li></ul>
         <p>Once a day, if you logged meals the day before, the app also sends that day's meals together with the same profile details, to prepare a short summary of the day and advice for today.</p>
         <p>The AI provider returns the dish name, nutrition estimates and advice, which the app stores on your device. We ask for your consent before the first analysis.</p>
+        <p>Allergies, diet and disliked foods are sent with the daily summary request too. Allergies are information about your health, and some diets may reveal religious or other beliefs, so we send them only after you agree to a consent text that names them. If you gave your consent before the app asked about them, they stay on your device until you agree to the new text.</p>
         <p>AI providers: Google (Gemini API) and, as a backup, OpenAI (OpenAI API). They process the data to produce the result under their API terms and privacy policies and may keep it temporarily for abuse monitoring as described there. We do not send your name, email, contacts or location — the app does not collect them.</p>
         <p>Our server runs on Google Firebase (Cloud Functions). It does not store your photos or descriptions after the request is complete; it only keeps short technical logs and a per-device request counter to prevent abuse.</p>
       </section>
@@ -65,7 +66,7 @@
         <h2>4. App diagnostics and usage statistics</h2>
         <p>We use Google Firebase services to keep the app working and to improve it:</p>
         <ul><li><strong>Firebase Crashlytics</strong> — crash reports: device model, operating system version, app version, the technical details of the crash and a random installation identifier.</li><li><strong>Google Analytics for Firebase</strong> — anonymous usage statistics, such as which screens are opened and which features are used, linked to a random app instance identifier.</li><li><strong>Firebase Remote Config</strong> — downloads app settings from our server.</li><li><strong>Firebase App Check</strong> — confirms that requests to our server come from the genuine app.</li></ul>
-        <p>These services do not receive your photos, meal descriptions, profile details or notes. Crash reports are kept for up to 90 days; usage statistics for no longer than 14 months.</p>
+        <p>These services do not receive your photos, meal descriptions, profile details or notes. They do not receive your allergies, diet or disliked foods either: the statistics only show whether anything is marked, never what. Crash reports are kept for up to 90 days; usage statistics for no longer than 14 months.</p>
       </section>
       <section>
         <h2>5. What we do not do</h2>
@@ -73,11 +74,11 @@
       </section>
       <section>
         <h2>6. Legal basis</h2>
-        <p>Where data protection laws such as the GDPR apply, we process the data sent for AI analysis on the basis of your consent, which you give before the first analysis and can withdraw at any time by not using the analysis feature. Diagnostics and usage statistics are processed on the basis of our legitimate interest in a stable, working app.</p>
+        <p>Where data protection laws such as the GDPR apply, we process the data sent for AI analysis on the basis of your consent, which you give before the first analysis and can withdraw at any time by not using the analysis feature. Diagnostics and usage statistics are processed on the basis of our legitimate interest in a stable, working app. Allergies, and diets that may reveal your health or beliefs, are processed only with your explicit consent; you can withdraw it at any time by clearing them in the app's settings.</p>
       </section>
       <section>
         <h2>7. Your choices and rights</h2>
-        <ul><li>You can delete any meal in the app, and delete all of your data by uninstalling the app.</li><li>You can decide not to use AI analysis at all.</li><li>If you send us feedback through the form linked in the app's settings, it is collected by Google Forms and contains only what you type there. We use it only to improve Lasoon.</li><li>You can ask us about the data we process, or ask us to delete diagnostics linked to your installation, by writing to <a href="mailto:ai3nutrition@gmail.com">ai3nutrition@gmail.com</a>. We reply within 30 days.</li></ul>
+        <ul><li>You can delete any meal in the app, and delete all of your data by uninstalling the app.</li><li>You can decide not to use AI analysis at all.</li><li>You can change or clear your allergies, diet and disliked foods in the app's settings at any time; what you clear is not sent with new requests.</li><li>If you send us feedback through the form linked in the app's settings, it is collected by Google Forms and contains only what you type there. We use it only to improve Lasoon.</li><li>You can ask us about the data we process, or ask us to delete diagnostics linked to your installation, by writing to <a href="mailto:ai3nutrition@gmail.com">ai3nutrition@gmail.com</a>. We reply within 30 days.</li></ul>
         <p>If you live in the EU/EEA or the UK, you also have the right to lodge a complaint with your local data protection authority.</p>
       </section>
       <section>

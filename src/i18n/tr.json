@@ -41,7 +41,7 @@
   },
   "privacy": {
     "title": "Gizlilik Politikası",
-    "effective": "Yürürlük tarihi: 8 Aralık 2026",
+    "effective": "Yürürlük tarihi: 29 Aralık 2026",
     "intro": "Bu politika, Lasoon uygulamasının hangi verileri kullandığını, bu verilerin nereye gittiğini ve sizin ne gibi bir kontrole sahip olduğunuzu açıklamaktadır. Lasoon'da hesap bulunmaz ve yemek günlüğünüz cihazınızda saklanır.",
     "sections": [
       {
@@ -58,10 +58,11 @@
           { "ul": [
             "<strong>Profiliniz:</strong> hedef, doğum yılı, cinsiyet, boy, kilo ve aktivite düzeyi — günlük kalori ve besin öğesi hedeflerinizi hesaplamak için kullanılır.",
             "Ayarlarda yazdığınız <strong>kendinizle ilgili isteğe bağlı notlar</strong> (örneğin, \"Yağsız yemek pişiriyorum\").",
+            "<strong>Yemedikleriniz</strong>, işaretlerseniz: alerjiler, beslenme şekli (örneğin vejetaryen, glütensiz veya helal) ve sevmediğiniz yiyecekler. Uygulama her öğünle birlikte, tavsiyede dikkate alınan kısıtlamaları ve YZ'nin yemekte alerjenlerinizden hangilerini fark ettiğini de saklar.",
             "<strong>Öğünleriniz:</strong> fotoğraflar, açıklamalar, YZ'nin besin değeri tahminleri, tahmini malzemeler ve tavsiyeleri, seçtiğiniz porsiyon ile her öğünün tarihi ve saati.",
             "Ana ekranda sayıların gösterilip gösterilmeyeceği gibi <strong>uygulama ayarları</strong>. Hatırlatıcılar, açarsanız: açık olup olmadıkları ve saatleri. Bunları telefonunuz kendisi planlar; hiçbir sunucu göndermez."
           ] },
-          { "p": "Bu verilerin bir kopyası bizde bulunmaz. Bir öğünü sildiğinizde veya uygulamayı kaldırdığınızda bu veriler silinir." }
+          { "p": "Bu verilerin bir kopyası bizde bulunmaz. Bir öğünü sildiğinizde veya uygulamayı kaldırdığınızda bu veriler silinir. Telefonunuzun ayarlarında yedekleme açıksa sistem, uygulama verilerini kendi Google veya Apple yedeğinize ekleyebilir; bizim bu yedeğe erişimimiz yoktur." }
         ]
       },
       {
@@ -71,10 +72,13 @@
           { "ul": [
             "öğünün fotoğrafı ve/veya öğüne ilişkin açıklamanız;",
             "tavsiyelerin size uygun olması için yukarıda sayılan profil bilgileri (yaş, cinsiyet, boy, kilo, aktivite düzeyi, hedef) ve kendinizle ilgili isteğe bağlı notlarınız;",
+            "tavsiyelerde yer almamaları ve uygulamanın öğündeki alerjenlerinizi belirtebilmesi için, işaretlediyseniz alerjileriniz, beslenme şekliniz ve sevmediğiniz yiyecekler;",
+            "yeni tavsiyenin bir sonraki öğününüze uygun olması ve tekrara düşmemesi için geçerli tarih ve saat, o günkü diğer öğünlerin saatleri ve o gün daha önce verilen tavsiyeler;",
             "tavsiyelerin tüm günü dikkate alması için o gün daha önce kaydettiğiniz öğünlerin adları ve besin değerleri."
           ] },
           { "p": "Önceki gün öğün kaydettiyseniz uygulama günde bir kez o günün öğünlerini de aynı profil bilgileriyle birlikte gönderir; böylece günün kısa bir özeti ve bugün için bir öneri hazırlanır." },
           { "p": "YZ sağlayıcısı yemeğin adını, besin değeri tahminlerini ve tavsiyeleri döndürür; uygulama bunları cihazınızda saklar. İlk analizden önce onayınızı isteriz." },
+          { "p": "Alerjiler, beslenme şekli ve sevmediğiniz yiyecekler günlük özet isteğiyle birlikte de gönderilir. Alerjiler sağlığınıza ilişkin bilgilerdir, bazı beslenme şekilleri ise dinî veya başka inançları ortaya koyabilir; bu nedenle bunları yalnızca, bunların adının geçtiği bir onay metnini kabul etmenizden sonra göndeririz. Uygulama bunları sormaya başlamadan önce onay verdiyseniz, yeni metni kabul edene kadar bu bilgiler cihazınızda kalır." },
           { "p": "YZ sağlayıcıları: Google (Gemini API) ve yedek olarak OpenAI (OpenAI API). Bu sağlayıcılar, verileri sonucu üretmek amacıyla kendi API koşulları ve gizlilik politikaları çerçevesinde işler ve bu belgelerde açıklandığı şekilde kötüye kullanımın izlenmesi amacıyla geçici olarak saklayabilir. Adınızı, e-posta adresinizi, kişilerinizi veya konumunuzu göndermeyiz — uygulama bunları toplamaz." },
           { "p": "Sunucumuz Google Firebase (Cloud Functions) üzerinde çalışır. İstek tamamlandıktan sonra fotoğraflarınızı veya açıklamalarınızı saklamaz; kötüye kullanımı önlemek amacıyla yalnızca kısa teknik kayıtlar ve cihaz başına bir istek sayacı tutar." }
         ]
@@ -89,7 +93,7 @@
             "<strong>Firebase Remote Config</strong> — uygulama ayarlarını sunucumuzdan indirir.",
             "<strong>Firebase App Check</strong> — sunucumuza gelen isteklerin orijinal uygulamadan geldiğini doğrular."
           ] },
-          { "p": "Bu hizmetler fotoğraflarınızı, öğün açıklamalarınızı, profil bilgilerinizi veya notlarınızı almaz. Çökme raporları en fazla 90 gün, kullanım istatistikleri ise en fazla 14 ay saklanır." }
+          { "p": "Bu hizmetler fotoğraflarınızı, öğün açıklamalarınızı, profil bilgilerinizi veya notlarınızı almaz. Alerjilerinizi, beslenme şeklinizi veya sevmediğiniz yiyecekleri de almazlar: istatistikler yalnızca bir şeyin işaretlenip işaretlenmediğini gösterir, neyin işaretlendiğini asla göstermez. Çökme raporları en fazla 90 gün, kullanım istatistikleri ise en fazla 14 ay saklanır." }
         ]
       },
       {
@@ -106,7 +110,7 @@
       {
         "h": "6. Hukuki dayanak",
         "blocks": [
-          { "p": "GDPR gibi veri koruma mevzuatının uygulandığı durumlarda, YZ analizi için gönderilen verileri, ilk analizden önce verdiğiniz ve analiz özelliğini kullanmayarak dilediğiniz zaman geri çekebileceğiniz onayınıza dayanarak işleriz. Tanılama verileri ve kullanım istatistikleri, istikrarlı ve çalışır durumda bir uygulamaya ilişkin meşru menfaatimize dayanılarak işlenir." }
+          { "p": "GDPR gibi veri koruma mevzuatının uygulandığı durumlarda, YZ analizi için gönderilen verileri, ilk analizden önce verdiğiniz ve analiz özelliğini kullanmayarak dilediğiniz zaman geri çekebileceğiniz onayınıza dayanarak işleriz. Tanılama verileri ve kullanım istatistikleri, istikrarlı ve çalışır durumda bir uygulamaya ilişkin meşru menfaatimize dayanılarak işlenir. Alerjiler ile sağlığınızı veya inançlarınızı ortaya koyabilecek beslenme şekilleri yalnızca açık rızanızla işlenir; bunları uygulama ayarlarından kaldırarak rızanızı dilediğiniz zaman geri çekebilirsiniz." }
         ]
       },
       {
@@ -115,6 +119,7 @@
           { "ul": [
             "Uygulamadaki herhangi bir öğünü silebilir, uygulamayı kaldırarak tüm verilerinizi silebilirsiniz.",
             "YZ analizini hiç kullanmamaya karar verebilirsiniz.",
+            "Alerjilerinizi, beslenme şeklinizi ve sevmediğiniz yiyecekleri uygulama ayarlarından dilediğiniz zaman değiştirebilir veya kaldırabilirsiniz; kaldırdıklarınız yeni isteklerle gönderilmez.",
             "Uygulama ayarlarında bağlantısı bulunan form aracılığıyla bize geri bildirim gönderirseniz, bu bildirim Google Forms tarafından toplanır ve yalnızca oraya yazdıklarınızı içerir. Bunu yalnızca Lasoon’u geliştirmek için kullanırız.",
             "<a href=\"mailto:{email}\">{email}</a> adresine yazarak işlediğimiz veriler hakkında bilgi isteyebilir veya kurulumunuzla ilişkili tanılama verilerinin silinmesini talep edebilirsiniz. 30 gün içinde yanıt veririz."
           ] },

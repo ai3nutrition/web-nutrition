@@ -41,7 +41,7 @@
   },
   "privacy": {
     "title": "Kebijakan Privasi",
-    "effective": "Tanggal berlaku: 8 Desember 2026",
+    "effective": "Tanggal berlaku: 29 Desember 2026",
     "intro": "Kebijakan ini menjelaskan data apa yang digunakan oleh aplikasi Lasoon, ke mana data tersebut dikirim, dan kendali apa yang Anda miliki. Lasoon tidak menggunakan akun dan menyimpan buku harian makanan Anda di perangkat Anda.",
     "sections": [
       {
@@ -58,10 +58,11 @@
           { "ul": [
             "<strong>Profil Anda:</strong> tujuan, tahun lahir, jenis kelamin, tinggi badan, berat badan, dan tingkat aktivitas — digunakan untuk menghitung target kalori dan zat gizi harian Anda.",
             "<strong>Catatan opsional tentang diri Anda</strong> yang Anda tulis di pengaturan (misalnya, \"Saya memasak tanpa minyak\").",
+            "<strong>Yang tidak Anda makan</strong>, jika Anda menandainya: alergi, pola makan (misalnya vegetarian, bebas gluten, atau halal), dan makanan yang tidak Anda sukai. Pada setiap makanan, aplikasi juga menyimpan pantangan yang dipertimbangkan dalam saran dan alergen Anda yang ditemukan AI dalam hidangan tersebut.",
             "<strong>Makanan Anda:</strong> foto, deskripsi, perkiraan nilai gizi, perkiraan bahan, dan saran dari AI, porsi yang Anda pilih, serta tanggal dan waktu setiap makan.",
             "<strong>Pengaturan aplikasi</strong>, seperti apakah angka ditampilkan di layar utama. Pengingat, jika Anda mengaktifkannya: aktif atau tidak dan waktunya. Ponsel Anda sendiri yang menjadwalkannya; tidak ada server yang mengirimkannya."
           ] },
-          { "p": "Kami tidak memiliki salinan data ini. Data ini dihapus ketika Anda menghapus suatu makanan atau mencopot pemasangan aplikasi." }
+          { "p": "Kami tidak memiliki salinan data ini. Data ini dihapus ketika Anda menghapus suatu makanan atau mencopot pemasangan aplikasi. Jika pencadangan diaktifkan di pengaturan ponsel Anda, sistem dapat menyertakan data aplikasi dalam cadangan Google atau Apple milik Anda sendiri; kami tidak memiliki akses ke cadangan tersebut." }
         ]
       },
       {
@@ -71,10 +72,13 @@
           { "ul": [
             "foto makanan dan/atau deskripsi Anda tentang makanan tersebut;",
             "rincian profil yang disebutkan di atas (usia, jenis kelamin, tinggi badan, berat badan, tingkat aktivitas, tujuan) serta catatan opsional tentang diri Anda, agar saran sesuai dengan Anda;",
+            "alergi, pola makan, dan makanan yang tidak Anda sukai, jika Anda menandainya, agar saran menghindarinya dan aplikasi dapat menunjukkan alergen Anda dalam makanan;",
+            "tanggal dan waktu saat ini, waktu makan lainnya pada hari itu, dan saran yang sudah diberikan pada hari itu, agar saran baru sesuai dengan waktu makan berikutnya dan tidak berulang;",
             "nama dan nilai gizi makanan yang telah Anda catat pada hari itu, agar saran mempertimbangkan keseluruhan hari."
           ] },
           { "p": "Sekali sehari, jika Anda mencatat makanan pada hari sebelumnya, aplikasi juga mengirim makanan hari itu beserta detail profil yang sama, untuk menyiapkan ringkasan singkat hari tersebut dan saran untuk hari ini." },
           { "p": "Penyedia AI mengembalikan nama hidangan, perkiraan nilai gizi, dan saran, yang kemudian disimpan oleh aplikasi di perangkat Anda. Kami meminta persetujuan Anda sebelum analisis pertama." },
+          { "p": "Alergi, pola makan, dan makanan yang tidak Anda sukai juga dikirim bersama permintaan ringkasan harian. Alergi adalah informasi tentang kesehatan Anda, dan beberapa pola makan dapat mengungkapkan keyakinan agama atau keyakinan lainnya. Karena itu, kami hanya mengirimnya setelah Anda menyetujui teks persetujuan yang menyebutkannya. Jika Anda memberikan persetujuan sebelum aplikasi menanyakannya, informasi tersebut tetap berada di perangkat Anda sampai Anda menyetujui teks yang baru." },
           { "p": "Penyedia AI: Google (Gemini API) dan, sebagai cadangan, OpenAI (OpenAI API). Mereka memproses data untuk menghasilkan hasil analisis berdasarkan ketentuan API dan kebijakan privasi mereka, dan dapat menyimpannya untuk sementara guna memantau penyalahgunaan sebagaimana dijelaskan di sana. Kami tidak mengirimkan nama, email, kontak, atau lokasi Anda — aplikasi tidak mengumpulkannya." },
           { "p": "Server kami berjalan di Google Firebase (Cloud Functions). Server tidak menyimpan foto atau deskripsi Anda setelah permintaan selesai; server hanya menyimpan log teknis singkat dan penghitung permintaan per perangkat untuk mencegah penyalahgunaan." }
         ]
@@ -89,7 +93,7 @@
             "<strong>Firebase Remote Config</strong> — mengunduh pengaturan aplikasi dari server kami.",
             "<strong>Firebase App Check</strong> — memastikan bahwa permintaan ke server kami berasal dari aplikasi asli."
           ] },
-          { "p": "Layanan ini tidak menerima foto, deskripsi makanan, rincian profil, atau catatan Anda. Laporan kerusakan disimpan paling lama 90 hari; statistik penggunaan tidak lebih dari 14 bulan." }
+          { "p": "Layanan ini tidak menerima foto, deskripsi makanan, rincian profil, atau catatan Anda. Layanan ini juga tidak menerima alergi, pola makan, atau makanan yang tidak Anda sukai: statistik hanya menunjukkan apakah ada yang ditandai, bukan apa yang ditandai. Laporan kerusakan disimpan paling lama 90 hari; statistik penggunaan tidak lebih dari 14 bulan." }
         ]
       },
       {
@@ -106,7 +110,7 @@
       {
         "h": "6. Dasar hukum",
         "blocks": [
-          { "p": "Apabila berlaku undang-undang pelindungan data seperti GDPR, kami memproses data yang dikirim untuk analisis AI berdasarkan persetujuan Anda, yang Anda berikan sebelum analisis pertama dan dapat Anda tarik kapan saja dengan tidak menggunakan fitur analisis. Data diagnostik dan statistik penggunaan diproses berdasarkan kepentingan sah kami untuk menyediakan aplikasi yang stabil dan berfungsi dengan baik." }
+          { "p": "Apabila berlaku undang-undang pelindungan data seperti GDPR, kami memproses data yang dikirim untuk analisis AI berdasarkan persetujuan Anda, yang Anda berikan sebelum analisis pertama dan dapat Anda tarik kapan saja dengan tidak menggunakan fitur analisis. Data diagnostik dan statistik penggunaan diproses berdasarkan kepentingan sah kami untuk menyediakan aplikasi yang stabil dan berfungsi dengan baik. Alergi, serta pola makan yang dapat mengungkapkan kesehatan atau keyakinan Anda, hanya diproses dengan persetujuan eksplisit Anda; Anda dapat menariknya kapan saja dengan menghapusnya di pengaturan aplikasi." }
         ]
       },
       {
@@ -115,6 +119,7 @@
           { "ul": [
             "Anda dapat menghapus makanan apa pun di aplikasi, dan menghapus seluruh data Anda dengan mencopot pemasangan aplikasi.",
             "Anda dapat memutuskan untuk sama sekali tidak menggunakan analisis AI.",
+            "Anda dapat mengubah atau menghapus alergi, pola makan, dan makanan yang tidak Anda sukai di pengaturan aplikasi kapan saja; yang Anda hapus tidak dikirim bersama permintaan baru.",
             "Jika Anda mengirim masukan melalui formulir yang tautannya ada di pengaturan aplikasi, masukan itu dikumpulkan oleh Google Forms dan hanya berisi apa yang Anda tulis di sana. Kami menggunakannya hanya untuk meningkatkan Lasoon.",
             "Anda dapat menanyakan kepada kami tentang data yang kami proses, atau meminta kami menghapus data diagnostik yang terkait dengan instalasi Anda, dengan menulis ke <a href=\"mailto:{email}\">{email}</a>. Kami akan membalas dalam 30 hari."
           ] },

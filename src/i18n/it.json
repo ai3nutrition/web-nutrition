@@ -41,7 +41,7 @@
   },
   "privacy": {
     "title": "Informativa sulla privacy",
-    "effective": "Data di entrata in vigore: 8 dicembre 2026",
+    "effective": "Data di entrata in vigore: 29 dicembre 2026",
     "intro": "La presente informativa spiega quali dati utilizza l'app Lasoon, dove vengono inviati e quale controllo hai su di essi. Lasoon non prevede account e conserva il tuo diario alimentare sul tuo dispositivo.",
     "sections": [
       {
@@ -58,10 +58,11 @@
           { "ul": [
             "<strong>Il tuo profilo:</strong> obiettivo, anno di nascita, sesso, altezza, peso e livello di attività, utilizzati per calcolare i tuoi obiettivi giornalieri di calorie e nutrienti.",
             "<strong>Note facoltative su di te</strong> che scrivi nelle impostazioni (ad esempio, \"cucino senza olio\").",
+            "<strong>Cosa non mangi</strong>, se lo indichi: allergie, tipo di alimentazione (ad esempio vegetariana, senza glutine o halal) e alimenti che non ti piacciono. Con ogni pasto l'app conserva anche le restrizioni considerate nel consiglio e quali dei tuoi allergeni l'IA ha notato nel piatto.",
             "<strong>I tuoi pasti:</strong> foto, descrizioni, le stime nutrizionali, gli ingredienti stimati e i consigli dell'IA, la porzione che hai scelto, e la data e l'ora di ciascun pasto.",
             "<strong>Impostazioni dell'app</strong>, ad esempio se mostrare i numeri nella schermata principale. I promemoria, se li attivi: se sono attivi e i loro orari. Li programma il telefono stesso; nessun server li invia."
           ] },
-          { "p": "Non disponiamo di una copia di questi dati. Vengono eliminati quando elimini un pasto o disinstalli l'app." }
+          { "p": "Non disponiamo di una copia di questi dati. Vengono eliminati quando elimini un pasto o disinstalli l'app. Se nelle impostazioni del telefono è attivo il backup, il sistema può includere i dati dell'app nel tuo backup personale di Google o Apple; noi non vi abbiamo accesso." }
         ]
       },
       {
@@ -71,10 +72,13 @@
           { "ul": [
             "la foto del pasto e/o la tua descrizione del pasto;",
             "i dati del profilo sopra indicati (età, sesso, altezza, peso, livello di attività, obiettivo) e le tue note facoltative su di te, affinché i consigli siano adatti a te;",
+            "le tue allergie, il tipo di alimentazione e gli alimenti che non ti piacciono, se li hai indicati, affinché i consigli li evitino e l'app possa segnalare i tuoi allergeni nel pasto;",
+            "la data e l'ora attuali, gli orari degli altri pasti di quel giorno e i consigli già dati quel giorno, affinché il nuovo consiglio sia adatto al pasto successivo e non si ripeta;",
             "i nomi e i valori nutrizionali dei pasti che hai già registrato quel giorno, affinché i consigli tengano conto dell'intera giornata."
           ] },
           { "p": "Una volta al giorno, se hai registrato pasti il giorno prima, l’app invia anche i pasti di quel giorno insieme agli stessi dati del profilo, per preparare un breve riepilogo della giornata e un consiglio per oggi." },
           { "p": "Il fornitore di IA restituisce il nome del piatto, le stime nutrizionali e i consigli, che l'app memorizza sul tuo dispositivo. Ti chiediamo il consenso prima della prima analisi." },
+          { "p": "Le allergie, il tipo di alimentazione e gli alimenti che non ti piacciono vengono inviati anche con la richiesta del riepilogo giornaliero. Le allergie sono informazioni sulla tua salute e alcuni tipi di alimentazione possono rivelare convinzioni religiose o di altro genere: per questo li inviamo solo dopo che hai accettato un testo di consenso che li menziona. Se hai dato il consenso prima che l'app li chiedesse, restano sul tuo dispositivo finché non accetti il nuovo testo." },
           { "p": "Fornitori di IA: Google (Gemini API) e, come alternativa di riserva, OpenAI (OpenAI API). Trattano i dati per produrre il risultato in conformità ai rispettivi termini delle API e informative sulla privacy e possono conservarli temporaneamente per il monitoraggio degli abusi, come ivi descritto. Non inviamo il tuo nome, indirizzo email, contatti o posizione: l'app non li raccoglie." },
           { "p": "Il nostro server funziona su Google Firebase (Cloud Functions). Non conserva le tue foto o descrizioni una volta completata la richiesta; mantiene soltanto brevi log tecnici e un contatore di richieste per dispositivo al fine di prevenire abusi." }
         ]
@@ -89,7 +93,7 @@
             "<strong>Firebase Remote Config</strong>: scarica le impostazioni dell'app dal nostro server.",
             "<strong>Firebase App Check</strong>: verifica che le richieste al nostro server provengano dall'app autentica."
           ] },
-          { "p": "Questi servizi non ricevono le tue foto, le descrizioni dei pasti, i dati del profilo o le note. I rapporti sugli arresti anomali sono conservati per un massimo di 90 giorni; le statistiche di utilizzo per non più di 14 mesi." }
+          { "p": "Questi servizi non ricevono le tue foto, le descrizioni dei pasti, i dati del profilo o le note. Non ricevono nemmeno le tue allergie, il tipo di alimentazione o gli alimenti che non ti piacciono: le statistiche mostrano solo se è stato indicato qualcosa, mai che cosa. I rapporti sugli arresti anomali sono conservati per un massimo di 90 giorni; le statistiche di utilizzo per non più di 14 mesi." }
         ]
       },
       {
@@ -106,7 +110,7 @@
       {
         "h": "6. Base giuridica",
         "blocks": [
-          { "p": "Ove si applichino normative sulla protezione dei dati come il GDPR (RGPD), trattiamo i dati inviati per l'analisi tramite IA sulla base del tuo consenso, che fornisci prima della prima analisi e che puoi revocare in qualsiasi momento smettendo di utilizzare la funzione di analisi. I dati diagnostici e le statistiche di utilizzo sono trattati sulla base del nostro legittimo interesse a disporre di un'app stabile e funzionante." }
+          { "p": "Ove si applichino normative sulla protezione dei dati come il GDPR (RGPD), trattiamo i dati inviati per l'analisi tramite IA sulla base del tuo consenso, che fornisci prima della prima analisi e che puoi revocare in qualsiasi momento smettendo di utilizzare la funzione di analisi. I dati diagnostici e le statistiche di utilizzo sono trattati sulla base del nostro legittimo interesse a disporre di un'app stabile e funzionante. Le allergie e i tipi di alimentazione che possono rivelare il tuo stato di salute o le tue convinzioni sono trattati solo con il tuo consenso esplicito; puoi revocarlo in qualsiasi momento rimuovendoli nelle impostazioni dell'app." }
         ]
       },
       {
@@ -115,6 +119,7 @@
           { "ul": [
             "Puoi eliminare qualsiasi pasto nell'app ed eliminare tutti i tuoi dati disinstallando l'app.",
             "Puoi decidere di non utilizzare affatto l'analisi tramite IA.",
+            "Puoi modificare o rimuovere in qualsiasi momento allergie, tipo di alimentazione e alimenti che non ti piacciono nelle impostazioni dell'app; ciò che rimuovi non viene inviato con le nuove richieste.",
             "Se ci invii un feedback tramite il modulo collegato nelle impostazioni dell’app, viene raccolto da Google Forms e contiene solo ciò che scrivi lì. Lo usiamo esclusivamente per migliorare Lasoon.",
             "Puoi chiederci informazioni sui dati che trattiamo o chiederci di eliminare i dati diagnostici collegati alla tua installazione scrivendo a <a href=\"mailto:{email}\">{email}</a>. Rispondiamo entro 30 giorni."
           ] },

@@ -41,7 +41,7 @@
   },
   "privacy": {
     "title": "Política de privacidad",
-    "effective": "Fecha de entrada en vigor: 8 de diciembre de 2026",
+    "effective": "Fecha de entrada en vigor: 29 de diciembre de 2026",
     "intro": "Esta política explica qué datos utiliza la aplicación Lasoon, adónde se envían y qué control tiene usted sobre ellos. Lasoon no utiliza cuentas y guarda su diario de comidas en su dispositivo.",
     "sections": [
       {
@@ -58,10 +58,11 @@
           { "ul": [
             "<strong>Su perfil:</strong> objetivo, año de nacimiento, sexo, altura, peso y nivel de actividad, que se utilizan para calcular sus objetivos diarios de calorías y nutrientes.",
             "<strong>Notas opcionales sobre usted</strong> que escribe en los ajustes (por ejemplo, \"cocino sin aceite\").",
+            "<strong>Lo que no come</strong>, si lo indica: alergias, tipo de alimentación (por ejemplo, vegetariana, sin gluten o halal) y alimentos que no le gustan. Con cada comida, la aplicación también guarda las restricciones que se tuvieron en cuenta en el consejo y cuáles de sus alérgenos detectó la IA en el plato.",
             "<strong>Sus comidas:</strong> fotos, descripciones, las estimaciones nutricionales, los ingredientes estimados y los consejos de la IA, la porción que elija, y la fecha y hora de cada comida.",
             "<strong>Ajustes de la aplicación</strong>, como si se muestran las cifras en la pantalla principal. Recordatorios, si los activa: si están activados y sus horas. Su teléfono los programa por sí mismo; ningún servidor los envía."
           ] },
-          { "p": "No disponemos de una copia de estos datos. Se eliminan cuando usted borra una comida o desinstala la aplicación." }
+          { "p": "No disponemos de una copia de estos datos. Se eliminan cuando usted borra una comida o desinstala la aplicación. Si la copia de seguridad está activada en los ajustes de su teléfono, el sistema puede incluir los datos de la aplicación en su propia copia de Google o Apple; nosotros no tenemos acceso a ella." }
         ]
       },
       {
@@ -71,10 +72,13 @@
           { "ul": [
             "la foto de la comida y/o su descripción de la misma;",
             "los datos del perfil indicados anteriormente (edad, sexo, altura, peso, nivel de actividad, objetivo) y sus notas opcionales sobre usted, para que los consejos se adapten a usted;",
+            "sus alergias, su tipo de alimentación y los alimentos que no le gustan, si los ha indicado, para que los consejos los eviten y la aplicación pueda señalar sus alérgenos en la comida;",
+            "la fecha y la hora actuales, las horas de las demás comidas de ese día y los consejos ya dados ese día, para que el nuevo consejo se adapte a su próxima comida y no se repita;",
             "los nombres y valores nutricionales de las comidas que ya ha registrado ese día, para que los consejos tengan en cuenta el día completo."
           ] },
           { "p": "Una vez al día, si registró comidas el día anterior, la aplicación también envía las comidas de ese día junto con los mismos datos del perfil para preparar un breve resumen del día y un consejo para hoy." },
           { "p": "El proveedor de IA devuelve el nombre del plato, las estimaciones nutricionales y los consejos, que la aplicación almacena en su dispositivo. Le pedimos su consentimiento antes del primer análisis." },
+          { "p": "Las alergias, el tipo de alimentación y los alimentos que no le gustan también se envían con la solicitud del resumen diario. Las alergias son información sobre su salud y algunos tipos de alimentación pueden revelar convicciones religiosas o de otra índole, por lo que solo los enviamos después de que acepte un texto de consentimiento que los mencione. Si dio su consentimiento antes de que la aplicación preguntara por ellos, permanecen en su dispositivo hasta que acepte el nuevo texto." },
           { "p": "Proveedores de IA: Google (Gemini API) y, como alternativa de respaldo, OpenAI (OpenAI API). Tratan los datos para generar el resultado conforme a sus condiciones de API y políticas de privacidad, y pueden conservarlos temporalmente para la supervisión de abusos según se describe en ellas. No enviamos su nombre, correo electrónico, contactos ni ubicación: la aplicación no los recopila." },
           { "p": "Nuestro servidor funciona en Google Firebase (Cloud Functions). No almacena sus fotos ni descripciones una vez completada la solicitud; solo conserva breves registros técnicos y un contador de solicitudes por dispositivo para prevenir abusos." }
         ]
@@ -89,7 +93,7 @@
             "<strong>Firebase Remote Config</strong>: descarga los ajustes de la aplicación desde nuestro servidor.",
             "<strong>Firebase App Check</strong>: confirma que las solicitudes a nuestro servidor proceden de la aplicación auténtica."
           ] },
-          { "p": "Estos servicios no reciben sus fotos, descripciones de comidas, datos del perfil ni notas. Los informes de fallos se conservan durante un máximo de 90 días; las estadísticas de uso, durante no más de 14 meses." }
+          { "p": "Estos servicios no reciben sus fotos, descripciones de comidas, datos del perfil ni notas. Tampoco reciben sus alergias, su tipo de alimentación ni los alimentos que no le gustan: las estadísticas solo muestran si hay algo indicado, nunca qué. Los informes de fallos se conservan durante un máximo de 90 días; las estadísticas de uso, durante no más de 14 meses." }
         ]
       },
       {
@@ -106,7 +110,7 @@
       {
         "h": "6. Base jurídica",
         "blocks": [
-          { "p": "Cuando sea aplicable la normativa de protección de datos, como el GDPR (RGPD), tratamos los datos enviados para el análisis por IA sobre la base de su consentimiento, que usted otorga antes del primer análisis y puede retirar en cualquier momento dejando de utilizar la función de análisis. Los datos de diagnóstico y las estadísticas de uso se tratan sobre la base de nuestro interés legítimo en que la aplicación sea estable y funcione correctamente." }
+          { "p": "Cuando sea aplicable la normativa de protección de datos, como el GDPR (RGPD), tratamos los datos enviados para el análisis por IA sobre la base de su consentimiento, que usted otorga antes del primer análisis y puede retirar en cualquier momento dejando de utilizar la función de análisis. Los datos de diagnóstico y las estadísticas de uso se tratan sobre la base de nuestro interés legítimo en que la aplicación sea estable y funcione correctamente. Las alergias y los tipos de alimentación que puedan revelar su salud o sus convicciones se tratan únicamente con su consentimiento explícito; puede retirarlo en cualquier momento eliminándolos en los ajustes de la aplicación." }
         ]
       },
       {
@@ -115,6 +119,7 @@
           { "ul": [
             "Puede eliminar cualquier comida en la aplicación y eliminar todos sus datos desinstalando la aplicación.",
             "Puede decidir no utilizar en absoluto el análisis por IA.",
+            "Puede cambiar o eliminar sus alergias, su tipo de alimentación y los alimentos que no le gustan en los ajustes de la aplicación en cualquier momento; lo que elimine no se envía con las nuevas solicitudes.",
             "Si nos envía comentarios mediante el formulario enlazado en los ajustes de la aplicación, los recoge Google Forms y solo contienen lo que usted escriba allí. Los usamos únicamente para mejorar Lasoon.",
             "Puede consultarnos sobre los datos que tratamos o solicitarnos que eliminemos los datos de diagnóstico vinculados a su instalación escribiendo a <a href=\"mailto:{email}\">{email}</a>. Respondemos en un plazo de 30 días."
           ] },

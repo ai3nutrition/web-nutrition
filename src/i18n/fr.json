@@ -41,7 +41,7 @@
   },
   "privacy": {
     "title": "Politique de confidentialité",
-    "effective": "Date d’entrée en vigueur : 8 décembre 2026",
+    "effective": "Date d’entrée en vigueur : 29 décembre 2026",
     "intro": "La présente politique explique quelles données l’application Lasoon utilise, où elles sont transmises et de quel contrôle vous disposez. Lasoon ne comporte pas de comptes et conserve votre journal alimentaire sur votre appareil.",
     "sections": [
       {
@@ -58,10 +58,11 @@
           { "ul": [
             "<strong>Votre profil :</strong> objectif, année de naissance, sexe, taille, poids et niveau d’activité — utilisés pour calculer vos objectifs quotidiens en calories et en nutriments.",
             "<strong>Des notes facultatives vous concernant</strong> que vous rédigez dans les paramètres (par exemple, « Je cuisine sans huile »).",
+            "<strong>Ce que vous ne mangez pas</strong>, si vous l’indiquez : allergies, régime alimentaire (par exemple végétarien, sans gluten ou halal) et aliments que vous n’aimez pas. Avec chaque repas, l’application conserve aussi les restrictions prises en compte dans le conseil et ceux de vos allergènes que l’IA a repérés dans le plat.",
             "<strong>Vos repas :</strong> photos, descriptions, estimations nutritionnelles, ingrédients estimés et conseils de l’IA, la portion que vous avez choisie, ainsi que la date et l’heure de chaque repas.",
             "<strong>Les paramètres de l’application</strong>, par exemple l’affichage ou non des valeurs chiffrées sur l’écran principal. Les rappels, si vous les activez : leur activation et leurs heures. Votre téléphone les programme lui-même ; aucun serveur ne les envoie."
           ] },
-          { "p": "Nous ne disposons d’aucune copie de ces données. Elles sont supprimées lorsque vous supprimez un repas ou désinstallez l’application." }
+          { "p": "Nous ne disposons d’aucune copie de ces données. Elles sont supprimées lorsque vous supprimez un repas ou désinstallez l’application. Si la sauvegarde est activée dans les réglages de votre téléphone, le système peut inclure les données de l’application dans votre propre sauvegarde Google ou Apple ; nous n’y avons pas accès." }
         ]
       },
       {
@@ -71,10 +72,13 @@
           { "ul": [
             "la photo du repas et/ou la description que vous en faites ;",
             "les informations de profil énumérées ci-dessus (âge, sexe, taille, poids, niveau d’activité, objectif) et vos notes facultatives vous concernant, afin que les conseils vous soient adaptés ;",
+            "vos allergies, votre régime alimentaire et les aliments que vous n’aimez pas, si vous en avez indiqué, afin que les conseils les évitent et que l’application puisse signaler vos allergènes dans le repas ;",
+            "la date et l’heure actuelles, les heures des autres repas de ce jour-là et les conseils déjà donnés ce jour-là, afin que le nouveau conseil convienne à votre prochain repas et ne se répète pas ;",
             "le nom et les valeurs nutritionnelles des repas que vous avez déjà enregistrés ce jour-là, afin que les conseils tiennent compte de l’ensemble de la journée."
           ] },
           { "p": "Une fois par jour, si vous avez enregistré des repas la veille, l’application envoie également les repas de ce jour avec les mêmes informations de profil, afin de préparer un court bilan de la journée et un conseil pour aujourd’hui." },
           { "p": "Le fournisseur d’IA renvoie le nom du plat, les estimations nutritionnelles et les conseils, que l’application enregistre sur votre appareil. Nous vous demandons votre consentement avant la première analyse." },
+          { "p": "Les allergies, le régime alimentaire et les aliments que vous n’aimez pas sont également envoyés avec la demande de bilan quotidien. Les allergies sont des informations sur votre santé et certains régimes peuvent révéler des convictions religieuses ou autres ; nous ne les envoyons donc qu’après votre acceptation d’un texte de consentement qui les mentionne. Si vous avez donné votre consentement avant que l’application ne pose ces questions, ces informations restent sur votre appareil jusqu’à ce que vous acceptiez le nouveau texte." },
           { "p": "Fournisseurs d’IA : Google (Gemini API) et, en secours, OpenAI (OpenAI API). Ils traitent les données pour produire le résultat conformément à leurs conditions d’utilisation de l’API et à leurs politiques de confidentialité, et peuvent les conserver temporairement à des fins de détection des abus, comme décrit dans ces documents. Nous n’envoyons pas votre nom, votre adresse e-mail, vos contacts ni votre localisation — l’application ne les collecte pas." },
           { "p": "Notre serveur fonctionne sur Google Firebase (Cloud Functions). Il ne conserve pas vos photos ni vos descriptions une fois la requête terminée ; il ne garde que de brefs journaux techniques et un compteur de requêtes par appareil afin de prévenir les abus." }
         ]
@@ -89,7 +93,7 @@
             "<strong>Firebase Remote Config</strong> — télécharge les paramètres de l’application depuis notre serveur.",
             "<strong>Firebase App Check</strong> — vérifie que les requêtes adressées à notre serveur proviennent de l’application authentique."
           ] },
-          { "p": "Ces services ne reçoivent ni vos photos, ni les descriptions de vos repas, ni vos informations de profil, ni vos notes. Les rapports de plantage sont conservés pendant 90 jours au maximum ; les statistiques d’utilisation, pendant 14 mois au maximum." }
+          { "p": "Ces services ne reçoivent ni vos photos, ni les descriptions de vos repas, ni vos informations de profil, ni vos notes. Ils ne reçoivent pas non plus vos allergies, votre régime alimentaire ni les aliments que vous n’aimez pas : les statistiques indiquent seulement si quelque chose est renseigné, jamais quoi. Les rapports de plantage sont conservés pendant 90 jours au maximum ; les statistiques d’utilisation, pendant 14 mois au maximum." }
         ]
       },
       {
@@ -106,7 +110,7 @@
       {
         "h": "6. Base juridique",
         "blocks": [
-          { "p": "Lorsque des lois sur la protection des données telles que le RGPD (GDPR) s’appliquent, nous traitons les données envoyées pour l’analyse par IA sur la base de votre consentement, que vous donnez avant la première analyse et que vous pouvez retirer à tout moment en n’utilisant pas la fonction d’analyse. Les diagnostics et les statistiques d’utilisation sont traités sur la base de notre intérêt légitime à disposer d’une application stable et fonctionnelle." }
+          { "p": "Lorsque des lois sur la protection des données telles que le RGPD (GDPR) s’appliquent, nous traitons les données envoyées pour l’analyse par IA sur la base de votre consentement, que vous donnez avant la première analyse et que vous pouvez retirer à tout moment en n’utilisant pas la fonction d’analyse. Les diagnostics et les statistiques d’utilisation sont traités sur la base de notre intérêt légitime à disposer d’une application stable et fonctionnelle. Les allergies, ainsi que les régimes alimentaires susceptibles de révéler votre état de santé ou vos convictions, ne sont traités qu’avec votre consentement explicite ; vous pouvez le retirer à tout moment en les supprimant dans les paramètres de l’application." }
         ]
       },
       {
@@ -115,6 +119,7 @@
           { "ul": [
             "Vous pouvez supprimer n’importe quel repas dans l’application, et supprimer l’ensemble de vos données en désinstallant l’application.",
             "Vous pouvez décider de ne pas utiliser du tout l’analyse par IA.",
+            "Vous pouvez à tout moment modifier ou supprimer vos allergies, votre régime alimentaire et les aliments que vous n’aimez pas dans les paramètres de l’application ; ce que vous supprimez n’est plus envoyé avec les nouvelles demandes.",
             "Si vous nous envoyez un avis via le formulaire accessible depuis les réglages de l’application, il est recueilli par Google Forms et ne contient que ce que vous y écrivez. Nous l’utilisons uniquement pour améliorer Lasoon.",
             "Vous pouvez nous interroger sur les données que nous traitons, ou nous demander de supprimer les diagnostics liés à votre installation, en écrivant à <a href=\"mailto:{email}\">{email}</a>. Nous répondons dans un délai de 30 jours."
           ] },
